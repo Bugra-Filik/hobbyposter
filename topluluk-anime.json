@@ -1,0 +1,6399 @@
+{
+  "source": "anime-offline-database 2026-27 (ODbL 1.0 + DbCL 1.0)",
+  "anime": [
+    {
+      "id": "mal-918",
+      "name": "Gintama",
+      "names": [
+        "Gintama - The Movie 2 - Das letzte Kapitel: Für immer die Alles-Agentur",
+        "N/A",
+        "Gintama: Season 1",
+        "Gintama: Series 1",
+        "Silver Soul",
+        "Yorinuki Gintama-san",
+        "gintama tv",
+        "Gintama Movie 1: Shinyaku Benizakura-hen",
+        "Gintama: Yorinuki Gintama-san on Theater 2D",
+        "Gintama': Enchousen",
+        "Gintama Movie 2: Kanketsu-hen - Yorozuya yo Eien Nare",
+        "Gintama°: Aizome Kaori-hen"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-2001",
+      "name": "Tengen Toppa Gurren Lagann",
+      "names": [
+        "TTGL",
+        "GURREN LAGANN",
+        "Gurren",
+        "Gurren Laggan",
+        "Heaven-Piercing Gurren Lagann",
+        "Heavenly Breakthrough Crimson Face",
+        "Heavenly Breakthrough Gurren Lagann",
+        "Lagann",
+        "Maiking Break-Through Gurren-Lagann",
+        "Making Break-Through Gurren Lagann",
+        "Sfondamento dei Cieli Gurren Lagann",
+        "ttgl tv"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-18679",
+      "name": "Kill la Kill",
+      "names": [
+        "KLK",
+        "Dressed to Kill",
+        "Kiru Ra Kiru"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "mal-3588",
+      "name": "Soul Eater",
+      "names": [
+        "SE",
+        "Pemakan Jiwa",
+        "Soul Eater - Secera Mortii",
+        "Soul Eater: Repeat Show",
+        "setv",
+        "Bohové smrti",
+        "Sielų Rijikas",
+        "Soul Eater - Lélekfalók"
+      ],
+      "year": 2008
+    },
+    {
+      "id": "mal-1482",
+      "name": "D.Gray-man",
+      "names": [
+        "D.G",
+        "DGM",
+        "D. Grey-man",
+        "Grayman",
+        "O Homen Cinza"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-270",
+      "name": "Hellsing",
+      "names": [
+        "Hellsing TV",
+        "Helsingas",
+        "Hellsing: Digest for Freaks",
+        "HELLSING I OVA DIGEST FOR FREAKS",
+        "Hellsing I OVA: Digest for Fleaks",
+        "Hellsing I: Digest for Freaks",
+        "Hellsing Ultimate: Digest for Freaks"
+      ],
+      "year": 2001
+    },
+    {
+      "id": "mal-6",
+      "name": "Trigun",
+      "names": [
+        "The Ballad of Vash the Stampede",
+        "Trigun TV",
+        "Trigun: Badlands Rumble",
+        "Gekijouban Trigun",
+        "Trigun Movie",
+        "Trigun the Movie",
+        "Trigun: Rachot v Badlands",
+        "Trigun: The Movie - Badlands Rumble"
+      ],
+      "year": 1998
+    },
+    {
+      "id": "mal-205",
+      "name": "Samurai Champloo",
+      "names": [
+        "SC",
+        "Champloo",
+        "Paslaptingas Samurajus",
+        "SamCham",
+        "Samuray Champloo",
+        "Tajemniczy samuraj",
+        "Samurai chanpurû"
+      ],
+      "year": 2004
+    },
+    {
+      "id": "mal-45",
+      "name": "Rurouni Kenshin",
+      "names": [
+        "Rurouni Kenshin: Meiji Kenkaku Romantan",
+        "Samuray X: Güven ve İhanet",
+        "RK OAV",
+        "RK OVA",
+        "Kenshin",
+        "Kenshin - Samurai vagabondo",
+        "Kenshin le Vagabond",
+        "Kenshin, El Guerrero Samurai",
+        "Kenshin, ang Manlalakbay na Samurai",
+        "RuroKen",
+        "RuroKen TV",
+        "Rurouni Kenshin - Legend of Kyoto"
+      ],
+      "year": 1996
+    },
+    {
+      "id": "mal-392",
+      "name": "Yu Yu Hakusho",
+      "names": [
+        "Yuu☆Yuu☆Hakusho",
+        "Yu Yu Hakusho : O Seqüestro de Koenma",
+        "YYH",
+        "Yu Yu",
+        "Ghost Detectives",
+        "Ghost Fighter",
+        "Poltergeist Report",
+        "Yu Yu Hakusho - Yu Degli Spettri",
+        "Yu Yu Hakusho: Ghost Files",
+        "Yu degli spettri",
+        "Yuu☆Yuu☆Hakusho (Movie)",
+        "Yuu☆Yuu☆Hakusho: Mu Mu Hakusho - Nightmare Hakusho"
+      ],
+      "year": 1992
+    },
+    {
+      "id": "mal-249",
+      "name": "InuYasha",
+      "names": [
+        "InuYasha - Gefühle, die die Zeit überwinden",
+        "InuYasha: Der Film - Gefühle, die die Zeit überwinden",
+        "Inuyasha: Zeiten überwindende Gefühle",
+        "Inuyasha - A Film 2: Kastély a tükör mögött",
+        "Inuyasha - A Film 4: A vörösen lángoló Haurai sziget",
+        "IY",
+        "IYTV",
+        "IY GnH",
+        "Dog Yaksha",
+        "Inu-Yasha: A Feudal Fairy Tale",
+        "Inuyasha TV",
+        "InuYasha Movie 1: Toki wo Koeru Omoi"
+      ],
+      "year": 2000
+    },
+    {
+      "id": "mal-154",
+      "name": "Shaman King",
+      "names": [
+        "Şaman Kral",
+        "SK",
+        "Shaman King (2021)",
+        "Shaman King (2021): Funbari Onsen Hanjouki",
+        "Shaman King: Flowers",
+        "Kralj Šamana",
+        "Král šamanů",
+        "Król Szamanów",
+        "Regele Șaman",
+        "Sámán Király",
+        "Vua phép thuật",
+        "Šamanų Valdovas"
+      ],
+      "year": 2001
+    },
+    {
+      "id": "mal-1254",
+      "name": "Saint Seiya: Knights of the Zodiac",
+      "names": [
+        "Saint Seiya",
+        "Os Cavaleiros do Zodíaco - A Lenda da Maçã de Ouro",
+        "Saint Seiya - Die heftige Schlacht der Götter",
+        "Caballeros del Zodiaco",
+        "Chevaliers du Zodiaque",
+        "I Cavalieri dello Zodiaco",
+        "Il ritorno dei Cavalieri dello Zodiaco",
+        "Knights of the Zodiac",
+        "Knights of the Zodiac - Saint Seiya",
+        "Les Chevaliers du Zodiaque",
+        "Los Caballeros Del Zodiaco",
+        "Mistyczny Wojownik Seiya"
+      ],
+      "year": 1986
+    },
+    {
+      "id": "mal-967",
+      "name": "Fist of the North Star",
+      "names": [
+        "Hokuto no Ken",
+        "FOTNS",
+        "HNK",
+        "HNK II",
+        "Fist of the Big Dipper",
+        "Fist of the North Star (1984)",
+        "Ken",
+        "Ken il Guerriero",
+        "Ken le Survivant",
+        "Ken the Great Bear Fist",
+        "Seikimatsu Kyuseishu Densetsu: Hokuto no Ken",
+        "the Great Bear Fist"
+      ],
+      "year": 1984
+    },
+    {
+      "id": "mal-34566",
+      "name": "Boruto: Naruto Next Generations",
+      "names": [
+        "Borutoː Uma Nova Geração",
+        "Boruto",
+        "Boruto: Naruto Next Generation",
+        "Naruto: Next Generations",
+        "boruto tv",
+        "Boruto: Naruto the Movie",
+        "Boruto: Naruto Next Generations Part 2",
+        "Boruto : Naruto le film",
+        "Boruto: La Película",
+        "Boruto: Naruto - Der Film",
+        "Boruto: Naruto La Película",
+        "Boruto: Naruto o Filme"
+      ],
+      "year": 2017
+    },
+    {
+      "id": "mal-14513",
+      "name": "Magi: The Labyrinth of Magic",
+      "names": [
+        "Magi: Sinbad`ın Macerası",
+        "Magi 1, The Labyrinth of Magic",
+        "Magi Season 1",
+        "magi",
+        "Magi: The Kingdom of Magic",
+        "Magi: Sinbad no Bouken",
+        "Magi: Sinbad no Bouken Part I: Danjon Baaru Kouryaku-hen - Zenpen",
+        "Magi: Sinbad no Bouken Part II: Danjon Baaru Kouryaku-hen - Kouhen",
+        "Magi: Sinbad no Bouken Part III: Meikyuu Varefouru Kouryaku-hen - Zenpen",
+        "Magi: Sinbad no Bouken Part IV: Dungeon Valefor Kouryaku-hen - Chuuhen",
+        "Magi: Sinbad no Bouken Part V: Meikyuu Valefor Kouryaku-hen Kouhen",
+        "Magi: Sinbad no Bouken (TV)"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-26243",
+      "name": "Seraph of the End",
+      "names": [
+        "Owari no Seraph",
+        "El reino de los vampiros",
+        "OwaSera",
+        "Serafim do Apocalipse",
+        "Serafin Dni Ostatnich",
+        "Seraph",
+        "Seraph of the End - El reino de los vampiros",
+        "Seraph of the End: Vampire Reign",
+        "Owari no Seraph: Nagoya Kessen-hen",
+        "Owari no Seraph: Kyuuketsuki Shahar",
+        "OwaSera 2",
+        "Owari no Seraph 2"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-10033",
+      "name": "Toriko",
+      "names": [
+        "Toriko (2011)",
+        "Toriko (TV)",
+        "Toriko x One Piece Collabo Special",
+        "Toriko Movie: Bishokushin no Special Menu",
+        "Gekijouban Toriko: Bishokushin no Special Menu",
+        "Gekijō-ban Toriko Bishokushin no Special Menu",
+        "Secret Recipe of Gourmet God",
+        "Toriko Movie: Secret Recipe of Gourmet God!",
+        "Toriko the Movie",
+        "Toriko the Movie, Secret Recipe of Gourmet God"
+      ],
+      "year": 2011
+    },
+    {
+      "id": "mal-9513",
+      "name": "Beelzebub",
+      "names": [
+        "Beelzebub TV",
+        "beel"
+      ],
+      "year": 2011
+    },
+    {
+      "id": "mal-1604",
+      "name": "Reborn!",
+      "names": [
+        "Katekyou Hitman Reborn!",
+        "Tetikçi Eğitmen Reborn!",
+        "KHR",
+        "Home Tutor Hitman Reborn",
+        "Kateikyoushi Hitman Reborn!",
+        "Katekyo Hitman Reborn!",
+        "Mon prof le tueur Reborn!",
+        "Tutor Hitman Reborn!",
+        "hitman",
+        "hitman reborn",
+        "Gia sư HITMAN REBORN!"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-38668",
+      "name": "Dorohedoro",
+      "names": [
+        "Dorohedoro Season 2",
+        "Dorohedoro Season 3",
+        "Dị thú ma đô",
+        "Dorohedoro 2",
+        "Dorohedoro : Saison 2",
+        "Dorohedoro S2",
+        "Dorohedoro: Staffel 2",
+        "Dorohedoro: Stagione 2",
+        "Dorohedoro: Temporada 2"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "mal-57334",
+      "name": "Dandadan",
+      "names": [
+        "É Assim que um Amor Começa",
+        "DAN DA DAN: FIRST ENCOUNTER",
+        "Dandadan 2nd Season",
+        "Dandadan 3rd Season",
+        "DAN DA DAN Season 2",
+        "DAN DA DAN: EVIL EYE",
+        "Dan Da Dan (2025)",
+        "Dan Da Dan : Saison 2",
+        "Dan Da Dan: Staffel 2",
+        "Dan Da Dan: Stagione 2",
+        "Dan Da Dan: Temporada 2",
+        "Dandadan Dai 2 Ki"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "mal-52741",
+      "name": "Undead Unluck",
+      "names": [
+        "Undead e Unluck",
+        "Undead Unluck 2nd Season",
+        "Undead Unluck 2",
+        "Undead Unluck Season 2"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-53865",
+      "name": "Mission: Yozakura Family",
+      "names": [
+        "Yozakura-san Chi no Daisakusen",
+        "Küldetés: A Yozakura család",
+        "Mise: Rodina Yozakura",
+        "Misia: Rodina Yozakuraovcov",
+        "Misiunea: Familia Yozakura",
+        "Misja: Rodzina Yozakura",
+        "Mission of Yozakura Family",
+        "Yozakura-san Chi no Daisakusen 2nd Season",
+        "Yozakura-san Chi no Daisakusen 2nd Season Cour 2",
+        "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+        "A Missão da Família Yozakura",
+        "La Misión de la Familia Yozakura"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "mal-58811",
+      "name": "Tougen Anki",
+      "names": [
+        "Dark Demon of Paradise",
+        "Togen Anki: Teufelsblut",
+        "Tougen Anki: Dark Demon of Paradise",
+        "Tougen Anki: Legend of the Cursed Blood",
+        "Tougen Anki: Nikkou Kegon no Taki Hen",
+        "Tougen Anki: Nikko・Kegon no Taki-hen",
+        "Tōgen Anki",
+        "Tougen Anki: Nikko Kegon Falls Arc",
+        "Tougen Anki Season 2",
+        "Tougen Anki: Nikko Kegon Falls Arc Sequel",
+        "Tōgen Anki: Nikko Kegon no Taki-hen"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "mal-54900",
+      "name": "Wind Breaker",
+      "names": [
+        "WB",
+        "WBK",
+        "WB 2",
+        "WBK 2",
+        "Winbre",
+        "Wind Breaker Season 2",
+        "Wind Breaker : Saison 2",
+        "Wind Breaker: Staffel 2",
+        "Wind Breaker: Stagione 2",
+        "Wind Breaker: Temporada 2",
+        "wb s2"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "mal-41353",
+      "name": "The God of High School",
+      "names": [
+        "GOH",
+        "GOHS",
+        "Gat Obeu Hai Seukul",
+        "God of High School"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "mal-40221",
+      "name": "Tower of God",
+      "names": [
+        "Kami no Tou",
+        "TOG",
+        "TOG 2",
+        "Kami no Tou: Tower of God",
+        "Sin-ui Tap",
+        "Kami no Tou: Ouji no Kikan",
+        "Kami no Tou: Koubou-sen",
+        "Kami no Tō",
+        "Kami no Tō: Tower of God",
+        "Kami no Tou 2nd Season",
+        "Kami no Tou: Tower of God 2nd Season",
+        "Kami no Tō: Tower of God Ōji no Kikan"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "mal-41345",
+      "name": "Noblesse",
+      "names": [
+        "Noblesse: Pamyeol-ui Sijak",
+        "Noblesse: Awakening",
+        "Noblesse: Pamyeorui Sijak",
+        "Noblesse: Prequel",
+        "Noblesse: The Beginning of Destruction",
+        "Noblesse Episode 0"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "mal-51297",
+      "name": "Ragna Crimson",
+      "names": [
+        "Ragna Carmesim"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-36028",
+      "name": "Golden Kamuy",
+      "names": [
+        "Golden Kamuy: Der Leibwächter von Barato / Gespenstisch! Der mysteriöse Riesenvogel",
+        "Goka s1",
+        "Golden Kamui",
+        "Golden Kamuy 2nd Season",
+        "Golden Kamuy: Barato no Youjinbou/Kaiki! Nazo no Kyodai Tori",
+        "Golden Kamuy: Koi o Shita kara Datsugoku Suru Koto ni Shita – Kyoufu no Moudoku Daishitou! Hokkaidou Okuchi ni Kyodai Hebi wa Sonzai Shita!",
+        "Golden Kamuy: Monster",
+        "Golden Kamuy 3rd Season",
+        "Golden Kamuy: Shiton Doubutsuki",
+        "Golden Kamuy 4th Season",
+        "Golden Kamuy: Sapporo Beer Koujou-hen",
+        "Golden Kamuy: Inazuma Goutou to Mamushi no Ogin/Shimaenaga"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-37520",
+      "name": "Dororo",
+      "names": [
+        "Dororo (2019)",
+        "Dororo to Hyakkimaru"
+      ],
+      "year": 2019
+    },
+    {
+      "id": "mal-227",
+      "name": "FLCL",
+      "names": [
+        "FLCL Furi Kuri",
+        "Fooley Cooley",
+        "Fooly Cooly",
+        "Fuli Culi",
+        "Furi Curi",
+        "Furi Kuri"
+      ],
+      "year": 2000
+    },
+    {
+      "id": "mal-1818",
+      "name": "Claymore",
+      "names": [
+        "Claymore: Schwert der Rache",
+        "Klejmor",
+        "Kureimoa"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-889",
+      "name": "Black Lagoon",
+      "names": [
+        "Kara Lagün",
+        "BL",
+        "BL1",
+        "BL2",
+        "BLTSB",
+        "BL3",
+        "Black Lagoon 1",
+        "Black Lagoon 1st Season",
+        "Black Lagoon First Season",
+        "Black Lagoon: The Second Barrage",
+        "Black Lagoon: Roberta's Blood Trail",
+        "Juodoji Lagūna"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-12413",
+      "name": "Jormungand",
+      "names": [
+        "Jormungand: Perfect Order",
+        "Jormungand 2",
+        "Jormungand PO",
+        "Jormungand Season 2",
+        "Jormungand Season 2: Perfect Order"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-2025",
+      "name": "Darker Than Black",
+      "names": [
+        "Darker than Black: Kuro no Keiyakusha",
+        "Zifiri Karanlık",
+        "Zifiri Karanlık 2",
+        "DTB",
+        "DTB 2",
+        "Ciemniejszy od czerni",
+        "Czarny Kontraktor",
+        "DARKER THAN BLACK -Black Contractor-",
+        "Darker than Black: The Black Contractor",
+        "Lebih Gelap dari Hitam : Sang Kontraktor Hitam",
+        "Mroczny Kontraktor",
+        "dtb1"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-54112",
+      "name": "Zom 100: Bucket List of the Dead",
+      "names": [
+        "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto",
+        "100 Coisas para Fazer Antes de Virar Zumbi",
+        "Bucket List of The Dead",
+        "Bucket List of The Dead, Zombie 100: 100 Things I Want to do Before I Become a Zombie",
+        "Zom 100: The Bucket List of the Dead",
+        "Zombie 100 ~100 Things I Want to do Before I Become a Zombie~",
+        "Zombie 100 ~Zombie ni Naru Made ni Shitai 100 no Koto~",
+        "Zombie 100: Bucket List of the Dead",
+        "zom100",
+        "100 rzeczy do zrobienia, zanim zostanę zombie",
+        "Zom 100: Bakancslista zombiapokalipszis idejére"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-6746",
+      "name": "Durarara!!",
+      "names": [
+        "DRRR!!",
+        "Dhurarara!!",
+        "Dulalala!!",
+        "Dullalala",
+        "Dyurarara!!",
+        "drrr1"
+      ],
+      "year": 2010
+    },
+    {
+      "id": "mal-2251",
+      "name": "Baccano!",
+      "names": [
+        "Murder Train"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-24439",
+      "name": "Blood Blockade Battlefront",
+      "names": [
+        "Kekkai Sensen",
+        "BBB",
+        "Bloodline Battlefront",
+        "Keksen",
+        "Kekkai Sensen: Ousama no Restaurant no Ousama",
+        "Blood Blockade Battlefront King Of Kings Restaurant Fit For A King",
+        "Blood Blockade Battlefront OVA",
+        "Blood Blockade Battlefront: King of the Restaurant of Kings",
+        "Blood Blockade Battlefront: Kings of Kings - Restaurant Fit for a King",
+        "Kekkai Sensen OAD",
+        "Kekkai Sensen OVA",
+        "Kekkai Sensen: Ō-sama no Restaurant no Ō-sama"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-44942",
+      "name": "Record of Ragnarok",
+      "names": [
+        "Shuumatsu no Walküre",
+        "Shūmatsu no Walküre",
+        "Shuumatsu no Walküre 2",
+        "Shuumatsu no Walküre 2nd Season",
+        "Shuumatsu no Walküre Season 2",
+        "Shūmatsu no Walküre II",
+        "Shūmatsu no Walküre III",
+        "Shūmatsu no Walküre IV",
+        "Shuumatsu no Valkyrie",
+        "Shuumatsu no Valkyrie: Record of Ragnarok",
+        "Valkyrie Apocalypse",
+        "Valkyrie of the End"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-36903",
+      "name": "Kengan Ashura",
+      "names": [
+        "KENGAN ASHURA Part I",
+        "Kengan Ashura Part 2",
+        "Kengan Ashura Season 2",
+        "Kengan Ashura Season 2 Part 2",
+        "Đấu sĩ Ashura",
+        "KENGAN ASHURA Part II",
+        "Kengan Ashura (2019)",
+        "Kengan Ashura 2",
+        "Kengan Ashura : Partie 2",
+        "Kengan Ashura Saison 2",
+        "Kengan Ashura Staffel 2",
+        "Kengan Ashura Temporada 2"
+      ],
+      "year": 2019
+    },
+    {
+      "id": "mal-31580",
+      "name": "AJIN: Demi-Human",
+      "names": [
+        "Ajin",
+        "Ajin: Yarı İnsan",
+        "Ajin: Yarı İnsan (2016)",
+        "AJIN: Semihumano",
+        "Ajin (2016)",
+        "Ajin Part 1: Shoudou",
+        "Ajin Part 2",
+        "Ajin Part 2: Shoutotsu",
+        "Ajin Part 3: Shougeki",
+        "Á nhân",
+        "Ajin (Movie)",
+        "Ajin Trilogie"
+      ],
+      "year": 2016
+    },
+    {
+      "id": "mal-28623",
+      "name": "Kabaneri of the Iron Fortress",
+      "names": [
+        "Koutetsujou no Kabaneri",
+        "OS KABANES DA ESTAÇÃO DE FERRO",
+        "Kabaneri of The Iron Fortress Compilation Flim: Gebündeltes Licht",
+        "KABANERI DARI BENTENG BESI",
+        "KABANERI DE LA FORTALEZA DE HIERRO",
+        "Kabaneri de la Fortaleza de Hierro: La Batalla de Unato",
+        "Kabaneri della Fortezza di Ferro",
+        "Koutetsujo no Kabaneri",
+        "kabaneri",
+        "Koutetsujou no Kabaneri Movie 1: Tsudou Hikari",
+        "Koutetsujou no Kabaneri Movie 2: Moeru Inochi",
+        "Koutetsujou no Kabaneri Movie 3: Unato Kessen"
+      ],
+      "year": 2016
+    },
+    {
+      "id": "mal-20787",
+      "name": "Black Bullet",
+      "names": [],
+      "year": 2014
+    },
+    {
+      "id": "mal-41433",
+      "name": "Akudama Drive",
+      "names": [
+        "akudama"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "mal-4898",
+      "name": "Black Butler",
+      "names": [
+        "Kuroshitsuji",
+        "Kara Uşak",
+        "Dark Butler",
+        "El Mayordomo Negro",
+        "El Mayordomo Oscuro",
+        "Il Maggiordomo Nero",
+        "Kuroshitsuzi",
+        "Melnais Virssulainis",
+        "Mordomo Negro",
+        "Paslaptingasis liokajus",
+        "Su Matzurdomu Nieddu",
+        "kuroshitsuji s1"
+      ],
+      "year": 2008
+    },
+    {
+      "id": "mal-59597",
+      "name": "Witch Watch",
+      "names": [
+        "Witch Watch: Watch Party",
+        "Witch Watch 2nd Season",
+        "WITCH WATCH 2",
+        "WITCH WATCH Season 2"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "mal-56038",
+      "name": "Lazarus",
+      "names": [
+        "Lazaro"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "mal-40906",
+      "name": "Dragon Quest: The Adventure of Dai",
+      "names": [
+        "Dragon Quest: Dai no Daibouken (2020)",
+        "DRAGON QUEST The Adventure of Dai (2020)",
+        "Dqdai",
+        "Dragon Quest 2020",
+        "Dragon Quest: Adventure of Dai",
+        "Dragon Quest: Dai's Great Adventure",
+        "Dragon Quest: Dais Abenteuer",
+        "Dragon Quest: L'avventura di Dai",
+        "Dragon Quest: La Aventura de Dai",
+        "Dragon Quest : La Quête de Dai",
+        "Dragon Quest, La Quête de Dai (2020)",
+        "Dragon Quest: Dai no Daibōken"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "mal-39195",
+      "name": "Beastars",
+      "names": [
+        "BEASTARS - O Lobo Bom",
+        "Legoshi, a farkas",
+        "Beastars 2nd Season",
+        "Beastars Final Season",
+        "Beastars Final Season (2026)",
+        "Beastars Final Season Part 2",
+        "BEASTARS: Thế giới người thú",
+        "BEASTARS (2021)",
+        "BEASTARS 2",
+        "BEASTARS Season 2",
+        "Beastars Saison 2",
+        "Beastars Staffel 2"
+      ],
+      "year": 2019
+    },
+    {
+      "id": "mal-40052",
+      "name": "Great Pretender",
+      "names": [
+        "GrePre",
+        "EL GRAN FARSANTE",
+        "El Timador Timado",
+        "Kralj prevaranata",
+        "Le grand escroc",
+        "Great Pretender: Razbliuto",
+        "A nagy színlelő",
+        "Kẻ lừa đảo vĩ đại",
+        "Marele șarlatan",
+        "GrePre razbliuto",
+        "Great Pretender: Razbliuto - Taipei Rendezvous"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "mal-1559",
+      "name": "History's Strongest Disciple Kenichi",
+      "names": [
+        "Shijou Saikyou no Deshi Kenichi",
+        "HSDK",
+        "HSD Kenichi",
+        "KenIchi the Mightiest Disciple",
+        "Kenichi",
+        "The Mightiest Disciple Kenichi",
+        "Ken'ichi, el discípulo más fuerte de la historia",
+        "Kenichi: O Discípulo Mais Forte",
+        "Shijō Saikyō no Deshi Kenichi",
+        "el Discípulo Más Fuerte de la Historia.",
+        "o discípulo mais forte da História"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-857",
+      "name": "Air Gear",
+      "names": [
+        "AG",
+        "AG OVA",
+        "Air Gear: Kuro no Hane to Nemuri no Mori - Break on the Sky",
+        "Air Gear OVA",
+        "Air Gear: Black Wings and Sleeping Forest - Break on the Sky"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-42192",
+      "name": "Edens Zero",
+      "names": [
+        "Edens Zero 2nd Season",
+        "EDENS ZERO (2023)",
+        "EDENS ZERO 2",
+        "EDENS ZERO Season 2",
+        "Edens Zero : Saison 2",
+        "Edens Zero: Seria 2",
+        "Edens Zero: Stagione 2",
+        "edenszero s2"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-4654",
+      "name": "A Certain Magical Index",
+      "names": [
+        "Toaru Majutsu no Index",
+        "Historia pewnego magicznego Indexu",
+        "Index",
+        "Index Librorum Prohibitorum",
+        "Index1",
+        "Magica Index",
+        "Toaru Majutsu no Kinsho Mokuroku",
+        "Toaru Majutsu no Kinsho Mokuroku [Index]",
+        "Toaru: Index",
+        "Toaru Majutsu no Index II",
+        "Toaru Majutsu no Index Movie: Endymion no Kiseki",
+        "Toaru Majutsu no Index III"
+      ],
+      "year": 2008
+    },
+    {
+      "id": "mal-6213",
+      "name": "A Certain Scientific Railgun",
+      "names": [
+        "Toaru Kagaku no Railgun",
+        "Tiltott tudományok jegyzéke: Nagyfeszültség",
+        "Is It?",
+        "Electromaster Mikoto Misaka",
+        "To Aru Kagaku no Choudenjibou",
+        "Toaru Kagaku no Choudenjihou",
+        "Toaru: Railgun",
+        "railgun",
+        "Toaru Kagaku no Railgun: Entenka no Satsuei Model mo Raku Ja Arimasen wa ne.",
+        "Toaru Kagaku no Railgun: Misaka-san wa Ima Chuumoku no Mato desu kara",
+        "Toaru Kagaku no Railgun 4th Season",
+        "Cấm thư ma thuật Index ngoại truyện: Siêu Railgun khoa học"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "mal-355",
+      "name": "Shakugan no Shana",
+      "names": [
+        "SnS",
+        "SnS 1",
+        "SnS s1",
+        "Burning Eyes SHANA",
+        "Burning-Eyed Shana",
+        "Ognistooka Shana",
+        "Shakugan no Shana 1",
+        "Shakugan no Shana: Season I",
+        "Shana",
+        "Shana de los Ojos Ardientes",
+        "Shana dels Ulls Ardents",
+        "Shana dos Olhos Ardentes"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "mal-10087",
+      "name": "Fate/Zero",
+      "names": [
+        "F/Z",
+        "Fate/Zero (2011)",
+        "Fate: Fate/Zero",
+        "fz1",
+        "Fate/Zero 2nd Season",
+        "Fate/Zero: Cuộc chiến Chén Thánh",
+        "Fate Zero 2",
+        "Fate Zero S2",
+        "Fate Zero Saison 2",
+        "Fate/Zero (2012)",
+        "Fate/Zero (Staffel 2)",
+        "Fate/Zero II"
+      ],
+      "year": 2011
+    },
+    {
+      "id": "mal-22297",
+      "name": "Fate/stay night: Unlimited Blade Works",
+      "names": [
+        "UBWTV",
+        "F/SN 2014",
+        "F/SN UBW (2014)",
+        "Fate - Stay Night",
+        "Fate Stay Night 2014",
+        "Fate/SN UBW (2014)",
+        "Fate/Stay Night: Unlimited Blade Works (2014)",
+        "Fate/Stay Night: Unlimited Blade Works - Season 1",
+        "Fate/UBW",
+        "Fate: Fate/Stay Night: Unlimited Blade Works (2014)",
+        "[UBW] 2014",
+        "ubw1"
+      ],
+      "year": 2014
+    },
+    {
+      "id": "mal-3002",
+      "name": "Kaiji - Ultimate Survivor",
+      "names": [
+        "Gyakkyou Burai Kaiji: Ultimate Survivor",
+        "Gambling Apocalypse Kaiji",
+        "Kaiji",
+        "Suffering Outcast Kaiji: Ultimate Survivor",
+        "The Suffering Pariah Kaiji",
+        "The Suffering Pariah Kaiji: Ultimate Survivor",
+        "Tobaku Mokushiroku Kaiji",
+        "Ultimate Survivor Kaiji",
+        "Gyakkyou Burai Kaiji: Hakairoku-hen",
+        "Gyakkyō Burai Kaiji",
+        "Gyakkyō Burai Kaiji: Ultimate Survivor",
+        "Gambling Apocalypse Kaiji 2"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-29854",
+      "name": "Ushio and Tora",
+      "names": [
+        "Ushio to Tora (TV)",
+        "Ushio & Tora",
+        "Ushio & Tora (2015)",
+        "Ushio and Tora (2015)",
+        "Ushio and Tora (TV)",
+        "Ushio e Tora",
+        "Ushio to Tora",
+        "Ushio to Tora (2015)",
+        "Ushio und Tora",
+        "Ushio y Tora",
+        "ushitora",
+        "Ushio to Tora: Comical Deformer Gekijou"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-32998",
+      "name": "91 Days",
+      "names": [],
+      "year": 2016
+    },
+    {
+      "id": "mal-48580",
+      "name": "The Case Study of Vanitas",
+      "names": [
+        "Vanitas no Karte",
+        "Los Apuntes de Vanitas",
+        "Memoir of Vanitas",
+        "Vanitas no Carte",
+        "Vanitas no Shuki",
+        "vanitas",
+        "vnk",
+        "Vanitas no Karte Part 2",
+        "Les Mémoires de Vanitas",
+        "Memoir of Vanitas 2nd Season",
+        "The Case Study of Vanitas (2022)",
+        "The Case Study of Vanitas (Saison 2)"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-39534",
+      "name": "Toilet-Bound Hanako-kun",
+      "names": [
+        "Jibaku Shounen Hanako-kun",
+        "Hanako, duch ze szkolnej toalety",
+        "Hanako-kun: El fantasma del lavabo",
+        "Mein Schulgeist Hanako",
+        "Toilet bound hanako-san",
+        "jibasho",
+        "jshk",
+        "tbhk",
+        "Jibaku Shounen Hanako-kun 2",
+        "Jibaku Shounen Hanako-kun 2 Part 2",
+        "Hanako-kun e os Mistérios do Colégio Kamome",
+        "Hanako-kun e os Mistérios do Colégio Kamone"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "mal-40908",
+      "name": "Kemono Jihen",
+      "names": [
+        "Kaibutsu Jihen",
+        "Kemono Incidents",
+        "Monster Incidents",
+        "Kemono Jihen: Gefährlichen Phänomenen auf der Spur"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-39535",
+      "name": "Mushoku Tensei: Jobless Reincarnation",
+      "names": [
+        "Mushoku Tensei: Isekai Ittara Honki Dasu",
+        "MT",
+        "Jobless Reincarnation",
+        "Jobless Reincarnation: I Will Seriously Try If I Go To Another World",
+        "Jobless Reincarnation: It Will Be All Out If I Go to Another World",
+        "Mushoku Tensei",
+        "Mushoku Tensei: Jobless Reincarnation PV",
+        "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2",
+        "Mushoku Tensei: Jobless Reincarnation 2nd Season PV",
+        "Mushoku Tensei II: Isekai Ittara Honki Dasu",
+        "Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2",
+        "Mushoku Tensei III: Isekai Ittara Honki Dasu"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-19815",
+      "name": "No Game No Life",
+      "names": [
+        "NGNL",
+        "NGNL 0",
+        "No Game",
+        "No Life",
+        "nogenora",
+        "No Game No Life: Zero",
+        "No Game No Life: Zero - Manner Movie",
+        "Nav Spēles Nav Dzīves",
+        "Gekijouban No Game No Life",
+        "NGNL Zero",
+        "NGNL the Movie",
+        "NO GAME NO LIFE Movie"
+      ],
+      "year": 2014
+    },
+    {
+      "id": "mal-17265",
+      "name": "Log Horizon",
+      "names": [
+        "loghora",
+        "Log Horizon 2nd Season",
+        "Log Horizon: Entaku Houkai",
+        "Log Horizon (2014)",
+        "Log Horizon 2",
+        "Log Horizon Dai 2 Series",
+        "Log Horizon II",
+        "Log Horizon Saison 2",
+        "Log Horizon Season 2",
+        "Log Horizon Second Season",
+        "Log Horizon: Staffel 2",
+        "loghora s2"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "mal-11759",
+      "name": "Accel World",
+      "names": [
+        "AW",
+        "Accelerated World",
+        "Dunia Percepatan",
+        "Accel World: Infinite∞Burst",
+        "Accel World Movie: Infinite Burst",
+        "aw movie"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-20785",
+      "name": "The Irregular at Magic High School",
+      "names": [
+        "Mahouka Koukou no Rettousei",
+        "Mahouka TV",
+        "mahouka",
+        "Mahouka Koukou no Rettousei Movie: Hoshi wo Yobu Shoujo",
+        "Mahouka Koukou no Rettousei: Raihousha-hen",
+        "Mahouka Koukou no Rettousei: Reloaded Memory Opening Anime",
+        "Mahouka Koukou no Rettousei 3rd Season",
+        "Mahouka Koukou no Rettousei Movie: Yotsuba Keishou-hen",
+        "Mahōka Kōkō no Rettōsei",
+        "El irregular en la escuela de magia: La niña que llama a las estrellas",
+        "Gekijouban Mahouka Koukou no Rettousei",
+        "Gekijouban Mahouka Koukou no Rettousei: Hoshi o Yobu Shoujo"
+      ],
+      "year": 2014
+    },
+    {
+      "id": "mal-28121",
+      "name": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+      "names": [
+        "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka",
+        "DanMachi",
+        "DanMachi : Familia Myth",
+        "DanMachi: Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+        "Danmachi: Is It Wrong to Try to Pick Up Girls in a Dungeon? Familia Myth",
+        "Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka: Familia Myth",
+        "Dungeon ni Deai o Motomeru no wa Machigatte Iru darou ka",
+        "Dungeon ni Deai wo Motomeru no wa Machigatte Iru Darouka: Familia Myth",
+        "Dungeon ni Deai wo Motomeru no wa Machigatteiru no Darou ka",
+        "Est-ce un Tort de Chercher des Rencontres Romantiques dans un Donjon?",
+        "Familia Myth",
+        "Is It Wrong That I Want to Meet You in a Dungeon"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-37349",
+      "name": "Goblin Slayer",
+      "names": [
+        "Goblin Katili (Goblin Slayer)",
+        "Gobusure",
+        "Goblin Slayer: Goblin's Crown",
+        "Goblin Slayer II",
+        "Goblin Slayer The Movie: Goblin's Crown",
+        "Goblin Slayer: Korona",
+        "Goblin Slayer: La Corona del Goblin",
+        "gobusure movie",
+        "Goblin Slayer 2",
+        "Goblin Slayer 2nd Season",
+        "Goblin Slayer : Saison 2",
+        "Goblin Slayer: Season 2"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-48760",
+      "name": "Skeleton Knight in Another World",
+      "names": [
+        "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu",
+        "Gaikotsu Kishi-sama",
+        "Kesatria Tengkorak Berkelana di Dunia Lain",
+        "Skeleton Knight going out to the parallel universe",
+        "Tadaima Isekai e Odekake-chuu",
+        "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",
+        "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechū",
+        "Hiệp Sĩ Xương Trên Đường Du Hành Đến Thế Giới Khác",
+        "Gaikotsu Kishi-sama II",
+        "Gaikotsu Kishi-sama, Tadaima Isekai e Odekake-chū II",
+        "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu 2nd Season",
+        "Skeleton Knight in Another World 2"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-39468",
+      "name": "Ascendance of a Bookworm",
+      "names": [
+        "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen",
+        "Ascendance of a Bookworm: I'll do anything to become a librarian",
+        "Ascendance of a Bookworm: Stop at Nothing to be a Librarian",
+        "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan o Erande Iraremasen",
+        "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen 2nd Season",
+        "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen OVA",
+        "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan o Erande Iraremasen - Honzuki no Sai Gekokujou",
+        "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen 3rd Season",
+        "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Ryoushu no Youjo",
+        "Honzuki no Gekokujō",
+        "Honzuki no Gekokujō: Shisho ni Naru Tame ni wa Shudan o Erande Iraremasen",
+        "Ascendance of a Bookworm (2020)"
+      ],
+      "year": 2019
+    },
+    {
+      "id": "mal-48761",
+      "name": "The Faraway Paladin",
+      "names": [
+        "Saihate no Paladin",
+        "Paladin of the End",
+        "Ultimate Paladin",
+        "paladin",
+        "Saihate no Paladin: Tetsusabi no Yama no Ou",
+        "Saihate no Paladin 2",
+        "Saihate no Paladin 2nd Season",
+        "Saihate no Paladin: Tetsusabi no Yama no Ō",
+        "The Faraway Paladin 2",
+        "The Faraway Paladin 2nd Season",
+        "The Faraway Paladin : Le Seigneur des Montagnes de Rouille",
+        "The Faraway Paladin Season 2"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-40496",
+      "name": "The Misfit of Demon King Academy",
+      "names": [
+        "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou",
+        "Maou Gakuin",
+        "Maou Gakuin no Futekigousha",
+        "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso",
+        "Tensei shite Shison-tachi no Gakkou e",
+        "Tensei shite Shison-tachi no Gakkou e Kayou",
+        "The Misfit of Demon King Academy: History's Strongest Demon King Reincarnates and Goes to School with His Descendants",
+        "maogaku",
+        "Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou",
+        "Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",
+        "Academia do Rei Demônio: O Rei Demônio mais forte da história reencarna e vai para a escola com seus descendentes",
+        "Kẻ Ngoại Lai Ở Học Viện Ma Vương: Ma Vương Mạnh Nhất Lịch Sử Tái Thế và Đi Học Cùng Các Hậu Duệ"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "mal-53446",
+      "name": "Campfire Cooking in Another World with My Absurd Skill",
+      "names": [
+        "Tondemo Skill de Isekai Hourou Meshi",
+        "Campfire Cooking in Another World with My Absurd Skills",
+        "Gourmet Adventure of Legendary Tamer",
+        "Hero Skill - Achats en ligne",
+        "Mengembara dan Memasak di Dunia Lain dengan Skil yang Absurd",
+        "Regarding the Display of an Outrageous Skill Which Has Incredible Powers",
+        "Tonsuki",
+        "Tondemo Skill de Isekai Hourou Meshi 2",
+        "Tondemo Skill de Isekai Hōrō Meshi",
+        "Tondemo Skill de Isekai Hōrō Meshi 2",
+        "Campfire Cooking in Another World with My Absurd Skill 2nd Season",
+        "Campfire Cooking in Another World with My Absurd Skill Season 2"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-40586",
+      "name": "I've Been Killing Slimes For 300 Years And Maxed Out My Level",
+      "names": [
+        "Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita",
+        "Ich habe 300 Jahre lang Schleim getötet und aus Versehen das höchste Level erreicht",
+        "Ich habe 300 Jahre lang Schleim getötet und aus Versehen das höchste Level erreicht 2",
+        "Shiranai Uchi ni Level Max ni Nattemashita",
+        "Slime 300",
+        "Slime Taoshite 300-nen",
+        "Tanpa Sadar Levelku Mentok Setelah Membasmi Slime Selama 300 Tahun",
+        "Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita: Sono Ni",
+        "La Sorcière invincible tueuse de Slime depuis 300 ans",
+        "I've Been Killing Slimes For 300 Years And Maxed Out My Level Season 2",
+        "I’ve Been Killing Slimes for 300 Years and Maxed Out My Level 2nd Season",
+        "I’ve Been Killing Slimes for 300 Years and Maxed Out My Level: Staffel 2"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-37984",
+      "name": "So I'm a Spider, So What?",
+      "names": [
+        "Kumo desu ga, Nani ka?",
+        "Ich bin eine Spinne, na und?",
+        "Kumo desu ga",
+        "Nani ka?",
+        "So I Am a Spider, What About It?",
+        "So I'm a Spider",
+        "So What?",
+        "kumoka",
+        "So I’m a Spider, What About It?",
+        "Tôi Là Nhện Đấy, Có Sao Không?"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-49891",
+      "name": "Reincarnated as a Sword",
+      "names": [
+        "Tensei shitara Ken deshita",
+        "TenKen",
+        "I Became the Sword by Transmigrating",
+        "I Was a Sword When I Reincarnated",
+        "TENKEN - Reincarnato in una spada",
+        "Tensei shitara Ken deshita 2",
+        "I Became the Sword by Transmigrating 2",
+        "I Was a Sword When I Reincarnated Season 2",
+        "I became the sword by transmigrating 2nd Season, TenKen 2",
+        "Reincarnated as a Sword 2",
+        "Reincarnated as a Sword 2nd Season",
+        "Reincarnated as a Sword II"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-49220",
+      "name": "Uncle From Another World",
+      "names": [
+        "Isekai Ojisan",
+        "Isekai Uncle",
+        "O Tio de Outro Mundo",
+        "Ojisan in Another World",
+        "Chú tôi trở về từ dị giới",
+        "Coma Héroïque dans un Autre Monde",
+        "Mi Tío es de Otro Mundo",
+        "Másvilági nagybátyám",
+        "Rođak s drugog svijeta",
+        "Strýček z jiného světa",
+        "Unchiul dintr-o altă lume"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-34599",
+      "name": "Made in Abyss",
+      "names": [
+        "mia",
+        "Made in Abyss Movie 1: Tabidachi no Yoake",
+        "Made in Abyss Movie 2: Hourou Suru Tasogare",
+        "Made in Abyss Movie 3: Fukaki Tamashii no Reimei",
+        "Made in Abyss: Retsujitsu no Ougonkyou",
+        "Made in Abyss: Mezameru Shinpi",
+        "Wyprodukowano w Otchłani",
+        "Đến từ Abyss",
+        "MADE IN ABYSS: Journey's Dawn",
+        "MADE IN ABYSS: Tabidachi no Yoake",
+        "Made In Abyss: Die Reise Beginnt",
+        "Made in Abyss Movie 1: Journey's Dawn"
+      ],
+      "year": 2017
+    },
+    {
+      "id": "mal-41025",
+      "name": "To Your Eternity",
+      "names": [
+        "Fumetsu no Anata e",
+        "A te, l'immortale",
+        "Fumeta",
+        "To You, the Immortal",
+        "Uma vida imortal",
+        "Untukmu yang Abadi",
+        "Your Immortal Self",
+        "Fumetsu no Anata e Season 2",
+        "Fumetsu no Anata e Season 3",
+        "Gửi em, người bất tử",
+        "Ku twej wieczności",
+        "Fumeta s2"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-53393",
+      "name": "Heavenly Delusion",
+      "names": [
+        "Tengoku Daimakyou",
+        "TDM",
+        "A Journey Beyond Heaven",
+        "Heavenly Delusion: Das verlorene Paradies",
+        "Heavenly Great Demon",
+        "TENGOKU-DAIMAKYO",
+        "Tengoku-Daimakyo The Animation",
+        "The Heaven Delusion",
+        "Heaven’s Great Magical Barrier",
+        "Tengoku-Daimakyo: Ilusão Celestial",
+        "The Grand Devil’s Cave of Heaven"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-54492",
+      "name": "The Apothecary Diaries",
+      "names": [
+        "Kusuriya no Hitorigoto",
+        "Şifacı Günceleri",
+        "Die Tagebücher der Apothekerin",
+        "Die Tagebücher der Apothekerin: Geheimnisse am Kaiserhof",
+        "Die Tagebücher der Apothekerin Season 2",
+        "Die Tagebücher der Apothekerin Staffel 2",
+        "Die Tagebücher der Apothekerin: Staffel 3 - Cour 1",
+        "Die Tagebücher der Apothekerin: Staffel 3 - Cour 2",
+        "Drugstore Soliloquy",
+        "Il Monologo della Speziale",
+        "Les Carnets de l'Apothicaire",
+        "Los diarios de la boticaria"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-52701",
+      "name": "Delicious in Dungeon",
+      "names": [
+        "Dungeon Meshi",
+        "A kazamata zamata",
+        "Dungeon Dining",
+        "Dungeon Food",
+        "Dungeon Meal",
+        "Dunmeshi",
+        "Gloutons & Dragons",
+        "Gloutons et Dragons",
+        "Tragones y Mazmorras",
+        "Dungeon Meshi: Senshi no Kantan Cooking!",
+        "Dungeon Meshi 2nd Season",
+        "Labužníci v kobce"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "mal-35062",
+      "name": "The Ancient Magus Bride",
+      "names": [
+        "Mahoutsukai no Yome",
+        "Kadim Büyücünün Gelini: Bir Yıldızı Bekleyenler",
+        "Die Braut des Magiers",
+        "Maho Yome",
+        "The Magician's Bride",
+        "Mahoutsukai no Yome: Hoshi Matsu Hito",
+        "Mahoutsukai no Yome: Nishi no Shounen to Seiran no Kishi",
+        "Mahoutsukai no Yome Season 2",
+        "Mahoutsukai no Yome Season 2 Part 2",
+        "Mahō Tsukai no Yome",
+        "Oblubienica czarnoksiężnika",
+        "Ancient Magus' Bride: Coloro che attendono una stella"
+      ],
+      "year": 2017
+    },
+    {
+      "id": "mal-2966",
+      "name": "Spice and Wolf",
+      "names": [
+        "Ookami to Koushinryou",
+        "S&W",
+        "SaW",
+        "S&W2",
+        "S&WII",
+        "SaW 2",
+        "SaWII",
+        "Aktar ve Kurt",
+        "Kurt ve Baharat",
+        "Merchant Meets Spicy Wolf",
+        "Ookami to Koshinryou",
+        "Sobre Lobos e Mercadores"
+      ],
+      "year": 2008
+    },
+    {
+      "id": "mal-25013",
+      "name": "Yona of the Dawn",
+      "names": [
+        "Akatsuki no Yona",
+        "AkaYona",
+        "Akatsuka no Yona: Yona of the Dawn",
+        "Akatsuki no Yona: The Girl Standing in the Blush of Dawn",
+        "The Girl Standing in the Blush of Dawn",
+        "Yona",
+        "Yona, la princesa del amanecer",
+        "Yona, princesa del amanecer",
+        "Yona, princesse de l'aube",
+        "Yona: The girl standing in the blush of dawn",
+        "la princesa del amanecer",
+        "yotd"
+      ],
+      "year": 2014
+    },
+    {
+      "id": "mal-30123",
+      "name": "Snow White with the Red Hair",
+      "names": [
+        "Akagami no Shirayuki-hime",
+        "A Branca de Neve com Cabelos Ruivos",
+        "Blancanieves Pelirroja",
+        "Die rothaarige Schneeprinzessin",
+        "Red-haired Princess Snow White",
+        "Shirayuki aux Cheveux Rouges",
+        "Snow White with the Red Hair (Season 1)",
+        "akagami",
+        "akagamihime",
+        "Akagami no Shirayuki-hime 2nd Season",
+        "Akagami no Shirayuki-hime: Nandemonai Takaramono, Kono Page",
+        "Shirayuki: Śnieżka o czerwonych włosach"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-28249",
+      "name": "The Heroic Legend of Arslan",
+      "names": [
+        "Arslan Senki (TV)",
+        "Arslan Senki",
+        "Arslan Senki (2015)",
+        "La Heroica Leyenda de Arslan",
+        "La heroica leyenda de Arislan",
+        "The Heroic Legend of Arslan (2015)",
+        "The Heroic Legend of Arslan (TV)",
+        "arsen tv",
+        "Arslan Senki (TV): Fuujin Ranbu",
+        "De Heroïsche Legende van Arslan",
+        "Les chroniques d`Arslân (2015)",
+        "Arislan"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-54724",
+      "name": "The Elusive Samurai",
+      "names": [
+        "Nige Jouzu no Wakagimi",
+        "Nigejozu no Wakagimi",
+        "Nigewaka",
+        "The Young Lord Who Is Skilled at Escaping",
+        "Nige Jouzu no Wakagimi 2nd Season",
+        "Héroe fugitivo",
+        "Nige Jouzu no Wakagimi (2026)",
+        "Nige Jouzu no Wakagimi 2",
+        "Nige Jōzu no Wakagimi 2",
+        "Nigewaka 2",
+        "The Elusive Samurai (2026)",
+        "The Elusive Samurai 2nd Season"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "mal-1195",
+      "name": "The Familiar of Zero",
+      "names": [
+        "Zero no Tsukaima",
+        "FoZ 2",
+        "ZnT 2",
+        "ZnT 3",
+        "Chowaniec Zero",
+        "El Familiar de Cero",
+        "Familiar of Zero",
+        "La Magia de Zero",
+        "Zero's Familiar",
+        "zero",
+        "zero1",
+        "znt"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-15583",
+      "name": "Date A Live",
+      "names": [
+        "DAL 3",
+        "DAL 4",
+        "DAL IV",
+        "DAL 5",
+        "dal",
+        "Date A Live: Date to Date",
+        "Date A Live II: Kurumi Star Festival",
+        "Date A Live II",
+        "Date A Live Movie: Mayuri Judgment",
+        "Date A Live III",
+        "Date A Live IV",
+        "Date A Live V"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "mal-11111",
+      "name": "Another",
+      "names": [
+        "Another: The Other - Inga",
+        "Another 0-kan",
+        "Another 00",
+        "Another OAD",
+        "Another OVA",
+        "Another The Other -Karma-",
+        "Another: Causa ed effetto",
+        "Another: Die Andere",
+        "Another: El otro",
+        "Another: Episode 0",
+        "Another: Inny - Karma",
+        "Another: The Other"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-934",
+      "name": "When They Cry - Higurashi",
+      "names": [
+        "Higurashi no Naku Koro ni",
+        "HnNKn",
+        "Cand plang cicadele",
+        "Cuando las Cigarras Lloran",
+        "Der Gesang der Zikaden",
+        "Higurashi",
+        "Higurashi When They Cry (2006 anime version)",
+        "Higurashi: Das Onikakushi Kapitel",
+        "Higurashi: Hinamizawa, Le Village Maudit",
+        "Higurashi: Hinamizawa, le village maudit (Questions)",
+        "Higurashi: When They Cry",
+        "Hinamizawa"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-14345",
+      "name": "Btooom!",
+      "names": [
+        "Btoom"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-38656",
+      "name": "Darwin's Game",
+      "names": [],
+      "year": 2020
+    },
+    {
+      "id": "mal-44961",
+      "name": "Platinum End",
+      "names": [
+        "Plaend"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-50273",
+      "name": "Tomodachi Game",
+      "names": [
+        "Friend Game",
+        "Friends Game",
+        "Friends Games",
+        "Tomodachi Game: Los juegos de la amistad"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-47194",
+      "name": "Summer Time Rendering",
+      "names": [
+        "Summertime Render",
+        "SR",
+        "STR",
+        "A Ilha das Sombras",
+        "Bright Sun - Dark Shadows",
+        "La Isla de las Sombras",
+        "Tajemnica wyspy",
+        "Time Shadows",
+        "Tajemství Ostrova Hitogashima"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-43439",
+      "name": "Shadows House",
+      "names": [
+        "Shadow House",
+        "Shadows House 2nd Season",
+        "Dinh Thự Bóng",
+        "Shadows House Second Season"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-13125",
+      "name": "From the New World",
+      "names": [
+        "Shinsekai yori",
+        "FTNW",
+        "SSY",
+        "Del nuevo mundo",
+        "Shin Sekai Yori (Del Nuevo Mundo)",
+        "Shin Sekai Yori: Do Novo Mundo",
+        "Shinsekai Yori: From the New World",
+        "Iš naujojo pasaulio"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-790",
+      "name": "Ergo Proxy",
+      "names": [
+        "EP",
+        "Ergo Proksi",
+        "ergo",
+        "proxy"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-339",
+      "name": "Serial Experiments Lain",
+      "names": [
+        "SEL",
+        "Lain",
+        "SE Lain",
+        "Serijiniai Eksperimentai Lain",
+        "Wirtualna Lain"
+      ],
+      "year": 1998
+    },
+    {
+      "id": "mal-43299",
+      "name": "Wonder Egg Priority",
+      "names": [
+        "WEP",
+        "WonEgg"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-467",
+      "name": "Ghost in the Shell: Stand Alone Complex",
+      "names": [
+        "Koukaku Kidoutai: Stand Alone Complex",
+        "GitSTV",
+        "SAC",
+        "SAC1",
+        "Ghost in the Shell SAC",
+        "Ghost in the Shell TV",
+        "Ghost in the Shell: Stand Alone Complex - Cidade Assombrada",
+        "GitS SAC",
+        "GitSSAC1",
+        "Koukaku Kidoutai SAC",
+        "Mobile Armoured Riot Police Stand Alone Complex",
+        "Kōkaku Kidōtai: Stand Alone Complex"
+      ],
+      "year": 2002
+    },
+    {
+      "id": "mal-46095",
+      "name": "Vivy: Fluorite Eye's Song",
+      "names": [
+        "Vivy: Fluorite Eye's Song Pilot",
+        "Vivy -Fluorite Eye’s Song- : PILOT MOVIE"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-42310",
+      "name": "Cyberpunk: Edgerunners",
+      "names": [
+        "Cyberpunk 2077 Edgerunners",
+        "Cyberpunk: Edgerunners 2",
+        "Cyberpunk: Mercenários",
+        "Saibāpanku ejjiran'nāzu",
+        "CYBERPUNK: EDGERUNNERS II"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-50709",
+      "name": "Lycoris Recoil",
+      "names": [
+        "Lyco Reco",
+        "Lycoris Recoil: Friends Are Thieves of Time.",
+        "Lyco Reco Short Movie",
+        "LycoReco Shorts",
+        "Lycoris Recoil Short Movie",
+        "Lycoris Recoil Short Movie Friends are thieves of time."
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-52034",
+      "name": "[Oshi no Ko]",
+      "names": [
+        "Anak Idola",
+        "Favorite Girl",
+        "Mein*Star",
+        "Moja Gwiazda",
+        "My Idol's Child",
+        "My Star",
+        "Oshi no Ko: Mein Star",
+        "[Oshi no Ko] Mother and Children",
+        "onk",
+        "[Oshi no Ko] 2nd Season",
+        "[Oshi no Ko] 3rd Season",
+        "[Oshi no Ko] 4th Season"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-60489",
+      "name": "Takopi's Original Sin",
+      "names": [
+        "Takopii no Genzai",
+        "Takopi und die Sache mit dem Glück",
+        "El pecado original de Takopi",
+        "Takopii no Genzai: Arigatou, Mata Ashita",
+        "Le péché originel de Takopi",
+        "Takopī no Genzai",
+        "Takopi’s Original Sin Movie",
+        "Takopi’s Orignal Sin: Thank You, See You Tomorrow"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "mal-58913",
+      "name": "The Summer Hikaru Died",
+      "names": [
+        "Hikaru ga Shinda Natsu",
+        "Der Sommer, in dem Hikaru starb",
+        "Hikanatsu",
+        "Hikaru ga Shinda Natsu 2nd Season",
+        "A nyár, amikor Hikaru meghalt",
+        "El verano en que Hikaru murió",
+        "El verano que Hikaru murió",
+        "L'estate in cui Hikaru è morto",
+        "Lato, kiedy umarł Hikaru",
+        "Léto, kdy umřel Hikaru",
+        "Mùa hè Hikaru chết",
+        "O Verão em que Hikaru Morreu"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "mal-9989",
+      "name": "AnoHana: The Flower We Saw That Day",
+      "names": [
+        "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai.",
+        "O Gün Gördüğümüz Çiçeğin Adını Hala Bilmiyoruz",
+        "Ano Hana",
+        "Ano Hana: A Flor que Vimos Naquele Dia",
+        "Ano Hana: Ancora non conosciamo il nome del fiore che abbiamo visto quel giorno",
+        "Ano Hi Mita Hana no Namae o Boku-tachi wa Mada Shiranai.",
+        "AnoHana: Die Blume",
+        "AnoHana: Die Blume, die Wir an Jenem Tag Sahen",
+        "Nadal nie znamy nazwy kwiatu",
+        "We Still Don't Know the Name of the Flower We Saw That Day.",
+        "Wir wissen noch immer nicht den Namen der Blume, die wir an jenem Tag gesehen haben.",
+        "die wir an jenem Tag sahen"
+      ],
+      "year": 2011
+    },
+    {
+      "id": "mal-6547",
+      "name": "Angel Beats!",
+      "names": [
+        "AB!",
+        "Angelo širdies dūžiai",
+        "Eņģeļa Pulss"
+      ],
+      "year": 2010
+    },
+    {
+      "id": "mal-28999",
+      "name": "Charlotte",
+      "names": [
+        "Charlotte (2015)"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-17895",
+      "name": "Golden Time",
+      "names": [
+        "GT"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "mal-30015",
+      "name": "ReLIFE",
+      "names": [
+        "ReLIFE: Final Arc"
+      ],
+      "year": 2016
+    },
+    {
+      "id": "mal-6045",
+      "name": "Kimi ni Todoke - From Me To You",
+      "names": [
+        "Kimi ni Todoke",
+        "Sana Ulaşmak",
+        "Arrivare a te",
+        "From Me to You",
+        "From Me to You: Kimi ni Todoke",
+        "KimiTodo",
+        "Llegando a ti",
+        "Pasiekti Tave",
+        "Reach You",
+        "Reaching You",
+        "Sawako",
+        "Sawako - Kimi ni Todoke"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "mal-37450",
+      "name": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "names": [
+        "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+        "AoButa",
+        "BGS",
+        "Bunny Girl Senpai",
+        "Puberty Syndrome: Abnormal Experiences During Adolescence Due to Sensitivity and Instability.",
+        "Rascal Dpes Not Dream Of Bunny Girl Senpai",
+        "Rascal does not Dream of Bunny Girl Senpai (Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai)",
+        "Seibuta",
+        "Seishun Buta Yarou wa Bunny Girl Senpai no Yume o Minai",
+        "That Adolescent Pig-Rascal Did Not Dream a Bunny-Girl Sempai",
+        "Seishun Buta Yarō wa Bunny Girl Senpai no Yume o Minai",
+        "Seishun Buta Yarō wa Bunny Girl-senpai no Yume wo Minai"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-48736",
+      "name": "My Dress-Up Darling",
+      "names": [
+        "Sono Bisque Doll wa Koi wo Suru",
+        "KiseKoi",
+        "More Than a Doll",
+        "Oyuncak Bebek Sevgilim",
+        "Project Cosplay",
+        "Projekt: cosplay",
+        "Sexy Cosplay Doll",
+        "Si Boneka Rias Sedang Jatuh Cinta",
+        "Sono Bisque Doll wa Koi o Suru",
+        "Sono Kisekae Ningyou wa Koi o Suru",
+        "Sono Kisekae Ningyou wa Koi wo Suru",
+        "Sono Bisque Doll wa Koi wo Suru Season 2"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-38680",
+      "name": "Fruits Basket (2019)",
+      "names": [
+        "Fruits Basket 1st Season",
+        "FB1",
+        "Fruba",
+        "Fruits Basket",
+        "Fruits Basket (Zenpen)",
+        "Fruits Basket Season One",
+        "Fruits Basket: Season 1",
+        "Furuba",
+        "fb s1",
+        "fruba1"
+      ],
+      "year": 2019
+    },
+    {
+      "id": "mal-48926",
+      "name": "Komi Can't Communicate",
+      "names": [
+        "Komi-san wa, Comyushou desu.",
+        "Comi san ha Comyusho desu",
+        "Comyushou Desu.",
+        "Komi",
+        "Komi cherche ses mots",
+        "Komi ne zna komunicirati",
+        "Komi-san no puede comunicarse",
+        "Komi-san wa",
+        "Komi-san wa, Communication Shougai desu.",
+        "Komi-san wa, Komyushou Desu.",
+        "Komi-san wa, Comyushou desu. 2nd Season",
+        "Comi-san wa Comyushō desu."
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-52305",
+      "name": "Tomo-chan Is a Girl!",
+      "names": [
+        "Tomo-chan wa Onnanoko!",
+        "Tomo",
+        "Tomo-Chan est une fille !"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-35860",
+      "name": "Teasing Master Takagi-san",
+      "names": [
+        "Karakai Jouzu no Takagi-san",
+        "Karakai Jozu No Takagi-san",
+        "Nicht schon wieder, Takagi-san",
+        "Skilled Teaser Takagi-san",
+        "Takagi-san: Experta en Bromas Pesadas",
+        "takagi",
+        "takagi-san s1",
+        "Karakai Jouzu no Takagi-san: Water Slide",
+        "Karakai Jouzu no Takagi-san 2",
+        "Karakai Jouzu no Takagi-san 3",
+        "Karakai Jouzu no Takagi-san Movie",
+        "Nhất quỷ Nhì ma, Thứ ba Takagi"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-42361",
+      "name": "Don't Toy with Me, Miss Nagatoro",
+      "names": [
+        "Ijiranaide, Nagatoro-san",
+        "Don't Toy with Me",
+        "Ijiranaide",
+        "Jangan main-main denganku, Nona Nagatoro Serangan Ke-2",
+        "Miss Nagatoro",
+        "Nagatoro-san",
+        "Neck mich nicht, Nagatoro-san",
+        "No me rayes, Nagatoro",
+        "Please don't bully me, Nagatoro",
+        "nagatoro",
+        "Arrête de me chauffer, Nagatoro",
+        "Please Don’t Bully Me, Nagatoro-san"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-53126",
+      "name": "My Love Story With Yamada-kun at Lv999",
+      "names": [
+        "Yamada-kun to Lv999 no Koi wo Suru",
+        "Loving Yamada at LV999!",
+        "My Love Story with Yamada-kun at Level 999",
+        "My Lv999 Love for Yamada-kun",
+        "Yamada-kun to Lv999 no Koi o Suru",
+        "yamada (2023)",
+        "Kocham Yamadę na 999 poziomie!",
+        "Mi amor por Yamada está al Nv. 999",
+        "Minha História de Amor com Yamada-kun Nível 999",
+        "Mon histoire d'amour avec Yamada à Lv999"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-44055",
+      "name": "Sasaki and Miyano",
+      "names": [
+        "Sasaki to Miyano",
+        "Sasaki & Miyano",
+        "Sasaki i Miyano",
+        "Sasaki y Miyano",
+        "Sasamiya",
+        "Sasaki to Miyano: Koi ni Kizuku Mae no Chotto Shita Hanashi.",
+        "Sasaki to Miyano Movie: Sotsugyou-hen",
+        "Sasaki & Miyano OVA",
+        "Sasaki and Miyano : Petite histoire avant qu’il réalise qu’il est amoureux",
+        "Sasaki and Miyano Episode 13",
+        "Sasaki and Miyano OVA",
+        "Sasaki and Miyano: A Little Story Before I Realized Love."
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-39533",
+      "name": "Given",
+      "names": [
+        "Given Movie 1",
+        "Given: Uragawa no Sonzai",
+        "Given Movie 2: Hiiragi Mix",
+        "Given Movie 3: Umi e",
+        "Given: 10th Mix",
+        "Given (2025)",
+        "Eiga Given",
+        "Given Movie",
+        "Given Ohne Titel",
+        "Given The Movie",
+        "Given le Film",
+        "Given - on the other hand"
+      ],
+      "year": 2019
+    },
+    {
+      "id": "mal-50416",
+      "name": "Skip and Loafer",
+      "names": [
+        "Skip to Loafer",
+        "Skip & Loafers",
+        "Skip to Loafer 2nd Season",
+        "Skip and Loafer 2",
+        "Skip and Loafer : Saison 2",
+        "Skip and Loafer Season 2",
+        "Skip and Loafer: Staffel 2",
+        "Skip and Loafer: Stagione 2",
+        "Skip and Loafer: Temporada 2",
+        "Skip to Loafer 2",
+        "Skip to Loafer Dai 2 Ki",
+        "Skip to Loafer Season 2"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-45613",
+      "name": "Shikimori's Not Just a Cutie",
+      "names": [
+        "Kawaii dake ja Nai Shikimori-san",
+        "Miss Shikimori is not just cute",
+        "SHIKIMORI Tidak Hanya Manis",
+        "Shikimori Is Not Just a Cutie",
+        "Shikimori n'est pas juste mignonne",
+        "That Girl Is Not Just Cute",
+        "shikimori",
+        "shikimorisan",
+        "Shikimori Không Chỉ Dễ Thương Thôi Đâu",
+        "Shikimori es más que una cara bonita",
+        "Shikimori-san Não é Apenas Uma Gracinha"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-50796",
+      "name": "Insomniacs After School",
+      "names": [
+        "Kimi wa Houkago Insomnia",
+        "Insomnia Sepulang Sekolah",
+        "Insomniaques",
+        "Kimisomu",
+        "Bezsenność po szkole",
+        "Kimi wa Hōkago Insomnia"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-27775",
+      "name": "Plastic Memories",
+      "names": [
+        "PlaMemo",
+        "puramemo"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-18153",
+      "name": "Beyond The Boundary",
+      "names": [
+        "Kyoukai no Kanata",
+        "Beyond the Boundary: Im Namen des zögernden Volkes - This is Justice",
+        "Beyond the Boundary: Kyokai no Kanata",
+        "Beyond the Boundary: Kyoukai no Kanata",
+        "Beyond the Horizon",
+        "Kyokai no Kanata",
+        "Kyokan",
+        "Megane Hen",
+        "Oltre il confine",
+        "Kyoukai no Kanata: Idol Saiban! Mayoi Nagara mo Kimi wo Sabaku Tami",
+        "Kyoukai no Kanata Movie 1: I'll Be Here - Kako-hen",
+        "Kyoukai no Kanata Movie 2: I'll Be Here - Mirai-hen"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "mal-13759",
+      "name": "The Pet Girl of Sakurasou",
+      "names": [
+        "Sakura-sou no Pet na Kanojo",
+        "SS",
+        "sakurasou",
+        "Sakura-sō no Pet na Kanojo"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-21995",
+      "name": "Blue Spring Ride",
+      "names": [
+        "Ao Haru Ride",
+        "Aoharaido",
+        "Youth Ride",
+        "aoha"
+      ],
+      "year": 2014
+    },
+    {
+      "id": "mal-14289",
+      "name": "Say \"I Love You\"",
+      "names": [
+        "Suki tte Ii na yo.",
+        "Sukinayo",
+        "Suki tte Ī na yo."
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-2034",
+      "name": "Lovely★Complex",
+      "names": [
+        "LC",
+        "Love Com",
+        "Bezvadná dvojka",
+        "Uroczy związek"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-32729",
+      "name": "Orange",
+      "names": [
+        "Orange: Mirai",
+        "Orange -Future-"
+      ],
+      "year": 2016
+    },
+    {
+      "id": "mal-34822",
+      "name": "Tsukigakirei",
+      "names": [
+        "As the Moon",
+        "As the Moon, So Beautiful",
+        "So Beautiful",
+        "The Moon Is Beautiful",
+        "Tsurei"
+      ],
+      "year": 2017
+    },
+    {
+      "id": "mal-37786",
+      "name": "Bloom Into You",
+      "names": [
+        "Yagate Kimi ni Naru",
+        "Eventually, I Will Become You",
+        "Eventually, I Will Become Yours",
+        "YagaKimi",
+        "Gdy zakwitnie w nas miłość"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-54744",
+      "name": "Alya Sometimes Hides Her Feelings in Russian",
+      "names": [
+        "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san",
+        "Alya flüstert mir auf Russisch süße Worte zu",
+        "Alya Next Door Sometimes Lapses into Russian",
+        "Alya a veces habla ruso para ocultar lo que siente",
+        "Alya a veces me susurra en ruso",
+        "Alya-san, who sits besides me and sometimes murmurs affectionately in Russian.",
+        "Arya Next Door Sometimes Lapses into Russian",
+        "Roshidere",
+        "The Neighboring Alya-san Who Sometimes Acts Affectionate and Murmuring in Russian",
+        "The Neighboring Arya-san Who Sometimes Acts Affectionate and Murmuring in Russian",
+        "Tokidoki Bosotto Roshia-go de Dereru Tonari no Alya-san",
+        "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "mal-50739",
+      "name": "The Angel Next Door Spoils Me Rotten",
+      "names": [
+        "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
+        "Aku Dimanjakan Tetanggaku yang Seperti Malaikat",
+        "Meu Anjo de Vizinha Me Mima Demais",
+        "Ototen",
+        "She Is the Neighbor Angel, I Am Spoild by Her",
+        "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2",
+        "Chouchouté par l'ange d'à côté",
+        "Thiên Sứ Nhà Bên",
+        "Chouchouté par l’ange d’à côté saison 2",
+        "Meu Anjo de Vizinha Me Mima Demais 2",
+        "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2nd Season",
+        "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken Dai 2 Ki"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-57524",
+      "name": "Makeine: Too Many Losing Heroines!",
+      "names": [
+        "Make Heroine ga Oosugiru!",
+        "Makeine",
+        "Too Many Losing Heroines!",
+        "Toooooo Many Losing Heroines",
+        "Make Heroine ga Oosugiru! 2nd Season",
+        "Make Heroine ga Ōsugiru!",
+        "Make Heroine ga Oosugiru! 2",
+        "Make Heroine ga Oosugiru! Season 2",
+        "Make Heroine ga Ōsugiru! 2",
+        "Makeine 2",
+        "Makeine: Too Many Losing Heroines! 2",
+        "Makeine: Too Many Losing Heroines! 2nd Season"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "mal-54714",
+      "name": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You",
+      "names": [
+        "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo",
+        "100 Girlfriends",
+        "100 Kanojo",
+        "100 Namoradas Que Te Amam Muuuuuito",
+        "100 Pacar yang Sungguh Sangat Amat Benar-benar Mencintaimu",
+        "100Kano",
+        "Hyakkano",
+        "Kimi no Koto ga Dai Dai Dai Dai Daisuki na Hyakunin no Kanojo",
+        "Le 100 ragazze che ti amano tanto tanto tanto tanto tanto",
+        "Really",
+        "Really Love You",
+        "The 100 Girlfriends Who Really"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-59845",
+      "name": "The Fragrant Flower Blooms With Dignity",
+      "names": [
+        "Kaoru Hana wa Rin to Saku",
+        "Güzel Kokulu Çiçekler Zarafetle Açar",
+        "BLOOM",
+        "Kaoru & Rin",
+        "Kaoru & Rin: So nah und doch so fern",
+        "Kaoru und Rin",
+        "La nobleza de las flores",
+        "Mirisni cvijet dostojanstveno cvate",
+        "The Fragrant Flowers Bloom with Dignity",
+        "Az illatos virág méltósággal virágzik",
+        "Hoa thơm kiêu hãnh",
+        "Kaoru i Rin: Rozkwitając z tobą"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "mal-51552",
+      "name": "My Happy Marriage",
+      "names": [
+        "Watashi no Shiawase na Kekkon",
+        "Meine ganz besondere Hochzeit: Meine Form des Glücks",
+        "Il mio matrimonio felice",
+        "Meine ganz besondere Hochzeit",
+        "Meu Casamento Feliz",
+        "Mi feliz matrimonio",
+        "Moj sretni brak",
+        "My Blissful Marriage",
+        "O Meu Casamento Feliz",
+        "Un heureux destin",
+        "WataKon",
+        "Watashino"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-50346",
+      "name": "Call of the Night",
+      "names": [
+        "Yofukashi no Uta",
+        "Canções da Noite",
+        "Call of the Night - Il Richiamo della Notte",
+        "El canto de la noche",
+        "Il richiamo della notte",
+        "Night Owl Song",
+        "Song of the Night Walkers",
+        "Zew nocy",
+        "Yofukashi no Uta Season 2",
+        "Call of the Night 2nd Season",
+        "Call of the Night : Saison 2",
+        "Call of the Night Season 2"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-3457",
+      "name": "Vampire Knight",
+      "names": [
+        "Vampir Şövalye",
+        "El Caballero Vampiro",
+        "Vampire Kishi",
+        "Vampire Knight 1",
+        "vk",
+        "vk1"
+      ],
+      "year": 2008
+    },
+    {
+      "id": "mal-35849",
+      "name": "Darling in the FranXX",
+      "names": [
+        "DitF",
+        "DarliFra"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-877",
+      "name": "Nana",
+      "names": [
+        "Nana tv"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-33255",
+      "name": "The Disastrous Life of Saiki K.",
+      "names": [
+        "La Vida Desastrosa de Saiki K.",
+        "Saiki K 1",
+        "Saiki Kusuo no Psi Nan",
+        "Saiki Kusuo no Psi Nan (2016)",
+        "Saiki Kusuo no Sainan",
+        "Saiki Kusuo no Sainan (2016)",
+        "saiki",
+        "saikik",
+        "saikikusuo",
+        "Cuộc sống khắc nghiệt của Saiki K.",
+        "La vie désastreuse de Saiki K.",
+        "Viața dezastruoasă a lui Saiki K."
+      ],
+      "year": 2016
+    },
+    {
+      "id": "mal-37105",
+      "name": "Grand Blue",
+      "names": [
+        "Büyük Mavi Rüya",
+        "Grand Blue Dreaming",
+        "Grand Blue Season 2",
+        "Grand Blue Season 3",
+        "Grand Blue 2",
+        "Grand Blue Dreaming 2nd Season",
+        "Grand Blue Dreaming : Saison 2",
+        "Grand Blue Dreaming Season 2",
+        "Grand Blue Dreaming: Staffel 2",
+        "Grand Blue Dreaming: Stagione 2",
+        "Grand Blue Dreaming: Temporada 2",
+        "Grand Blue S2"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-11843",
+      "name": "Daily Lives of High School Boys",
+      "names": [
+        "Danshi Koukousei no Nichijou",
+        "DKN",
+        "Nichibros",
+        "The Daily Lives of High School Boys",
+        "Danshi Kōkōsei no Nichijō",
+        "La vie quotidienne de lycéens"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-37171",
+      "name": "Asobi Asobase",
+      "names": [
+        "Asobi Asobase - workshop of fun -",
+        "Play and Let Play",
+        "asoaso",
+        "Asobi Asobase: Cosplay Taikai/Otona no Watashi e",
+        "Asobi Asobase - workshop of fun - OVA",
+        "Asobi Asobase OVA",
+        "Asobi Asobase: Cosplay Contest/To the Future Me",
+        "Asobi Asobase: Cosplay Convention / To My Future Self...",
+        "Play and Let Play (OVA)",
+        "asoaso ova"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-36296",
+      "name": "Hinamatsuri",
+      "names": [
+        "H.M.",
+        "Hina Festival",
+        "Hinamatsuri (2018)"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-10165",
+      "name": "Nichijou - My Ordinary Life",
+      "names": [
+        "Nichijou",
+        "Everyday",
+        "Everyday Life",
+        "My Ordinary Life",
+        "Nichijou TV",
+        "Nichijou: Nichijou no 0-wa",
+        "Nichijô : My Ordinary Life",
+        "Nichijō",
+        "My Ordinary Life Episode 0",
+        "Nichijou - My Ordinary Life Episode 0",
+        "Nichijou Episode 0",
+        "Nichijou OVA"
+      ],
+      "year": 2011
+    },
+    {
+      "id": "mal-1887",
+      "name": "Lucky☆Star",
+      "names": [
+        "Şanslı Yıldız",
+        "LSTV",
+        "L☆S",
+        "LS OVA",
+        "Estrela da Sorte",
+        "Lucky Star TV",
+        "Raki Suta",
+        "Lucky☆Star: Original na Visual to Animation",
+        "Ngôi sao may mắn",
+        "Szczęśliwa gwiazda",
+        "Lucky Star JK",
+        "Lucky Star OVA"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-849",
+      "name": "The Melancholy of Haruhi Suzumiya",
+      "names": [
+        "Suzumiya Haruhi no Yuuutsu",
+        "SHnY",
+        "A Melancolia de Haruhi Suzumiya",
+        "A Melancolia de Suzumiya Haruhi",
+        "Die Melancholie der Haruhi Suzumiya",
+        "Haruhi 1",
+        "Haruhi 2006",
+        "Haruhi S1",
+        "Haruhi Suzumijos Melancholija",
+        "Haruhi Suzumiya melanhoolia",
+        "La Malenconia d`Haruhi Suzumiya",
+        "La Malinconia Di Haruhi Suzumiya"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-5680",
+      "name": "K-On!",
+      "names": [
+        "Hafif Müzik Kulübü",
+        "K-ON! Season 1",
+        "Keion",
+        "k-on 1",
+        "K-On! Movie",
+        "K on 2",
+        "K-ON! Season 2",
+        "K-On!! 2nd Season",
+        "K-On!! Saison 2",
+        "K-On!!: Keikaku!",
+        "K-On!!: Plan!",
+        "Keion 2"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "mal-12189",
+      "name": "Hyouka",
+      "names": [
+        "Frozen Dessert",
+        "Hyoka",
+        "Hyou-ka: You can't escape",
+        "Hyouka: Forbidden Secrets",
+        "Ice-cream",
+        "The Niece of Time",
+        "Hyouka: Motsubeki Mono wa",
+        "Hyō-ka: You can't escape",
+        "Hyoka OVA",
+        "Hyou-ka OVA",
+        "Hyou-ka: You can't escape OVA",
+        "Hyouka 11.5"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-5081",
+      "name": "Bakemonogatari",
+      "names": [
+        "BMG",
+        "A Monster Story",
+        "Canavar Hikayeleri",
+        "Ghost Story",
+        "Ghostory",
+        "Monogatari",
+        "Monster Tale",
+        "Monstory",
+        "Phantom Stories",
+        "bakemono",
+        "mng s1",
+        "Monstrų Istorijos"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "mal-33206",
+      "name": "Miss Kobayashi's Dragon Maid",
+      "names": [
+        "Kobayashi-san Chi no Maid Dragon",
+        "Kobayashi-san",
+        "Kobayashi-san Chi no Maidragon",
+        "Maid Dragon",
+        "The Dragon Maid of Kobayashi-san",
+        "The Maid Dragon of Kobayashi-san",
+        "kobayashi",
+        "maidragon",
+        "Kobayashi-san Chi no Maid Dragon: Samishigariya no Ryuu",
+        "A Empregada-Dragão da Srta. Kobayashi",
+        "Empregada-Dragão Da Srta. Kobayashi",
+        "Miss Kobayashi’s Dragon Name"
+      ],
+      "year": 2017
+    },
+    {
+      "id": "mal-50380",
+      "name": "Ya Boy Kongming!",
+      "names": [
+        "Paripi Koumei",
+        "Imprezowicz Kongming",
+        "Paripi Kongming",
+        "Parmei",
+        "Party People Kongming",
+        "Party People Koumei",
+        "Paripi Koumei: Road to Summer Sonia",
+        "Paripi Kōmei",
+        "Paripi Kōmei Road to Summer Sonia",
+        "Ya Boy Kongming! Movie",
+        "Ya Boy Kongming! Road to Summer Sonia",
+        "Ya Boy Kongming!: Compilation Film"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-43692",
+      "name": "The Way of the Househusband",
+      "names": [
+        "Gokushufudou",
+        "Gokushufudou - Jakuzafőnökből háztartásbeli férj",
+        "De Yakuza a Amo de Casa",
+        "Godou",
+        "Gokushufudo",
+        "Gokushufudou Part 1",
+        "Gokushufudou: Tatsu Imortal",
+        "Gokushufudou: The Way of the House Husband",
+        "La Via del Grembiule",
+        "La Voie du Tablier",
+        "La via del grembiule - Lo yakuza casalingo",
+        "The Way of the Househusband Part 1"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-22789",
+      "name": "Barakamon",
+      "names": [],
+      "year": 2014
+    },
+    {
+      "id": "mal-16918",
+      "name": "Silver Spoon",
+      "names": [
+        "Gin no Saji",
+        "Ginsaji",
+        "Gin no Saji 2nd Season",
+        "Gin no Saji (2014)",
+        "Gin no Saji 2",
+        "Gin no Saji Dai-2-ki",
+        "Gin no Saji S2",
+        "Gin no Saji Second Season",
+        "Ginsaji 2",
+        "Ginsaji S2",
+        "Silver Spoon 2",
+        "Silver Spoon 2nd Season"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "mal-31646",
+      "name": "March Comes In Like a Lion",
+      "names": [
+        "3-gatsu no Lion",
+        "Sangatsu no Lion",
+        "Un marzo da leoni",
+        "sangatsu (2016)",
+        "3-gatsu no Lion 2nd Season",
+        "Jucătorul de shogi",
+        "3-gatsu no Lion (2017)",
+        "3-gatsu no Lion 2",
+        "3-gatsu no Lion S2",
+        "March Come in Like a Lion Staffel 2",
+        "March Comes In Like A Lion 2nd Season",
+        "March Comes In Like a Lion (2017)"
+      ],
+      "year": 2016
+    },
+    {
+      "id": "mal-4081",
+      "name": "Natsume's Book of Friends",
+      "names": [
+        "Natsume Yuujinchou",
+        "El Libro de los Amigos de Natsume",
+        "Natsume",
+        "Natsume 1",
+        "Natsume Yujin-cho",
+        "Natsume's Book of Friends Season 1",
+        "O Livro de Amigos de Natsume",
+        "Pakt der Yokai",
+        "ny",
+        "ny1",
+        "nyc",
+        "Natsume Yuujinchou: Itsuka Yuki no Hi ni"
+      ],
+      "year": 2008
+    },
+    {
+      "id": "mal-457",
+      "name": "Mushishi",
+      "names": [
+        "Bug Master",
+        "Mushi",
+        "Mushi-Shi : The Cure Lies in the Curse",
+        "Mushishi: The Next Chapter",
+        "Mushi-Shi: Mestre de Ninguém",
+        "Trùng Sư",
+        "Zaklinacz Robaków",
+        "Mushishi: Zoku-Shō"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "mal-25835",
+      "name": "Shirobako",
+      "names": [
+        "White Box",
+        "SHIROBAKO: Ekusodasu! Dai-ichi-wa Shutsu-Tokyo",
+        "SHIROBAKO: Dai-san Hikou Shoujo-tai Dai-ichi-wa",
+        "Shirobako Movie: C96 Gentei Gekijou Maeuriken Kokuchi Eizou",
+        "Shirobako Movie",
+        "SHIROBAKO: Exodus! Episode 1: Exit Tokyo",
+        "SHIROBAKO: The Third Girls Aerial Squad Episode 1",
+        "Gekijouban Shirobako: C96 Gentei Gekijou Maeuriken Kokuchi Eizou",
+        "Gekijou Shirobako",
+        "Gekijouban Shirobako",
+        "Gekijōban Shirobako",
+        "SHIROBAKO the Movie"
+      ],
+      "year": 2014
+    },
+    {
+      "id": "mal-27989",
+      "name": "Sound! Euphonium",
+      "names": [
+        "Hibike! Euphonium",
+        "Eupho",
+        "Euphonium",
+        "Ufonium",
+        "Hibike! Euphonium 2",
+        "Hibike! Euphonium Movie 1: Kitauji Koukou Suisougaku-bu e Youkoso",
+        "Hibike! Euphonium Movie 2: Todoketai Melody",
+        "Hibike! Euphonium Movie: Photo Session e Youkoso",
+        "Hibike! Euphonium Movie 3: Chikai no Finale",
+        "Hibike! Euphonium: Ensemble Contest-hen",
+        "Hibike! Euphonium 3",
+        "Résonne ! Euphonium"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-12531",
+      "name": "Kids on the Slope",
+      "names": [
+        "Sakamichi no Apollon",
+        "Apollo on the Slope",
+        "Sakamichi no Aporon",
+        "apollon",
+        "Wzgórze Apolla"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-47917",
+      "name": "Bocchi the Rock!",
+      "names": [
+        "BTR",
+        "BTR2",
+        "Bozaro",
+        "Bocchi the Rock! Movie",
+        "Bocchi the Rock! 2nd Season",
+        "BOCCHI THE ROCK! Compilation Movies",
+        "BOCCHI THE ROCK! Movie 1",
+        "BOCCHI THE ROCK! Recap",
+        "BOCCHI THE ROCK! Recap Part 1",
+        "BOCCHI THE ROCK! Recap Part 1 & 2",
+        "BOCCHI THE ROCK! THEATER COMPILATION",
+        "Bocchi the Rock! (Movies)"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-37976",
+      "name": "Zombie Land Saga",
+      "names": [
+        "zls",
+        "Zombieland Saga Movie: Yumeginga Paradise",
+        "Gekijouban Zombieland Saga: Yumeginga Paradise",
+        "Gekijōban Zombieland Saga: Yumeginga Paradise",
+        "Paraíso da Galáxia dos Sonhos",
+        "ZOMBIE LAND SAGA: Yumeginga Paradise",
+        "Zombie Land Saga Movie",
+        "Zombie Land Saga: Dream Galactic Paradise",
+        "Zombie Land Saga: Paraíso de la Galaxia de los Sueños"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-245",
+      "name": "Great Teacher Onizuka",
+      "names": [
+        "Harika Öğretmen Onizuka",
+        "GTO",
+        "Didysis mokytojas Onizuka",
+        "El Gran Profesor Onizuka",
+        "G.T.O. - Great Teacher Onizuka",
+        "GTO - The Animation",
+        "Nuostabusis Mokytojas Onizuka",
+        "Thầy giáo vĩ đại Onizuka",
+        "Wspaniały belfer Onizuka"
+      ],
+      "year": 1999
+    },
+    {
+      "id": "mal-7674",
+      "name": "Bakuman.",
+      "names": [
+        "Bakuman Season 1",
+        "Bakuman. 1st Series",
+        "Bakuman. 2nd Season",
+        "Bakuman. 3rd Season",
+        "Bakuman 2",
+        "Bakuman S2",
+        "Bakuman Saison 2",
+        "Bakuman Season 2",
+        "Bakuman Staffel 2",
+        "Bakuman. (2011)",
+        "Bakuman. 2nd Series",
+        "Bakuman 3"
+      ],
+      "year": 2010
+    },
+    {
+      "id": "mal-1698",
+      "name": "Nodame Cantabile",
+      "names": [
+        "NC",
+        "NC1",
+        "NC2",
+        "Nodame",
+        "noda",
+        "Nodame Cantabile: Paris-hen",
+        "Nodame Cantabile (2009)",
+        "Nodame Cantabile 2",
+        "Nodame Cantabile Pari Hen",
+        "Nodame Cantabile Paris Chapter",
+        "Nodame Cantabile: Paris",
+        "Nodame Cantabile: Paris (TV)"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-46352",
+      "name": "Blue Period",
+      "names": [
+        "Modra faza",
+        "Periodo Azul",
+        "The Blue Period",
+        "Kék korszak",
+        "Modré období"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-34798",
+      "name": "Laid-Back Camp",
+      "names": [
+        "Yuru Camp△",
+        "Beztroski Kemping",
+        "Laid-Back Camp - Au Grand Air",
+        "Laid-Back Camp, O Filme",
+        "Yuru Camp: Au grand air",
+        "Yuru Kyan",
+        "Yuru Camp△ Season 2",
+        "Yuru Camp△ Movie",
+        "Yuru Camp△ Season 3",
+        "Yuru Camp△ Season 4",
+        "Beztroski kemping Sezon 2",
+        "LAID-BACK CAMP SEASON2"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-17549",
+      "name": "Non Non Biyori",
+      "names": [
+        "Non Non Biyori (Saison 1)",
+        "Nyanpasu",
+        "nnb",
+        "Non Non Biyori: Okinawa e Ikukoto ni Natta",
+        "Non Non Biyori Movie: Vacation",
+        "Non Non Biyori (2014)",
+        "Non Non Biyori OAD",
+        "Non Non Biyori OVA",
+        "Non Non Biyori: We're Going To Okinawa",
+        "nnb ova",
+        "Gekijouban Non Non Biyori: Vacation",
+        "Gekijōban Non Non Biyori: Vacation"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "mal-37141",
+      "name": "Cells at Work!",
+      "names": [
+        "Hataraku Saibou",
+        "CaW s1",
+        "CaW s2",
+        "Cells at Work! Lavori in corpo",
+        "Cells at Work! TV",
+        "Hataraku Saibou (2018)",
+        "Lavori in corpo",
+        "Les Brigades Immunitaires",
+        "Células no Trabalho",
+        "Hataraku Saibō",
+        "Hataraku Saibō (2018)",
+        "Cells at Work! 2"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-28171",
+      "name": "Food Wars! Shokugeki no Souma",
+      "names": [
+        "Shokugeki no Souma",
+        "Food Wars ! Shokugeki no Soma",
+        "Food Wars!",
+        "Food Wars! Battaglie culinarie",
+        "Food Wars! The First Plate",
+        "Guerras de Comida",
+        "Shokugeki no Soma",
+        "Voedselgevecht!",
+        "Shokugeki no Souma: Ni no Sara",
+        "Shokugeki no Souma: San no Sara",
+        "Shokugeki no Souma: Ni no Sara OVA",
+        "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-32542",
+      "name": "Haven't You Heard? I'm Sakamoto",
+      "names": [
+        "Sakamoto desu ga?",
+        "Gak Pernah Dengar Nama Aku Sakamoto?",
+        "Haven't You Heard? I'm Sakamoto (Sakamoto desu ga?)",
+        "Sakamoto, pour vous servir !",
+        "sakaga",
+        "Soy Sakamoto, ¿por?",
+        "¿Has oído algo sobre mí? soy Sakamoto"
+      ],
+      "year": 2016
+    },
+    {
+      "id": "mal-66",
+      "name": "Azumanga Daioh",
+      "names": [
+        "Azumanga Daiou The Animation",
+        "AD",
+        "AzuDai",
+        "AZ Manga King",
+        "Azu Manga Daioh: The Animation",
+        "Azudai TV",
+        "Azumanga",
+        "Azumanga Daiou",
+        "Azumanga Daiou The Animation (2002)",
+        "azu",
+        "Azumanga Daiō The Animation (2002)",
+        "Nữ Sinh Trung Học"
+      ],
+      "year": 2002
+    },
+    {
+      "id": "mal-10162",
+      "name": "Bunny Drop",
+      "names": [
+        "Usagi Drop",
+        "White Rabbit Candy",
+        "usadoro",
+        "usadro",
+        "Un drôle de père",
+        "Zagubiony Króliczek"
+      ],
+      "year": 2011
+    },
+    {
+      "id": "mal-35839",
+      "name": "A Place Further Than The Universe",
+      "names": [
+        "Sora yori mo Tooi Basho",
+        "A Story That Leads to the Antarctica",
+        "Sora Yori mo Tooi Basho: A Story That Leads to the Antarctica",
+        "Uchuu Yorimo Toui Basho",
+        "Uchuu yori mo Tooi Basho",
+        "YORIMOI",
+        "sorayori",
+        "Sora Yorimo Tōi Basho",
+        "Sora Yorimo Tōi Basho - A Story that leads to the Antarctica",
+        "Vzdálenější než vesmír"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-15",
+      "name": "Eyeshield 21",
+      "names": [
+        "Eye Shield 21 - Le Yard de vaincre !",
+        "e21",
+        "es21"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "mal-22",
+      "name": "The Prince of Tennis",
+      "names": [
+        "Tennis no Oujisama",
+        "PoT",
+        "PoT TV",
+        "TnO",
+        "Il principe del tennis",
+        "Prince of Tennis",
+        "TeniPuri",
+        "Tenisin Prensi",
+        "Tennis no Oujisama: Sonzoku Yama no Hi",
+        "Tennis no Oujisama Movie 1: Futari no Samurai - The First Game",
+        "Tennis no Oujisama: Atobe kara no Okurimono - Kimi ni Sasageru Tennis Prince Matsuri",
+        "Tennis no Oujisama: Zenkoku Taikai-hen"
+      ],
+      "year": 2001
+    },
+    {
+      "id": "mal-627",
+      "name": "Major",
+      "names": [
+        "Major S1",
+        "Major 1st Season",
+        "Major Season 1"
+      ],
+      "year": 2004
+    },
+    {
+      "id": "mal-185",
+      "name": "Initial D",
+      "names": [
+        "Initial D First Stage",
+        "ID",
+        "ID1st",
+        "IDFS",
+        "Inisharu Di",
+        "Initial D 1st Stage",
+        "Initial D: Primera Temporada",
+        "Initial D: Stage 1",
+        "ini-d",
+        "Initial D: 1e Étape",
+        "Initial D: Supera el Límite de Velocidad Temporada 1"
+      ],
+      "year": 1998
+    },
+    {
+      "id": "mal-21185",
+      "name": "Baby Steps",
+      "names": [
+        "Baby Steps 2nd Season",
+        "Baby Steps (2015)",
+        "Baby Steps 2",
+        "Baby Steps Saison 2",
+        "Baby Steps Second Season",
+        "Baby Steps Temporada 2",
+        "Baby Steps: Season 2",
+        "babysteps s2"
+      ],
+      "year": 2014
+    },
+    {
+      "id": "mal-55318",
+      "name": "Medalist",
+      "names": [
+        "Medalist 2nd Season",
+        "Medalist Movie",
+        "Medalist (2026)",
+        "Medalist 2",
+        "Medalist : Saison 2",
+        "Medalist Season 2",
+        "Medalist: Staffel 2",
+        "Medalist: Stagione 2",
+        "Medalist: Temporada 2",
+        "Gekijouban Medalist",
+        "Gekijōban Medalist"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "mal-135",
+      "name": "Hikaru no Go",
+      "names": [
+        "HikaGo",
+        "HnG",
+        "Hikaru's Go",
+        "Hikaru no Go: Sabaki no Ikkyoku! Inishie no Hana yo Sake!!",
+        "Hikaru no Go: Memories",
+        "Hikaru və go",
+        "Hikaru no Go Special",
+        "Hikaru no Go Tokubetsu Hen: Sabaki no Ikkyoku! Inishie no Hana yo Sake!!",
+        "Hikaru no Go: Special Edition - Match of Justice! The Ancient Flower Blooms!",
+        "Hikaru no Go: Tokubetsu-hen - Sabaki no Ichikyoku! Inishie no Hana yo Sake!!",
+        "Jump Festa 2002",
+        "Match of Justice! The Ancient Flower Blooms!!"
+      ],
+      "year": 2001
+    },
+    {
+      "id": "mal-80",
+      "name": "Mobile Suit Gundam",
+      "names": [
+        "Kidou Senshi Gundam",
+        "MSG",
+        "First Gundam",
+        "Gundam",
+        "Il ritorno di Gundam",
+        "MSG: 0079",
+        "Mobile Soldier Gundam",
+        "Mobile Suit Gundam 0079",
+        "Mobile Suit Gundam: Il ritorno di Gundam",
+        "gundam 79",
+        "gundam1",
+        "Kidō Senshi Gundam"
+      ],
+      "year": 1979
+    },
+    {
+      "id": "mal-90",
+      "name": "Mobile Suit Gundam Wing",
+      "names": [
+        "Shin Kidou Senki Gundam Wing",
+        "GW",
+        "Ajnehat AL-Kandam",
+        "Gundam W",
+        "Gundam Wing",
+        "Gundam Wing TV",
+        "Gundam: Shin Kidou Senki Gundam Wing",
+        "Kombinezon Bojowy Gundam Wing",
+        "Mobile Suit Gundam W",
+        "New Mobile Report Gundam Wing",
+        "New Mobile Report Gundam-W",
+        "New Mobile War Century: Gundam Wing"
+      ],
+      "year": 1995
+    },
+    {
+      "id": "mal-93",
+      "name": "Mobile Suit Gundam SEED",
+      "names": [
+        "Kidou Senshi Gundam SEED",
+        "G SEED",
+        "GS",
+        "Gundam S",
+        "Gundam SEED",
+        "Gundam SEED TV",
+        "Gundam: Kidou Senshi Gundam SEED",
+        "Seed",
+        "Kidō Senshi Gundam SEED"
+      ],
+      "year": 2002
+    },
+    {
+      "id": "mal-2581",
+      "name": "Mobile Suit Gundam 00",
+      "names": [
+        "Kidou Senshi Gundam 00",
+        "G00 S1",
+        "G00",
+        "Gundam 00",
+        "Gundam Double O",
+        "Gundam Double Oh",
+        "Gundam dobbelt null",
+        "Gundam: Kidou Senshi Gundam 00",
+        "Kido Senshi Gundam 00",
+        "Kidou Senshi Gandamu Daburuou",
+        "Kidou Senshi Gundam Double O",
+        "Mobile Suit Gundam 00 Season 1"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-31251",
+      "name": "Mobile Suit Gundam: Iron-Blooded Orphans",
+      "names": [
+        "Kidou Senshi Gundam: Tekketsu no Orphans",
+        "G-Tekketsu",
+        "Gundam IBO",
+        "Gundam: Tekketsu no Orphans",
+        "Mobile Suit Gundam IBO",
+        "Mobile Suit Gundam: Tekketsu no Orphans",
+        "iron blooded orphans",
+        "Gundam: Sirotci s železnou krví",
+        "Kidō Senshi Gundam: Tekketsu no Orphans"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "mal-49828",
+      "name": "Mobile Suit Gundam: The Witch from Mercury",
+      "names": [
+        "Kidou Senshi Gundam: Suisei no Majo",
+        "G Witch",
+        "Gundam: Suisei no Majo",
+        "Mobile Suit Gundam: Penyihir dari Mercury",
+        "Kidō Senshi Gundam: Suisei no Majo"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-60449",
+      "name": "Mobile Suit Gundam GQuuuuuuX",
+      "names": [
+        "Kidou Senshi Gundam: GQuuuuuuX",
+        "Mobile Suit Gundam G-Quax",
+        "Mobile Suit Gundam GQuuuuuuX -Beginning-",
+        "Kidō Senshi Gundam GQuuuuuuX"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "mal-22729",
+      "name": "Aldnoah.Zero",
+      "names": [
+        "A.Z",
+        "A.Z2",
+        "ALDNOAH.ZERO: Let Justice Be Done, Though The Heavens Fall.",
+        "ald0",
+        "Aldnoah.Zero Part 2",
+        "ALDNOAH.ZERO (2015)",
+        "ALDNOAH.ZERO 2nd",
+        "ALDNOAH.ZERO 2nd Cour",
+        "ALDNOAH.ZERO Season 2",
+        "Aldnoah.Zero (Saison 2)",
+        "Aldnoah.Zero (Temporada 2)",
+        "Aldnoah.Zero 2"
+      ],
+      "year": 2014
+    },
+    {
+      "id": "mal-237",
+      "name": "Eureka Seven",
+      "names": [
+        "Koukyoushihen Eureka Seven",
+        "E7",
+        "Eureka",
+        "Eureka 7",
+        "Eureka Seven Psalms of Planets",
+        "Eureka Siete: Salmos de los planetas",
+        "Koukyoushihen",
+        "Psalms of Planets Eureka Seven",
+        "Symphonic Poem Eureka Seven",
+        "Koukyoushihen Eureka Seven: Pocket ga Niji de Ippai",
+        "Kōkyō Shihen Eureka Seven",
+        "Eureka 7 Movie"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "mal-71",
+      "name": "Full Metal Panic!",
+      "names": [
+        "FMP",
+        "FMP1",
+        "Furumeta",
+        "Full Metal Panic! Movie 1: Boy Meets Girl",
+        "Full Metal Panic! Movie 2: One Night Stand",
+        "Full Metal Panic! Movie 3: Into the Blue",
+        "Full Metal Panic! Director's Cut - Boy Meets Girl",
+        "Full Metal Panic! Movie 1",
+        "Full Metal Panic!: Boy Meets Girl",
+        "Full Metal Panic! Director's Cut - One Night Stand",
+        "Full Metal Panic! Movie 2",
+        "Full Metal Panic!: One Night Stand"
+      ],
+      "year": 2002
+    },
+    {
+      "id": "mal-10793",
+      "name": "Guilty Crown",
+      "names": [
+        "GC",
+        "Guilty Crown: Lost Christmas - An Episode of Port Town",
+        "Kaltės karūna",
+        "GUILTY CROWN: Lost Christmas",
+        "Guilty Crown OVA",
+        "gc ova"
+      ],
+      "year": 2011
+    },
+    {
+      "id": "mal-2747",
+      "name": "Astro Boy",
+      "names": [
+        "Tetsuwan Atom",
+        "Astro Boy (1963)",
+        "Atom",
+        "Mighty Atom",
+        "Tetsuwan Atom (1963)",
+        "Tetsuwan Atomu",
+        "Tetsuwan Atom: Uchuu no Yuusha",
+        "Tetsuwan Atom (1980)",
+        "Tetsuwan Atom: Ao Kishi no Kan",
+        "Tetsuwan Atom: Chikyuu Saigo no Hi",
+        "Tetsuwan Atom: Ivan no Wakusei - Robot to Ningen no Yuujou",
+        "Tetsuwan Atom: Atom Tanjou no Himitsu"
+      ],
+      "year": 1963
+    },
+    {
+      "id": "mal-8687",
+      "name": "Doraemon",
+      "names": [
+        "Doraemon (2005)",
+        "Doraemon : Saison 2",
+        "Doraemon: Gadget Cat from the Future",
+        "NEW Doraemon"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "mal-530",
+      "name": "Sailor Moon",
+      "names": [
+        "Bishoujo Senshi Sailor Moon",
+        "Ay Savaşçısı",
+        "SM",
+        "Lua Navegante",
+        "Navegante da Lua",
+        "Pretty Guardian Sailor Moon",
+        "Pretty Soldier Sailor Moon",
+        "Sailor Moon Classic",
+        "Sailor Moon Season 1",
+        "Sailor Moon: Het meisje met de macht van de maannevel",
+        "bssm",
+        "sm1"
+      ],
+      "year": 1992
+    },
+    {
+      "id": "mal-235",
+      "name": "Detective Conan",
+      "names": [
+        "Meitantei Conan",
+        "Dedektif Conan: Yüzyılın Son Sihirbazı",
+        "Dedektif Conan: Semaya Gerisayım",
+        "Dedektif Conan: Baker Sokağı Hayaleti",
+        "Dedektif Conan: Gizemli Avcı",
+        "Dedektif Conan: Gözlerinin Esiriyim",
+        "Detektiv Conan: Jagd auf das mysteriöse Weltraummonster",
+        "Das Komplott über dem Ozean",
+        "Detektiv Conan - 9. Film: Das Komplott über dem Ozean",
+        "Detektiv Conan Film 9: Das Komplott über dem Ozean",
+        "Detektiv Conan: Das Komplott über dem Ozean",
+        "Detektiv Conan - 16. Film: Der 11. Stürmer"
+      ],
+      "year": 1996
+    },
+    {
+      "id": "mal-552",
+      "name": "Digimon Adventure",
+      "names": [
+        "Digimon Adventure - A Última Evolução Kizuna",
+        "DA02",
+        "Digimon",
+        "Digimon 01",
+        "Digimon 1st Season",
+        "Digimon Adventure 01",
+        "Digimon: Digital Monsters",
+        "Digimon: Digital Monsters Season 1",
+        "Digimon: Digitala Monster",
+        "Digimon: Digitale Monstre",
+        "Digimonai",
+        "Digimoni"
+      ],
+      "year": 1999
+    },
+    {
+      "id": "mal-481",
+      "name": "Yu☆Gi☆Oh! Duel Monsters",
+      "names": [
+        "König der Spiele",
+        "YGO",
+        "YuGiOh",
+        "Yu-Gi-Oh! Overload",
+        "Yu-Gi-Oh! a Toi de Jouer!",
+        "Yugiou",
+        "Yuu Gi Ou!",
+        "Yuu Gi Ou: Duel Monsters",
+        "Yū Gi Ō: Duel Monsters"
+      ],
+      "year": 2000
+    },
+    {
+      "id": "mal-288",
+      "name": "Beyblade",
+      "names": [
+        "Bakuten Shoot Beyblade",
+        "Beibleidai",
+        "Bakuten Shoot Beyblade 2002",
+        "Beyblade - latające dyski",
+        "Beyblade 2002",
+        "Beyblade V Force",
+        "Beyblade: Beyblade V-Force"
+      ],
+      "year": 2001
+    },
+    {
+      "id": "mal-508",
+      "name": "Hamtaro",
+      "names": [
+        "Tottoko Hamtarou",
+        "Hamtaro - Kleine Hamsters, Grote Avonturen",
+        "Hamtaro - Pequenos Hamsters, Grandes Aventuras",
+        "Hamtaro - Petits Hamsters, Grandes Aventures",
+        "Hamtaro - Piccoli criceti, grandi avventure",
+        "Hamtaro : P'tits Hamsters, Grandes Aventures",
+        "Tottoko Hamtaro Dechu",
+        "Tottoko Hamutaro",
+        "Trotting Hamtaro",
+        "Tottoko Hamtarou: Anime Dechu!",
+        "Tottoko Hamtarou Movie 1: Ham-Ham Land Daibouken",
+        "Tottoko Hamtarou Movie 2: Ham-Ham Hamuuja! Maboroshi no Princess"
+      ],
+      "year": 2000
+    },
+    {
+      "id": "mal-966",
+      "name": "Crayon Shin-chan",
+      "names": [
+        "Shin-Chan - Operação Resgate",
+        "Shin-Chan - Transformação Animal em Kasukabe",
+        "Shin Chan - Crash! Königreich Kritzel und fast vier Helden",
+        "Shin Chan",
+        "Crayon Shin-chan Movie 01: Action Kamen vs. Haigure Maou",
+        "Crayon Shin-chan: Action Kamen vs Haigure Maô",
+        "Crayon Shin-chan Movie 02: Buriburi Oukoku no Hihou",
+        "Crayon Shin-chan: Buriburi Ōkoku no Hihō",
+        "Crayon Shin-chan Movie 03: Unkokusai no Yabou",
+        "Crayon Shin-chan: Unkokusai no Yabō",
+        "Crayon Shin-chan Movie 04: Henderland no Daibouken",
+        "Crayon Shin-chan: Henderland no Daibōken"
+      ],
+      "year": 1992
+    },
+    {
+      "id": "mal-2225",
+      "name": "Heidi",
+      "names": [
+        "Alps no Shoujo Heidi",
+        "Heidi: Heidi zurück in den Bergen",
+        "Heiða í Ölpunum",
+        "Heidi - Ein Sommer voller Glück",
+        "Heidi: Ein Sommer voll Glück",
+        "WMT",
+        "De Avonturen Van Heidi",
+        "Heidi, Girl of the Alps",
+        "Heidi, la bambina delle Alpi",
+        "Heidi: Heidi geht nach Frankfurt",
+        "Heidi: Heidi in den Bergen",
+        "The Story of Heidi"
+      ],
+      "year": 1974
+    },
+    {
+      "id": "mal-2571",
+      "name": "Maya the Bee",
+      "names": [
+        "Mitsubachi Maya no Bouken",
+        "Arı Maya",
+        "Die Biene Maja - Ihre schönsten Abenteuer",
+        "A Abelha Maia",
+        "Abeja Maya",
+        "Abelha Maia",
+        "Adventures of Maya the Honeybee",
+        "Biene Maya",
+        "Die Biene Maja",
+        "L'Abella Maia",
+        "L'Apemaia",
+        "La Abeja Maya"
+      ],
+      "year": 1975
+    },
+    {
+      "id": "mal-2156",
+      "name": "Bakugan Battle Brawlers",
+      "names": [
+        "Bakugan Szörny Bunyósok",
+        "Bakugan Szörny Bunyósok: Új Vestroia",
+        "Bakugan: Mechtanium kitörés",
+        "Bakugan",
+        "Bakugan - Guerreiros da Batalha",
+        "Bakugan - Spieler des Schicksals",
+        "Bakugan Kamp Klanen",
+        "Bakugan Savascilari",
+        "Bakuganas",
+        "Los Guerreros Bakugan",
+        "Los Peleadores de la Batalla Bakugan",
+        "Bakugan Battle Brawlers: New Vestroia"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-232",
+      "name": "Cardcaptor Sakura",
+      "names": [
+        "Sakura a caçadora de cartas",
+        "Sakura, la Caçadora de Cartes",
+        "Sakura, la caçadora de cartes: Les cartes transparents",
+        "CCS",
+        "CCS TV",
+        "CCS2",
+        "CCSCC",
+        "CCSakura",
+        "Card Captors",
+        "Clow Card Chapter",
+        "Clow Master Sakura",
+        "Pesca la tua carta Sakura"
+      ],
+      "year": 1998
+    },
+    {
+      "id": "mal-210",
+      "name": "Ranma ½",
+      "names": [
+        "Ranma 1/2",
+        "Ranma 1/2 Nettouhen",
+        "Ranma Nibun no Ichi",
+        "Ranma ½: Nettou Uta Gassen",
+        "Ranma ½: Chuugoku Nekonron Daikessen! Okite Yaburi no Gekitou-hen!!",
+        "Ranma ½: Kessen Tougenkyou! Hanayome wo Torimodose!",
+        "Ranma ½: Totteoki Talk - Best of Memories",
+        "Ranma ½: 1994 Music Calendar",
+        "Ranma ½: Chou Musabetsu Kessen! Ranma Team vs. Densetsu no Houou",
+        "Ranma ½: Yomigaeru Kioku",
+        "Ranma ½: DoCo Music Video",
+        "Ranma ½: Battle ga Ippai 29-nin no Korinai Yatsura"
+      ],
+      "year": 1989
+    },
+    {
+      "id": "mal-1470",
+      "name": "City Hunter",
+      "names": [
+        "Şehir Avcısı",
+        "City Hunter-Ein Fall für Ryo Saeba",
+        "City Hunter: Ein Fall für Ryo Saeba 2",
+        "O Caçador de Cidade - Um Magnânimo Destinado ao Amor",
+        "O Caçador de Cidade - A Cidade Portuária em Guerra",
+        "CHun1",
+        "CHun2",
+        "CHun3",
+        "CHun91",
+        "Cazador",
+        "City Hunter (1. Staffel)",
+        "City Hunter 1"
+      ],
+      "year": 1987
+    },
+    {
+      "id": "mal-1412",
+      "name": "Lupin the 3rd",
+      "names": [
+        "Lupin III",
+        "Kagliostro’nun Şatosu",
+        "Hardyman schafft alle - Freiheit für Prinzessin Yasmin",
+        "Lupin III: Die Verschwörung des Fuma-Clans",
+        "CoC",
+        "Cliff Hanger",
+        "Cliffhanger, o Aventureiro",
+        "Edgar de la Cambriole",
+        "Edgar de la cambriole - Saison 1",
+        "Giacca verde",
+        "Green Jacket",
+        "L3"
+      ],
+      "year": 1971
+    },
+    {
+      "id": "mal-534",
+      "name": "Slayers",
+      "names": [
+        "Los Justicieros",
+        "Magiczni Wojownicy",
+        "Reena Y Gaudy",
+        "Reena y Gaudi",
+        "Slayers : Reena y Gaudy",
+        "Slayers TV",
+        "Slayers: Magiczni wojownicy",
+        "The Slayers",
+        "Un incantesimo dischiuso tra i petali del tempo",
+        "Un incantesimo dischiuso tra i petali del tempo per Rina",
+        "Slayers: The Motion Picture",
+        "Slayers - Lina, postrach banditů"
+      ],
+      "year": 1995
+    },
+    {
+      "id": "mal-123",
+      "name": "Fushigi Yugi: The Mysterious Play",
+      "names": [
+        "Fushigi Yuugi",
+        "CP",
+        "FY",
+        "Curious Play",
+        "El Juego Misterioso Fushigi Yugi",
+        "Fushigi Yugi",
+        "Fushigi Yugi-Ang Misteryosong Laro",
+        "Fushigi Yuugi - O Jogo Misterioso",
+        "Gizemli Oyun",
+        "Mysterious Play",
+        "The Mysterious Play",
+        "fuyu"
+      ],
+      "year": 1995
+    },
+    {
+      "id": "mal-2222",
+      "name": "Dr. Slump: Arale-chan",
+      "names": [
+        "Dr Slump",
+        "Dr Slump et la petite Arale",
+        "Dr. Slump & Arale",
+        "Dr. Slump 1",
+        "Dr. Slump Show",
+        "Dr. Slump: Las Travesuras de Arale",
+        "Il Dr. Slump e Arale",
+        "O Doutor Slump e Arale"
+      ],
+      "year": 1981
+    },
+    {
+      "id": "mal-164",
+      "name": "Princess Mononoke",
+      "names": [
+        "Mononoke Hime",
+        "A Princesa Mononoke",
+        "La Princesa Mononoke",
+        "La Principessa Mononoke",
+        "Mononoke Princess",
+        "Mononoke Prinsessa",
+        "Prenses Mononoke",
+        "Princesa Mononoke",
+        "Princese Mononoke",
+        "Princeza Mononoke",
+        "Princezna Mononoke",
+        "Principessa Mononoke"
+      ],
+      "year": 1997
+    },
+    {
+      "id": "mal-431",
+      "name": "Howl's Moving Castle",
+      "names": [
+        "Howl no Ugoku Shiro",
+        "Howl’un Yürüyen Şatosu",
+        "Yürüyen Şato",
+        "HMC",
+        "HnUS",
+        "Das Wandelnde Schloss",
+        "Det Levende Slottet",
+        "Det levande slottet",
+        "Det levende slot",
+        "El Castillo Ambulante",
+        "El Increible Castillo Vagabundo",
+        "El castell ambulant"
+      ],
+      "year": 2004
+    },
+    {
+      "id": "mal-523",
+      "name": "My Neighbor Totoro",
+      "names": [
+        "Tonari no Totoro",
+        "Komşum Totoro",
+        "Näkymätön ystävä",
+        "TnT",
+        "Il mio vicino Totoro",
+        "Mano kaimynas Totoro",
+        "Mein Nachbar Totoro",
+        "Meu Amigo Totoro",
+        "Meu Vizinho Totoro",
+        "Mi Vecino Totoro",
+        "Min Nabo Totoro",
+        "Min granne Totoro"
+      ],
+      "year": 1988
+    },
+    {
+      "id": "mal-512",
+      "name": "Kiki's Delivery Service",
+      "names": [
+        "Majo no Takkyuubin",
+        "Küçük Cadı Kiki",
+        "O Serviço de Entregas da Kiki",
+        "Serviço de Entregas da Kiki",
+        "Kiki - Consegne a domicilio",
+        "Kiki Den Lille Heks",
+        "Kiki Entregas a Domicilio",
+        "Kiki kullerteenus",
+        "Kiki's Vliegende Koeriersdienst",
+        "Kiki, A Aprendiz de Feiticeira",
+        "Kiki, la Hechicera",
+        "Kikis"
+      ],
+      "year": 1989
+    },
+    {
+      "id": "mal-513",
+      "name": "Laputa - Castle in the Sky",
+      "names": [
+        "Tenkuu no Shiro Laputa",
+        "Gökteki Kale",
+        "Castello nel cielo",
+        "Castillo en el Cielo",
+        "Castle in the Sky",
+        "Dangaus pilis Laputa",
+        "Das Schloss im Himmel",
+        "El Castillo en el Cielo",
+        "El castell al cel",
+        "Laputa",
+        "Laputa - Castello nel cielo",
+        "Laputa - Himmelslottet"
+      ],
+      "year": 1986
+    },
+    {
+      "id": "mal-572",
+      "name": "Nausicaa of the Valley of the Wind",
+      "names": [
+        "Kaze no Tani no Nausicaä",
+        "Rüzgarlı Vadi",
+        "Guerreros del Viento",
+        "Kaze no Tani no Naushika",
+        "La Princesse des Etoiles",
+        "Naushika",
+        "Nausicaa",
+        "Nausicaa aus dem Tal der Winde",
+        "Nausicaa del Valle del Viento",
+        "Nausicaa della Valle del Vento",
+        "Nausicaa fra vindenes dal",
+        "Nausikaja iz Doline vjetra"
+      ],
+      "year": 1984
+    },
+    {
+      "id": "mal-2890",
+      "name": "Ponyo on the Cliff by the Sea",
+      "names": [
+        "Gake no Ue no Ponyo",
+        "Küçük Deniz Kızı Ponyo",
+        "El Secreto de la Sirenita",
+        "La Ponyo al penya-segat",
+        "Ponyo",
+        "Ponyo - Das grosse Abenteuer am Meer",
+        "Ponyo - Uma Amizade Que Veio do Mar",
+        "Ponyo On A Cliff",
+        "Ponyo en el Acantilado",
+        "Ponyo en el Acantilado del Mar",
+        "Ponyo na klifie",
+        "Ponyo na litici kraj mora"
+      ],
+      "year": 2008
+    },
+    {
+      "id": "mal-16662",
+      "name": "The Wind Rises",
+      "names": [
+        "Kaze Tachinu",
+        "Rüzgar Yükseliyor",
+        "As Asas do Vento",
+        "El Viento Se Levanta",
+        "Se Levanta El Viento",
+        "Si Alza il Vento",
+        "Tuuli nousee",
+        "Vidas ao Vento",
+        "Vinden Stiger",
+        "Wie der Wind sich hebt",
+        "twr",
+        "Det Blåser upp en Vind"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "mal-585",
+      "name": "Whisper of The Heart",
+      "names": [
+        "Mimi wo Sumaseba",
+        "Yüreğinin Sesi",
+        "Şoapta Inimii",
+        "A könyvek hercege",
+        "O Sussurro do Coração",
+        "Sussurro do Coração",
+        "Sussurros do Coração",
+        "Südame sosin",
+        "MoS",
+        "WotH",
+        "Ghibli Movie 10",
+        "Ghibli Movie 10I sospiri del mio cuore"
+      ],
+      "year": 1995
+    },
+    {
+      "id": "mal-36699",
+      "name": "The Boy and the Heron",
+      "names": [
+        "Kimitachi wa Dou Ikiru ka",
+        "Çocuk ve Balıkçıl",
+        "A fiú és a szürke gém",
+        "Le Garçon et le Héron",
+        "O Menino e a Garça",
+        "O Rapaz e a Garça",
+        "Berniukas ir garnys",
+        "Chlapec a volavka",
+        "Der Junge und der Reiher",
+        "Drengen og hejren",
+        "El Chico y la Garza",
+        "Gutten og hegren"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "mal-416",
+      "name": "Porco Rosso",
+      "names": [
+        "Kurenai no Buta",
+        "Kızıl Kanatlar",
+        "KnB",
+        "PR",
+        "Crimson Pig",
+        "O Porquinho Voador",
+        "Porco Rosso - Den Flyvende Gris",
+        "Porco Rosso: O Porquinho Voador",
+        "Porko Roso",
+        "Punainen Sika",
+        "The Crimson Pig",
+        "The Scarlet Pig"
+      ],
+      "year": 1992
+    },
+    {
+      "id": "mal-7711",
+      "name": "The Secret World of Arrietty",
+      "names": [
+        "Karigurashi no Arrietty",
+        "Ang Munting Tagahiram - Arrietty",
+        "Arietty: Die Wundersame Welt der Borger",
+        "Ariettys Hemmelige Verden",
+        "Arriettas hemmelige verden",
+        "Arrietty",
+        "Arrietty - Die wundersame Welt der Borger",
+        "Arrietty - Il mondo segreto sotto il pavimento",
+        "Arrietty le petit monde des chapardeurs",
+        "Arrietty the Borrower",
+        "Arrietty y el Mundo de los Diminutos",
+        "Arrietty: Ang Munting Tagahiram"
+      ],
+      "year": 2010
+    },
+    {
+      "id": "mal-597",
+      "name": "The Cat Returns",
+      "names": [
+        "Neko no Ongaeshi",
+        "Das Königreich der Katzen",
+        "El Regreso del Gato",
+        "El reino de los gatos",
+        "El retorno de los gatos",
+        "Haru en el Reino de los Gatos",
+        "Katteprinsen",
+        "Katternas Rike",
+        "Kissojen Valtakunta",
+        "La Ricompensa del Gatto",
+        "Le Royaume des chats",
+        "Narzeczona dla kota"
+      ],
+      "year": 2002
+    },
+    {
+      "id": "mal-21557",
+      "name": "When Marnie Was There",
+      "names": [
+        "Omoide no Marnie",
+        "Marnie - tyttö ikkunassa",
+        "Amikor Marnie ott volt",
+        "El Recuerdo de Marnie",
+        "Erinnerungen an Marnie",
+        "Kad je Marnie bila ovdje",
+        "Marnie",
+        "Marnie - min hemmelige veninde",
+        "Marnie - min hemmelige venninne",
+        "Marnie Oradayken",
+        "Quando c'era Marnie",
+        "Souvenirs de Marnie"
+      ],
+      "year": 2014
+    },
+    {
+      "id": "mal-16664",
+      "name": "The Tale of The Princess Kaguya",
+      "names": [
+        "Kaguya-hime no Monogatari",
+        "Prenses Kaguya Masalı",
+        "Kaguya hercegnő története",
+        "Die Legende der Prinzessin Kaguya",
+        "El Cuento De La Princesa Kaguya",
+        "Fortellingen om Prinsesse Kaguya",
+        "La Leyenda de la Princesa Kaguya",
+        "La Princesa Kaguya",
+        "La Storia della Principessa Splendente",
+        "Le Conte de La Princesse Kaguya",
+        "O Conto da Princesa Kaguya",
+        "Princess Kaguya Story"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "mal-10029",
+      "name": "From Up On Poppy Hill",
+      "names": [
+        "Coquelicot-zaka kara",
+        "Kukkulan tyttö, sataman poika",
+        "A Colina das Papoilas",
+        "Coquelicot Saka kara",
+        "Da Colina Kokuriko",
+        "Dealul cu Maci",
+        "Der Mohnblumenberg",
+        "From Kokuriko Hill",
+        "Kokuriko Saka kara",
+        "Kokuriko-Zaka Kara",
+        "La Colina de las Amapolas",
+        "La Colline aux Coquelicots"
+      ],
+      "year": 2011
+    },
+    {
+      "id": "mal-578",
+      "name": "Grave of the Fireflies",
+      "names": [
+        "Hotaru no Haka",
+        "Ateş Böceklerinin Mezarı",
+        "Die letzten Glühwürmchen",
+        "Grab der Glühwürmchen",
+        "GotF",
+        "HnH",
+        "Eldflugornas Grav",
+        "Graf van de Vuurvliegjes",
+        "Ildfluens Grav",
+        "Ildfluernes grav",
+        "Jaanimardikate haud",
+        "La Tomba delle Lucciole"
+      ],
+      "year": 1988
+    },
+    {
+      "id": "mal-38826",
+      "name": "Weathering With You",
+      "names": [
+        "Tenki no Ko",
+        "Tüdruk, kes muutis ilma",
+        "Weathering With You - Das Mädchen, das die Sonne berührte",
+        "WWY",
+        "El Tiempo Contigo",
+        "El Tiempo Contigo (Weathering With You)",
+        "El temps amb tu",
+        "Gadis Cuaca",
+        "La ragazza del tempo",
+        "Les Enfants du Temps",
+        "O Tempo Contigo",
+        "O Tempo Contigo - Weathering With You"
+      ],
+      "year": 2019
+    },
+    {
+      "id": "mal-50594",
+      "name": "Suzume",
+      "names": [
+        "Suzume no Tojimari",
+        "Suzume Locking Up the Doors",
+        "Suzume no Tojimari - A Porta Fechada de Suzume",
+        "Suzume's Door-Locking",
+        "A Porta do Pardal está Trancada",
+        "Khóa Chặt Cửa Nào Suzume",
+        "Sparrow’s Door Tightening"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "mal-1689",
+      "name": "5 Centimeters Per Second",
+      "names": [
+        "Byousoku 5 Centimeter",
+        "5 Centimeter per Second",
+        "5 Centimetres Per Second",
+        "5 Centimetros por Segundo",
+        "5 Zentimeter pro Sekunde",
+        "5 centimeter i sekunden",
+        "5 centimeter per seconde",
+        "5 centimetri al secondo",
+        "5 cm al secondo",
+        "5 cm per second",
+        "5 cm pro Sekunde",
+        "5 sentimeetrit sekundis"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-16782",
+      "name": "The Garden of Words",
+      "names": [
+        "Kotonoha no Niwa",
+        "A szavak kertje",
+        "Il Giardino delle Parole",
+        "O Jardim das Palavras",
+        "Sanojen puutarha",
+        "The Garden of Kotonoha",
+        "Zahrada slov",
+        "gow",
+        "El Jardín de las Palabras",
+        "Jardín de las palabras",
+        "Khu vườn ngôn từ",
+        "Ogród słów"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "mal-36098",
+      "name": "I Want To Eat Your Pancreas",
+      "names": [
+        "Kimi no Suizou wo Tabetai",
+        "Kimi no Suizou o Tabetai",
+        "KimiSui",
+        "Let Me Eat Your Pancreas",
+        "Voglio Mangiare Il Tuo Pancreas",
+        "Chcę zjeść twoją trzustkę",
+        "Eu Quero Comer Seu Pâncreas",
+        "Eu Quero Comer o Teu Pâncreas",
+        "Je Veux Manger Ton Pancréas",
+        "Kimi no Suizō o Tabetai",
+        "Quiero Comerme Tu Páncreas",
+        "Tớ Muốn Ăn Tụy Của Cậu"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "mal-10408",
+      "name": "Hotarubi no Mori e",
+      "names": [
+        "Hotarubi no Mori he",
+        "Into the Forest of Fireflies' Light",
+        "The Light of a Firefly Forest",
+        "To the Forest of Firefly Lights",
+        "To the Forest of the Firefly Lights",
+        "hotae",
+        "Lạc Vào Khu Rừng Đom Đóm",
+        "Vers la forêt des lucioles"
+      ],
+      "year": 2011
+    },
+    {
+      "id": "mal-12355",
+      "name": "Wolf Children",
+      "names": [
+        "Ookami Kodomo no Ame to Yuki",
+        "Crianças Lobo",
+        "Ame & Yuki - Die Wolfskinder",
+        "Ame e Yuki i bambini lupo",
+        "Ame und Yuki - Die Wolfskinder",
+        "Djeca vukovi",
+        "Les Enfants Loups - Ame & Yuki",
+        "Les Enfants Loups : Ame et Yuki",
+        "Pequenos Lobos",
+        "Susilapset Ame ja Yuki",
+        "The Wolf Children Ame and Yuki",
+        "Vargbarnen"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "mal-2236",
+      "name": "The Girl Who Leapt Through Time",
+      "names": [
+        "Toki wo Kakeru Shoujo",
+        "Zamanda Sıçrayan Kız",
+        "Tüdruk, kes hüppas läbi aja",
+        "TGWLTT",
+        "A Garota que Conquistou o Tempo",
+        "A Garota que Saltava no Tempo",
+        "La Ragazza che Saltava nel Tempo",
+        "La ragazza che corre nel tempo",
+        "Mergina",
+        "Putovanje kroz vrijeme",
+        "The Girl Who Cut Time",
+        "The Little Girl Who Conquered Time"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-5681",
+      "name": "Summer Wars",
+      "names": [
+        "Yaz Savaşları",
+        "Guerras Cibernetica",
+        "Guerras de Verano",
+        "Razboaiele Verii",
+        "Vasaros Karai",
+        "Cuộc Chiến Mùa Hè",
+        "Guerra cibernética",
+        "Guerras de Verão",
+        "Letní válka",
+        "Nyári háborúk",
+        "Suvesõjad"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "mal-44807",
+      "name": "Belle",
+      "names": [
+        "Ryuu to Sobakasu no Hime",
+        "Gözəl və əjdaha",
+        "Belle: The Dragon and the Freckled Princess",
+        "Belle: Zmaj i pjegava princeza",
+        "Ryuu to Sobakasu no Hime (BELLE)",
+        "Ryuusoba",
+        "Skaistule un briesmonis",
+        "The Dragon and Freckled Princess",
+        "The Dragon and the Freckled Princess",
+        "Belle: Rồng và công chúa tàn nhang",
+        "Belle: Smok i piegowata księżniczka",
+        "Ryū to Sobakasu no Hime"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "mal-47",
+      "name": "Akira",
+      "names": [
+        "Storm Boy"
+      ],
+      "year": 1988
+    },
+    {
+      "id": "mal-43",
+      "name": "Ghost in the Shell",
+      "names": [
+        "Koukaku Kidoutai",
+        "GitS",
+        "Armored Riot Police",
+        "Cidade Assombrada",
+        "Duch w pancerzu",
+        "GHOST IN THE SHELL: Koukaku Kidoutai",
+        "Ghost in the Shell - Cidade Assombrada",
+        "Ghost in the Shell : the movie",
+        "Ghost in the Shell: Espectro Virtual",
+        "Ghost in the Shell: Lo spirito nel guscio",
+        "Ghost in the Shell: O Fantasma do Futuro",
+        "Kabuktaki Hayalet"
+      ],
+      "year": 1995
+    },
+    {
+      "id": "mal-437",
+      "name": "Perfect Blue",
+      "names": [
+        "Kusursuz Mavi",
+        "pb",
+        "perfectb",
+        "Màu của Ảo giác"
+      ],
+      "year": 1998
+    },
+    {
+      "id": "mal-1943",
+      "name": "Paprika",
+      "names": [
+        "Paprika - Sognando un sogno",
+        "Paprika, detective de los sueños",
+        "Paprika: El reino de los sueños"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "mal-1033",
+      "name": "Millennium Actress",
+      "names": [
+        "Sennen Joyuu",
+        "Atriz Milenar",
+        "Chiyoko",
+        "Chiyoko Millennial Actress",
+        "La Actriz del Milenio",
+        "Millenium Actress",
+        "Millennium Actress - A Chave da Vida",
+        "Millennium Actress Chiyoko",
+        "Sennen Joyu",
+        "Sennen Joyuu Chiyoko",
+        "Aastatuhande näitlejatar",
+        "Herečka tisíciletí"
+      ],
+      "year": 2002
+    },
+    {
+      "id": "mal-759",
+      "name": "Tokyo Godfathers",
+      "names": [
+        "Tokyo Tanrıları",
+        "Tokyo Godfathers - löytölapsen arvoitus",
+        "Ükskord Tokyos",
+        "TG",
+        "Los Padrinos de Tokio",
+        "Rodzice Chrzestni z Tokio",
+        "Tokijski botri",
+        "Héroes al Rescate",
+        "Os Padrinhos de Tóquio",
+        "Padrinhos de Tóquio",
+        "Tokijo krikštatėviai",
+        "Tokijští kmotři"
+      ],
+      "year": 2003
+    },
+    {
+      "id": "mal-58125",
+      "name": "Look Back",
+      "names": [
+        "Rukku Bakku",
+        "Look Back: Continúa Dibujando"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "mal-2418",
+      "name": "Sword of the Stranger",
+      "names": [
+        "Stranger: Mukou Hadan",
+        "Stranger -Mukoh Hadan-",
+        "Stranja",
+        "Stranja: Mukou Hadan",
+        "Sword of the Stranger - El samurai sin nombre",
+        "stranger",
+        "Kiếm của quái nhân",
+        "Mukō Hadan",
+        "Nepažįstamojo Kardas",
+        "Stranger - Mukō Hadan",
+        "Võõra mõõk"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "mal-35848",
+      "name": "Promare",
+      "names": [
+        "Promare: Galo-hen",
+        "Promare: Lio-hen",
+        "PROMARE / SIDE: Galo",
+        "Promare Garo Chapter",
+        "Promare: Galo",
+        "PROMARE / SIDE: Lio",
+        "Promare Lio Chapter",
+        "Promare: Lio"
+      ],
+      "year": 2019
+    },
+    {
+      "id": "mal-6675",
+      "name": "Redline",
+      "names": [
+        "Linha Vermelha",
+        "MAKSIMALUS GREITIS",
+        "Redline: Perigo nas Pistas",
+        "Línea Roja"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "mal-543",
+      "name": "Vampire Hunter D: Bloodlust",
+      "names": [
+        "Vampire Hunter D (2000)",
+        "Vampir Avcısı D: Kanşehveti",
+        "Caçador de Vampiros D: Desejo de Sangue",
+        "Vampiirikütt D: Verejanu",
+        "Bloodlust",
+        "Kyuuketsuki Hunter D: Bloodlust",
+        "Vampire Hunter D",
+        "Vampire Hunter D (2001)",
+        "Vampire Hunter D Movie",
+        "vhd2",
+        "D, a Vámpírvadász: Vérszomj",
+        "Vampire Hunter D: Żądza krwi"
+      ],
+      "year": 2000
+    },
+    {
+      "id": "mal-62076",
+      "name": "Smoking Behind the Supermarket With You",
+      "names": [
+        "Super no Ura de Yani Suu Futari",
+        "A Story About Smoking at the Back of the Supermarket",
+        "Behind the Supermarket",
+        "Behind the Supermarket, Smoking with You.",
+        "Smoking with You.",
+        "Super no Ura de Yani Suu Futari Mini",
+        "Super no Ura de Yani Suu Hanashi",
+        "Super no Ura de Yani Suu Hanashi, A Story About Smoking at the Back of the Supermarket",
+        "YaniSuu",
+        "Paląc z tobą na tyłach sklepu"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-63403",
+      "name": "Chainsmoker Cat",
+      "names": [
+        "Yani Neko",
+        "Fumadora empedernida"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-62936",
+      "name": "Love Unseen Beneath the Clear Night Sky",
+      "names": [
+        "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+        "Gokusai no Yoru ni Kakeru-kun to, Menimienai Koi wo Shita.",
+        "KakeKoi",
+        "Me ni Mienai Koi wo Shita.",
+        "Tomei na Yoru ni Kakeru-kun to, Menimienai Koi wo Shita",
+        "Toumei na Yoru ni Kakeru Kimi to",
+        "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita.",
+        "Tōmei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita.",
+        "Tōmei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita."
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-61240",
+      "name": "Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court",
+      "names": [
+        "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
+        "Futsutsuka",
+        "Futsutsuka na Akujo de wa Gozaimasu ga Hinamiya Chou Nezumi Torikae Den",
+        "Though I Am an Inept Villainess",
+        "Futsutsuka na Akujo de wa Gozaimasu ga: Sūgū Chōso Torikae Den"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-61169",
+      "name": "Black Torch",
+      "names": [],
+      "year": 2026
+    },
+    {
+      "id": "mal-59741",
+      "name": "The Exiled Heavy Knight Knows How to Game the System",
+      "names": [
+        "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+        "Juukishi",
+        "The Exiled Reincarnated Heavy Knight Is Unrivaled in Game Knowledge",
+        "Tsuihou Sareta Tensei Juukishi wa Game Sashiki de Musou Suru",
+        "jukishi",
+        "Tsuihō Sareta Tensei Jū Kishi wa Game Chishiki de Musō Suru"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-62856",
+      "name": "Sparks of Tomorrow",
+      "names": [
+        "Nijusseiki Denki Mokuroku: Eureka Evrika",
+        "20 Seiki Denki Mokuroku Eureka Evrika",
+        "20th Century Electricity Catalog"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-58929",
+      "name": "The Ghost in the Shell (2026)",
+      "names": [
+        "Koukaku Kidoutai (TV)",
+        "GITS 2026",
+        "Ghost in the Shell (2026)",
+        "Koukaku Kidoutai (2026)",
+        "Koukaku Kidoutai: THE GHOST IN THE SHELL",
+        "THE GHOST IN THE SHELL",
+        "Kōkaku Kidōtai (2026)"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-61483",
+      "name": "Jaadugar: A Witch in Mongolia",
+      "names": [
+        "Tenmaku no Jaadugar",
+        "A Witch's Life in Mongol",
+        "Jaadugar: Eine Hexe in der Mongolei",
+        "Tenmaku no Jadoogar",
+        "Tenmaku no Jadugar"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-63293",
+      "name": "Firefly Wedding",
+      "names": [
+        "Hotaru no Yomeiri"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-60371",
+      "name": "You and I Are Polar Opposites",
+      "names": [
+        "Seihantai na Kimi to Boku",
+        "Seihantai na Kimi to Boku (2026)",
+        "Seihantai na Kimi to Boku 2nd Season",
+        "Cậu Và Tớ Là Hai Thái Cực Đối Lập",
+        "Przeciwieństwa do szaleństwa",
+        "You and I Are Polar Opposites (2026)",
+        "You and I Are Polar Opposites Season 2",
+        "You and I are Polar Opposites 2nd Season"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-62001",
+      "name": "Daemons of The Shadow Realm",
+      "names": [
+        "Yomi no Tsugai",
+        "Daemons do Reino das Sombras",
+        "Das Band der Unterwelt",
+        "Pasangan dari Alam Baka",
+        "Tsugai : Daemons of the Shadow Realm",
+        "Tsugai of the Underworld",
+        "YomiTsuga",
+        "Espíritus del Inframundo",
+        "Kontraduety z zaświatów",
+        "Yomi no Tsugai: Dúo del Inframundo"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-55830",
+      "name": "Fate/strange Fake",
+      "names": [
+        "FSF",
+        "Fate Strange Fake 2nd Season"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-58788",
+      "name": "Journal with Witch",
+      "names": [
+        "Ikoku Nikki",
+        "Diary of a Strange Land",
+        "Different Country Diary",
+        "Entre les lignes",
+        "Foreign Country Diary"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-59711",
+      "name": "SHIBOYUGI: Playing Death Games to Put Food on the Table",
+      "names": [
+        "Shibou Yuugi de Meshi wo Kuu.",
+        "Bermain Game Kematian untuk Sesuap Nasi.",
+        "Playing Death Games to Put Food on the Table",
+        "SHIBOYUGI",
+        "SHIBOYUGI: Jogos Mortais para Colocar Comida na Mesa",
+        "SHIBOYUGI: Juegos mortales para ganarse el pan",
+        "SHIBOYUGI: Me gano el pan participando de juegos mortales",
+        "Shibou Yuugi de Meshi o Kuu.",
+        "Shibouyugi",
+        "Shibouyuugi",
+        "Shibou Yuugi de Meshi wo Kuu. 44: Cloudy Beach",
+        "Kiếm Cơm Bằng Trò Chơi Sinh Tử"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-62896",
+      "name": "Cosmic Princess Kaguya!",
+      "names": [
+        "Chou Kaguya-hime!",
+        "CPK",
+        "Kaguya, Princess Cosmique",
+        "Kaguya, princesse cosmique",
+        "Kaguya: A Princesa Espacial",
+        "La Princesa Kaguya Del Cosmos",
+        "A kozmikus Kaguya hercegnő",
+        "Chō Kaguya-hime!",
+        "Cosmica prințesă Kaguya!",
+        "Kaguya – Công chúa vũ trụ!",
+        "Kosmická princezna Kaguja!",
+        "Kozmička princeza Kaguya!"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-61128",
+      "name": "Jack-of-All-Trades, Party of None",
+      "names": [
+        "Yuusha Party wo Oidasareta Kiyoubinbou",
+        "Jack-of-All-Trades",
+        "Party of None",
+        "Si Serbabisa Terbuang Ini Akan Bangkit Jua!",
+        "Yuusha Party o Oidasareta Kiyou Binbou: Party Jijou de Fuyojutsushi o Yatteita Kenshi, Bannou e to Itaru",
+        "Yuusha Party o Oidasareta Kiyoubinbou",
+        "Yuusha Party wo Oidasareta Kiyou Binbou: Party Jijou de Fuyo Jutsushi wo Yatteita Kenshi, Bannou e to Itaru",
+        "Yuusya Party wo Oidasareta Kiyou Bimbou",
+        "kiyoubinbou",
+        "Yuusha Party wo Oidasareta Kiyoubinbou 2nd Season",
+        "The Jack-of-all-trades Kicked Out of the Hero’s Party: The Swordsman Who Became a Support Mage Due to Party Circumstances, Becomes All Powerful",
+        "Yūsha Party o Oidasareta Kiyō Binbō"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-56734",
+      "name": "I Made Friends with the Second Prettiest Girl in My Class",
+      "names": [
+        "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+        "I Became Friends with the Second Cutest Girl in My Class",
+        "I Became Friends with the Second Cutest Girl in My Class, Kuranika",
+        "I Became Friends with the Second Cutest Girl in the Class",
+        "Kuranika"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-62601",
+      "name": "Marriagetoxin",
+      "names": [
+        "Marriagetoxin 2nd Season",
+        "Marriagetoxin Season 2"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-60852",
+      "name": "The Ramparts of Ice",
+      "names": [
+        "Koori no Jouheki",
+        "Ice Castle Wall",
+        "Les remparts de glace",
+        "Parede de Gelo",
+        "Rompiendo El Hielo",
+        "Koori no Jouheki (2026)",
+        "Koori no Jouheki 2nd Season",
+        "Kōri no Jōheki",
+        "Ledové hradby",
+        "The Ramparts of Ice (2026)",
+        "The Ramparts of Ice Season 2"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-62604",
+      "name": "Gals Can't Be Kind to Otaku!?",
+      "names": [
+        "Otaku ni Yasashii Gal wa Inai!?",
+        "OtaGal",
+        "OtaGyaru",
+        "Otaku ni Yasashii Gyaru wa Inai!?",
+        "Gibt’s denn keine Gyaru, die nett zu Otaku sind?!",
+        "Otaku ni Yasashī Gal wa Inai!?"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-61839",
+      "name": "I Want to End This Love Game",
+      "names": [
+        "Aishiteru Game wo Owarasetai",
+        "Aishiteru Game o Owarasetai",
+        "I Want to End the \"I Love You\" Game, I Want to End the Game That I Love",
+        "I Want to End the Game of Love."
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-62391",
+      "name": "Kill Blue",
+      "names": [
+        "Kill Ao",
+        "Kill Ao 2",
+        "Kill Ao 2nd Season",
+        "Kill Blue 2",
+        "KILL BLUE Season 2"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-59047",
+      "name": "Tamon's B-Side",
+      "names": [
+        "Tamon-kun Ima Docchi!?",
+        "Echt jetzt, Tamon?!",
+        "Two F/aced Tamon",
+        "Which Face Does Tamon Have Now?"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-61211",
+      "name": "Tune In to the Midnight Heart",
+      "names": [
+        "Mayonaka Heart Tune",
+        "Mayochu",
+        "mayochuu",
+        "Mayonaka Heart Tune 2",
+        "Mayonaka Heart Tune 2nd Season",
+        "Tune In to the Midnight Heart 2",
+        "Mayochu 2",
+        "Mayonaka Heart Tune Season 2",
+        "Tune In to the Midnight Heart Season 2"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "mal-39196",
+      "name": "Welcome to Demon School! Iruma-kun",
+      "names": [
+        "Mairimashita! Iruma-kun",
+        "Iruma-kun",
+        "Welcome to Demon School",
+        "iruma",
+        "Mairimashita! Iruma-kun 2nd Season",
+        "Mairimashita! Iruma-kun 3rd Season",
+        "Mairimashita! Iruma-kun 4th Season",
+        "Mairimashita! Iruma-kun: If Episode of Mafia",
+        "Iruma-kun s2",
+        "Mairimashita! Iruma-kun (2021)",
+        "Mairimashita! Iruma-kun 2",
+        "Mairimashita! Iruma-kun: Dai 2 Series"
+      ],
+      "year": 2019
+    },
+    {
+      "id": "kimi-ga-shinu-made-koi-wo-shitai",
+      "name": "I Want to Love You Till Your Dying Day",
+      "names": [
+        "Kimi ga Shinu made Koi wo Shitai"
+      ],
+      "year": 2026
+    }
+  ],
+  "searchNames": {
+    "attack-on-titan": [
+      "Shingeki no Kyojin",
+      "Titana Saldırı",
+      "Attack on Titan: Anime Movie Teil 2: Flügel der Freiheit",
+      "Attack on Titan - Anime Movie Teil 3: Gebrüll des Erwachens",
+      "Attack on Titan Film Teil 3: Gebrüll des Erwachens",
+      "Attack on Titan Movie Teil 3: Gebrüll des Erwachens",
+      "AoT",
+      "AoT TV",
+      "SnK",
+      "AoT 2",
+      "SnK 2",
+      "AoT 3"
+    ],
+    "death-note": [
+      "Dödens Anteckningsbok",
+      "Ölüm Defteri",
+      "DN",
+      "Caderno da Morte",
+      "Carnet de la Mort",
+      "Quaderno della Morte",
+      "Sveska Smrti",
+      "Bilježnica smrti",
+      "Cuốn sổ tử thần",
+      "Death Note - A halállista",
+      "Death Note - Carnetul morţii",
+      "Death Note - Zápisník smrti"
+    ],
+    "fullmetal-alchemist": [
+      "Metal Simyacı",
+      "Çelik Simyacı",
+      "Fullmetal Alchemist - Cuceritorul Şambalei",
+      "Metal Simyacı: Shamballa Fatihi",
+      "Metal Simyacı: Kardeşlik",
+      "Fullmetal Alchemist - A Bölcsek kövének nyomában",
+      "O Alquimista de Aço",
+      "FMA",
+      "FMA1",
+      "HnR",
+      "FMA 2",
+      "FMA: B"
+    ],
+    "one-punch-man": [
+      "Tek Vuruş Adam",
+      "1PM",
+      "OPM",
+      "OPM 2",
+      "OPM 3",
+      "Jagoan Sekali Pukul S1",
+      "Seba Jedna Wjeba",
+      "Wan Pan Man",
+      "One Punch Man: Road to Hero",
+      "One Punch Man 2nd Season",
+      "One Punch Man 3",
+      "One Punch Man (2027)"
+    ],
+    "demon-slayer": [
+      "Onigiri",
+      "Demon Cutter"
+    ],
+    "my-hero-academia": [
+      "Boku no Hero Academia",
+      "My Hero Academia: Das todesmutige Überlebenstraining",
+      "BNHA",
+      "MHA",
+      "BNHA 2",
+      "MHA 2",
+      "BNHA 3",
+      "MHA 3",
+      "BNHA 4",
+      "MHA 4",
+      "BNHA 5",
+      "MHA 5"
+    ],
+    "sword-art-online": [
+      "S.A.O",
+      "SAO1",
+      "GGO",
+      "SAO 2",
+      "SAO II",
+      "SAO:OS",
+      "SAO 3",
+      "SAOIII",
+      "SAO4",
+      "SAOIV",
+      "SAO5",
+      "SAOV"
+    ],
+    "hunter-x-hunter": [
+      "Hunter x Hunter: Caçadores de Tesouros",
+      "HxH",
+      "HxH TV",
+      "H×H",
+      "GI",
+      "HxH GI",
+      "GIF",
+      "Cazador X",
+      "Hunter X Hunter: Cazadores de Tesoros",
+      "Hunter x Hunter (1999)",
+      "Hunter x Hunter: Phantom Troupe Arc",
+      "Hunter x Hunter: Yorknew City Arc"
+    ],
+    "naruto": [
+      "Naruto Film: Ninjaların Karlar Adasında Çarpışmaları",
+      "Naruto 2. Film : Gelel Taşı Efsanesi",
+      "Naruto 3. Film: Yarımay Krallığı’nın Korucuları",
+      "Naruto: Kasırga Günlükleri",
+      "Naruto - The Movie 3: Die Hüter des Sichelmondreiches",
+      "Naruto The Movie 3: Die Hüter des Sichelmondreichs",
+      "Feurige Chunin-Auswahlprüfung: Naruto vs Konohamaru!!",
+      "Naruto Shippuden: Flammende Chunin-Prüfung - Naruto gegen Konohamaru!",
+      "NTV",
+      "Narutas",
+      "Naruto Origins",
+      "Naruto TV"
+    ],
+    "jujutsu-kaisen": [
+      "Jujutsu Kaisen 0: Städtische Fachoberschule für Magie Tokyo",
+      "JJK",
+      "JJK 0",
+      "JJK2",
+      "JJK3",
+      "JJK4",
+      "Curse Return",
+      "Curse of the Dead",
+      "Sorcery Fight",
+      "Spell Return",
+      "Jujutsu Kaisen 0 Movie",
+      "Jujutsu Kaisen 2nd Season"
+    ],
+    "tokyo-ghoul": [
+      "TG",
+      "TG3",
+      "TG4",
+      "Tokyo Kushu",
+      "Toukyou Ghoul",
+      "Toukyou Kushu",
+      "Tokyo Ghoul: \"Jack\"",
+      "Tokyo Ghoul: \"Pinto\"",
+      "Tokyo Ghoul:re",
+      "Tokyo Ghoul:re 2nd Season",
+      "Ngạ quỷ vùng Tokyo",
+      "Tokyo Kushu: Jack"
+    ],
+    "your-name": [
+      "Suntory Minami Alps no Tennensui",
+      "Kimi no Na wa.",
+      "SUNTORY x Kimi no Na wa.",
+      "Suntory Minami Alps no Tennen Mizu",
+      "Suntory Tennen Sui x Kimi no Na wa. Collaboration CM",
+      "SUNTORY × Kimi no Na wa."
+    ],
+    "steins-gate": [
+      "S;G",
+      "Steins-Gate e a Teoria do Caos",
+      "shutage",
+      "Steins;Gate Movie: Fuka Ryouiki no Déjà vu",
+      "Steins;Gate: Soumei Eichi no Cognitive Computing",
+      "Steins;Gate 0",
+      "Nghịch Loạn Thời Không",
+      "Brama Steina: Brzemię déjà vu",
+      "Gate: Le Film - Déjà Vu in the Load Area",
+      "Gate: The Movie",
+      "Gekijouban Steins;Gate: Fuka Ryouiki no Déjà vu",
+      "Gekijōban Steins;Gate: Fuka Ryōiki no Déjà vu"
+    ],
+    "one-piece": [
+      "Lastik Çocuk",
+      "Tek parça",
+      "One Piece – Die Könige des Fußballs",
+      "One Piece: Fußball König der Träume",
+      "One Piece – Die Könige des Piraten-Baseballs",
+      "One Piece - 8. Film: Abenteuer in Alabasta - Die Wüstenprinzessin",
+      "One Piece Film 8: Abenteuer in Alabasta - Die Wüstenprinzessin",
+      "One Piece: Abenteuer in Alabasta - Die Wüstenprinzessin",
+      "One Piece - 9. Film: Chopper und das Wunder der Winterkirschblüte",
+      "One Piece Film 9: Chopper und das Wunder der Winterkirschblüte",
+      "One Piece: Chopper und das Wunder der Winterkirschblüte",
+      "OP"
+    ],
+    "a-silent-voice": [
+      "Koe no Katachi",
+      "ASV",
+      "KnK",
+      "SV",
+      "A Forma da Voz",
+      "A Silent Voice: The Movie",
+      "Balss forma",
+      "Eiga Koe no Katachi",
+      "La Forma della Voce",
+      "La Forme de la voix",
+      "Silent Voice",
+      "The Shape of Voice"
+    ],
+    "re-zero": [
+      "Re:Zero kara Hajimeru Isekai Seikatsu",
+      "Re:ZERO - Começando uma Vida em Outro Mundo",
+      "Re:Zero - Starting Life in Another World: Bünde aus Eis",
+      "Re: Life in a Different World from Zero",
+      "Re:ZERO - Starting Life in Another World",
+      "Re:Zero - Empezar de cero en un mundo diferente",
+      "Re:Zero kara Hajimeru Isekai Seikatsu Shin Henshuuban",
+      "rizero",
+      "Re:Zero kara Hajimeru Isekai Seikatsu OVAs",
+      "Re:Zero kara Hajimeru Isekai Seikatsu - Memory Snow",
+      "Re:Zero kara Hajimeru Isekai Seikatsu - Memory Snow - Manner Movie",
+      "Re:Zero kara Hajimeru Isekai Seikatsu - Hyouketsu no Kizuna"
+    ],
+    "code-geass": [
+      "Code Geass: Hangyaku no Lelouch",
+      "Code Geass: Lelouch’un Başkaldırısı",
+      "Code Geass: Lelouch’un Başkaldırısı R2",
+      "CODE GEASS Lelouch da Rebelião I - Iniciação",
+      "CODE GEASS Lelouch da Rebelião III - Glorificação",
+      "CG R2",
+      "Code Geass - Lelouch of the Rebellion",
+      "Code Geass 1",
+      "Code Geass 1st Season",
+      "Code Geass R1",
+      "cg",
+      "cg r1"
+    ],
+    "your-lie-in-april": [
+      "Shigatsu wa Kimi no Uso",
+      "Nisan’daki Yalanın",
+      "YLIA",
+      "April Is Your Lie",
+      "Bugie d'aprile",
+      "KimiUso",
+      "Sekunden in Moll",
+      "Shigatsu Wa Kimi No Uso - Sekunden in Moll",
+      "Shigatsu wa Kimi no Uso: Moments",
+      "Tháng Tư Là Lời Nói Dối Của Em",
+      "Twoje kwietniowe kłamstwo",
+      "Shigatsu wa Kimi no Uso OAD"
+    ],
+    "toradora": [
+      "TxD",
+      "TIGER x DRAGON!",
+      "TIGER×DRAGON！",
+      "Toradora! Tigre contra Dragão"
+    ],
+    "mob-psycho-100": [
+      "Mob Psycho 100 II OVA: Der erste superbillige Ausflug des PS-Büros",
+      "Mob Psycho 100: Der erste superbillige Ausflug der Berater für Geister und so’n Zeugs",
+      "Mob Psycho: Der erste superbillige Ausflug der Berater für Geister und so Zeugs ~ Eine erholsame Reise für Herz und Seele",
+      "MP100",
+      "Mob Psycho Hyaku",
+      "Mob Psycho One Hundred",
+      "Mob Psycho 100 II",
+      "Mob Psycho 100: Dai Ikkai Rei toka Soudansho Ian Ryokou - Kokoro Mitasu Iyashi no Tabi",
+      "Mob Psycho 100 III",
+      "MP100 2",
+      "Mob Psycho 100 (2019)",
+      "Mob Psycho 100 2nd Season"
+    ],
+    "noragami": [
+      "Noragami: Stray God",
+      "Stray God"
+    ],
+    "erased": [
+      "Boku dake ga Inai Machi",
+      "Öldürülmüş",
+      "BokuMachi",
+      "Desaparecido",
+      "ERASED - Die Stadt, in der es mich nicht gibt -",
+      "Miasto beze mnie",
+      "The Town Where Only I Am Missing",
+      "Boku dake ga Inai Machi: Daiichi-wa ~ Dairoku-wa Digest",
+      "Erased - La città in cui io non ci sono",
+      "The Town Only I Don’t Live In",
+      "Șters",
+      "Boku dake ga Inai Machi Episode 6.5"
+    ],
+    "akame-ga-kill": [
+      "AkaKill",
+      "Akame Slashes!",
+      "Akame ga Kill: Schwerter der Assassinen",
+      "Akame ga Kiru!",
+      "Red Eye Killer",
+      "Red Eyes Sword",
+      "Red Eyes Sword - Akame ga Kill",
+      "agk",
+      "murder city"
+    ],
+    "bleach": [
+      "Bleach Film: Hiçkimsenin Hatıraları",
+      "Bleach: Cehennem Bölümü",
+      "BTV",
+      "bleach tv",
+      "Bleach Movie 1: Memories of Nobody",
+      "Bleach Movie 2: The DiamondDust Rebellion - Mou Hitotsu no Hyourinmaru",
+      "Bleach Movie 3: Fade to Black - Kimi no Na wo Yobu",
+      "Bleach Movie 4: Jigoku-hen",
+      "Bleach: Sennen Kessen-hen",
+      "Bleach: Sennen Kessen-hen - Ketsubetsu-tan",
+      "Bleach: Sennen Kessen-hen - Soukoku-tan",
+      "Bleach: Sennen Kessen-hen - Kashin-tan"
+    ],
+    "assassination-classroom": [
+      "Ansatsu Kyoushitsu",
+      "Ansatsu Kyoushitsu (2015)",
+      "Ansatsu Kyoushitsu (TV)",
+      "Assassination Classroom (2015)",
+      "Assassination Classroom Temporada 1",
+      "Invincible Teacher",
+      "actv",
+      "ass class",
+      "Ansatsu Kyoushitsu 2nd Season",
+      "Ansatsu Kyoushitsu: 365-nichi no Jikan",
+      "Ansatsu Kyoushitsu: Kagaijugyou-hen",
+      "Ansatsu Kyoushitsu (TV) 2nd Season: Kagai Jugyou-hen"
+    ],
+    "nanatsu-no-taizai": [
+      "Hawk no Onayami Soudanshitsu Special",
+      "Hawk's Trouble Consultation Room Special",
+      "Hawk no Onayami Sōdanshitsu Special"
+    ],
+    "haikyuu": [
+      "Haikyu!! Das Play-off der Müllhalde",
+      "HQ!!",
+      "HAIKYU!!",
+      "Haikyu!! - L'asso del volley",
+      "Haikyu!! Los Ases del Voley",
+      "Haikyuu1",
+      "High Kyuu!!",
+      "Odbojka",
+      "Haikyuu!! Movie 1: Owari to Hajimari",
+      "Haikyuu!! Movie 2: Shousha to Haisha",
+      "Haikyuu!! Movie 3: Sainou to Sense",
+      "Haikyuu!! Movie 4: Concept no Tatakai"
+    ],
+    "konosuba": [
+      "Kono Subarashii Sekai ni Shukufuku wo!",
+      "As Bênçãos de Deus Nesse Mundo Maravilhoso!",
+      "KONOSUBA - As Bênçãos de Deus Nesse Mundo Maravilhoso!",
+      "Konosuba - As Bençãos de Deus Neste Mundo Maravilhoso",
+      "Konosuba - As Bençãos de Deus Neste Mundo Maravilhoso: As Bençãos de Deus Nesta Maravilhosa Gargantilha!",
+      "KONOSUBA! 2 As bençãos de Deus neste mundo maravilhoso!",
+      "Konosuba! - As Bençãos de Deus Neste Mundo Maravilhoso 2!",
+      "KonoSuba: God’s Blessing on This Wonderful World!: Die Rückkehr der Abenteurer",
+      "Konosuba! - As Bençãos de Deus Neste Mundo Maravilhoso 2!: As Bençãos de Deus Nestas Obras de Arte Maravilhosas!",
+      "KonoSuba - As Bênçãos de Deus Nesse Mundo Maravilhoso!! Lenda Carmesim",
+      "Konosuba: A Bênção de Deus Para Este Maravilhoso Mundo! 3",
+      "Konosuba: A Bênção de Deus Para Este Maravilhoso Mundo! 3 - Bónus"
+    ],
+    "the-promised-neverland": [
+      "Yakusoku no Neverland",
+      "TPN",
+      "TPN 2",
+      "YakuNeba",
+      "Yakusoku no Neverland 2nd Season",
+      "THE PROMISED NEVERLAND 2",
+      "The Promise Neverland Saison 2",
+      "The Promise Neverland Temporada 2",
+      "The Promised Neverland (2021)",
+      "The Promised Neverland 2nd Season",
+      "The Promised Neverland Saison 2",
+      "The Promised Neverland Season 2"
+    ],
+    "parasyte": [
+      "Kiseijuu: Sei no Kakuritsu",
+      "Il Parassita",
+      "Kiseiju - L'ospite indesiderato",
+      "Kiseijuu",
+      "Parasite",
+      "Parasite -la maxime-",
+      "Parasitic Beasts",
+      "Parasyte - the maxim",
+      "Kiseijū: Sei no Kakuritsu",
+      "L’ospite indesiderato",
+      "Parazit: Mravní zásady života",
+      "Pasożyt"
+    ],
+    "spirited-away": [
+      "Sen to Chihiro no Kamikakushi",
+      "Chihiro og álögin",
+      "SA",
+      "StCnK",
+      "A Viagem de Chihiro",
+      "Avanture male Chihiro",
+      "Cesta do fantazie",
+      "Chihiro",
+      "Chihiro Og Heksene",
+      "Chihiro ilmmiid gaskkas",
+      "Chihiros Reise ins Zauberland",
+      "De reis van Chihiro"
+    ],
+    "chainsaw-man": [
+      "CSM",
+      "Chainsaw Man Movie: Reze-hen",
+      "Chainsaw Man - The Compilation: Part 1 & 2",
+      "Thợ Săn Quỷ",
+      "CSM – The Movie: Reze Arc",
+      "CSM: Reze-hen",
+      "Chainsaw Man - Il Film: La Storia di Reze",
+      "Chainsaw Man - La Película: El Arco de Reze",
+      "Chainsaw Man - The Movie: Reze Arc",
+      "Chainsaw Man : Le Film - L’arc de Reze",
+      "Chainsaw Man – O Filme: Arco da Reze",
+      "Chainsaw Man: Reze-hen"
+    ],
+    "violet-evergarden": [
+      "violet",
+      "Violet Evergarden Movie",
+      "Búp bê ký ức",
+      "\"The Day You Understand \"I Love You\" Will Surely Come.\"",
+      "Violet Evergarden: Kitto \"Ai\" wo Shiru Hi ga Kuru no Darou",
+      "Violet Evergarden: Special",
+      "„Bez wątpienia pewnego dnia zrozumiesz znaczenie słów „Kocham cię””",
+      "Búp bê ký ức – Bản điện ảnh",
+      "Gekijouban Violet Evergarden",
+      "Gekijōban Violet Evergarden",
+      "Violet Evergarden : Le Film",
+      "Violet Evergarden the Movie"
+    ],
+    "dr-stone": [
+      "Dcst",
+      "Doctor Stone",
+      "Dr. Pedra",
+      "Dr. Stone: Stone Wars",
+      "Dr. Stone: New World",
+      "Dr. Stone: New World Part 2",
+      "Dr. Stone: Science Future",
+      "Dr. Stone: Science Future Part 2",
+      "Dr. Stone: Science Future Part 3",
+      "Dr Stone: Tiến Sĩ Đá",
+      "Doctor Stone Season 2",
+      "Dr Stone: Tiến Sĩ Đá Phần 2"
+    ],
+    "kaguya-sama": [
+      "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen",
+      "Kaguya",
+      "Kaguya Wants to be Confessed To: The Geniuses' War of Love and Brains",
+      "Kaguya-Sama : Love Is War",
+      "Kaguya-sama : L'Amour est une guerre",
+      "Kaguya-sama wa Kokurasetai",
+      "Kauya-sama: Love Is War",
+      "Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai",
+      "Kaguya-sama wa Kokurasetai: Ultra Romantic",
+      "Kaguya-sama wa Kokurasetai Movie",
+      "Kaguya-sama wa Kokurasetai: Kanketsu-hen",
+      "Cuộc Chiến Tỏ Tình"
+    ],
+    "black-clover": [
+      "Black Clover (2017)",
+      "Black Clover (TV)",
+      "Kara Yonca",
+      "bctv",
+      "Black Clover: Jump Festa 2016 Special",
+      "Black Clover: Mahou Tei no Ken",
+      "Black Clover 2nd Season",
+      "Black Clover (2016)",
+      "Black Clover Jump Special Anime Festa 2016",
+      "Black Clover OVA",
+      "Black Clover Pilot",
+      "bc ova"
+    ],
+    "spy-x-family": [
+      "SxF",
+      "SxF 2",
+      "SxF 3",
+      "Spy Family",
+      "Spy x Family Part 2",
+      "Spy x Family Season 2",
+      "Spy x Family Movie: Code: White",
+      "Spy x Family Movie: Code: White Manner Movie",
+      "Spy x Family Season 3",
+      "Gia Đình Điệp Viên",
+      "SPY×FAMILY: WJ Special Extra Mission!!",
+      "SPY x FAMILY Cour 2"
+    ],
+    "jojo": [
+      "JoJo no Kimyou na Bouken (TV)",
+      "Steel Ball Run",
+      "JJBA",
+      "JJBASC",
+      "JJBADU",
+      "JJBAGW",
+      "Aventurile Bizare ale lui JoJo (2012)",
+      "Battle Tendency",
+      "JJBA 2012",
+      "JoJo 2012",
+      "JoJo : Les Aventures Bizarre des Jojo",
+      "JoJo bizarr kalandja (2012)"
+    ],
+    "vinland-saga": [
+      "SAGA VINLAND",
+      "vinsa",
+      "Vinland Saga Season 2",
+      "Vinland Saga Season 2: Drowning in the Shadow",
+      "Vinland Saga Season 2: Same Old Story",
+      "VINLAND SAGA: Bản hùng ca Viking",
+      "Vinland Saga 2nd Season",
+      "Vinland Saga : Saison 2",
+      "Vinland Saga: Staffel 2",
+      "Vinland Saga: Stagione 2",
+      "Vinland Saga: Temporada 2",
+      "Vinsa s2"
+    ],
+    "fairy-tail": [
+      "Peri Kuyruğu",
+      "FT",
+      "FT3",
+      "Fairy Tail TV",
+      "Pasaka",
+      "Fairy Tail: Youkoso Fairy Hills!!",
+      "Fairy Tail: Yousei Gakuen Yankee-kun to Yankee-chan",
+      "Fairy Tail Movie 1: Houou no Miko",
+      "Fairy Tail: Memory Days",
+      "Fairy Tail: Yousei-tachi no Gasshuku",
+      "Fairy Tail: Dokidoki Ryuuzetsu Land",
+      "Fairy Tail (2014)"
+    ],
+    "tensura": [
+      "Tensei shitara Slime Datta Ken",
+      "Bu Kez Şlam Olarak Yeniden Dünyaya Geldim",
+      "Aquela Vez Que Reencarnei Como Uma Lesma o Filme: Ligação Escarlate",
+      "That Time I Got Reincarnated as a Slime - Laços Escarlates",
+      "Bereinkarnasi Malah Menjadi Slime",
+      "Meine Wiedergeburt als Schleim in einer anderen Welt",
+      "Odrodzony jako galareta",
+      "Regarding Reincarnated to Slime",
+      "Regarding Reincarnation as Slime",
+      "Slime Isekai",
+      "TTIGRAAS",
+      "That Time I Got Reincamrnated as a Slime"
+    ],
+    "frieren": [
+      "Sousou no Frieren",
+      "Frieren - Oltre la Fine del Viaggio",
+      "Frieren The Slayer",
+      "Frieren at the Funeral",
+      "Frieren en el funeral",
+      "Frieren, the Final Farewell to the Dead",
+      "Frieren. U kresu drogi",
+      "Frieren: Beyond Journey's End",
+      "Frieren: Nach dem Ende der Reise",
+      "Frieren: Tras finalizar el viaje",
+      "Sousou no Frieren: ●● no Mahou",
+      "Sousou no Frieren: ?? no Mahou Tokubetsu-ban: Shokutaku o Shiawase ni Suru Mahou"
+    ],
+    "blue-exorcist": [
+      "Ao no Exorcist",
+      "AnE",
+      "AoEx",
+      "Ao no Futsumashi",
+      "Exorcistul albastru",
+      "Ao no Exorcist Movie",
+      "Ao no Exorcist: Kyoto Fujouou-hen",
+      "Ao no Exorcist: Kyoto Fujouou-hen OVA",
+      "Ao no Exorcist: Spy Game",
+      "Ao no Exorcist: Kyoto Fujouou Hen - Hebi to Doku",
+      "Ao no Exorcist: Shimane Illuminati-hen",
+      "Ao no Exorcist: Yuki no Hate-hen"
+    ],
+    "dragon-ball": [
+      "Dragon Ball - A Bela Adormecida do Castelo Amaldiçoado",
+      "DB",
+      "DBTV",
+      "DBMV1",
+      "DBMV2",
+      "DBMV3",
+      "Bola de Drac",
+      "Dragonball TV",
+      "Ejder Topu",
+      "Globurile Dragonului",
+      "Sfere del drago",
+      "Smocze Kule"
+    ],
+    "solo-leveling": [
+      "Ore dake Level Up na Ken",
+      "I Am the Only the One Who Levels Up",
+      "I Level Up Alone",
+      "Na Honjaman Level Up",
+      "Na Honjaman Rebereop",
+      "Only I Level Up",
+      "sl",
+      "Ore dake Level Up na Ken: ReAwakening",
+      "Ore dake Level Up na Ken Season 2: Arise from the Shadow",
+      "Thăng Cấp Một Mình",
+      "Na Honjaman Level-Up -ReAwakening-",
+      "Solo Leveling -ReAwakening-"
+    ],
+    "kuroko-no-basket": [
+      "KNB2",
+      "KNB3",
+      "El baloncesto de Kuroko",
+      "KuroBas",
+      "Kuroko no Baske",
+      "Kuroko no Basket Season 1",
+      "Kuroko no Basketball",
+      "Kuroko no Basuke",
+      "Kuroko's Basket",
+      "Kuroko's Basketball",
+      "O Basquete de Kuroko",
+      "THE BASKETBALL WHICH KUROKO PLAYS."
+    ],
+    "tokyo-revengers": [
+      "TR",
+      "Toman",
+      "Tokyo Revengers: Seiya Kessen-hen",
+      "Tokyo Revengers: Tenjiku-hen",
+      "Tokyo Revengers: Christmas Showdown",
+      "Tokyo Revengers: Tenjiku Arc",
+      "Tokyo Revengers: Santen Sensou-hen",
+      "Tokyo Revengers: War of the Three Titans Arc",
+      "Os Vingadores de Tóquio",
+      "Tokyo Revengers Season 2",
+      "Tokyo Revengers: Christmas Showdown Arc",
+      "tr s2"
+    ],
+    "blue-lock": [
+      "Blue Lock: Additional Time!",
+      "Blue Lock: Episode Nagi",
+      "Blue Lock: Episode Nagi - Additional Time!",
+      "Blue Lock: Neo Egoist League",
+      "Blue Lock Mini Anime",
+      "BLUE LOCK -Episodio Nagi-",
+      "BLUE LOCK O FILME -EPISÓDIO NAGI-",
+      "BLUE LOCK THE MOVIE -EPISODE NAGI-",
+      "BLUE LOCK THE MOVIE -EPISODIO NAGI-",
+      "Blue Lock : Le Film - Épisode Nagi",
+      "Blue Lock Movie",
+      "Blue Lock Movie: EPISODE Nagi"
+    ],
+    "pokemon": [
+      "Pokémon: İlk Film",
+      "Pokemon: Ciraçi — arzuları gerçəkləşdirən",
+      "Pokémon: den första filmen - Mewtvå slår tillbaka",
+      "Pokémon 2: En Güçlü O",
+      "Pokémon 3: Entei - O Feitiço dos Unown",
+      "Pokémon 3: O Feitiço dos Unown",
+      "Pokémon 3: Unowns Förtrollning",
+      "Pokémon: Az Öntudatlan betűi",
+      "Pokémon 4Ever - Celebi: Skogens Röst",
+      "Pokémon för alltid: Celebi, skogens röst",
+      "Pokémon: Jirachi Önskemakaren",
+      "Pokémon: Dagen D för Deoxys"
+    ],
+    "kaptan-tsubasa": [
+      "Captain Tsubasa",
+      "Küçük Golcü",
+      "Campeões: Oliver e Benji - O Jogo da Vingança",
+      "Campeões: Oliver e Benji - A Taça",
+      "CT",
+      "SUBASA",
+      "CT2001",
+      "Campeones: Oliver y Benji",
+      "Captain Hawk",
+      "Captain Majed",
+      "Captain Majid",
+      "Captain Tsubasa: Campeones: Oliver y Benji"
+    ],
+    "cowboy-bebop": [
+      "Csillagközi fejvadászok",
+      "CB",
+      "CBB",
+      "CowBe",
+      "Bebop",
+      "Bebop TV",
+      "Kauboj Bebop",
+      "Kaubojus Bebopas",
+      "Kaubojus Bibopas",
+      "Kovboj Bebop",
+      "Kovboy Bebop",
+      "Kowboj Bebop"
+    ],
+    "berserk": [
+      "Kenpuu Denki Berserk",
+      "KDB",
+      "Berserk (1997)",
+      "Berserk TV",
+      "Berserk: SWORD-WIND ROMANCE",
+      "Berserk: Sword-Wind Tales",
+      "Berserk: The Chronicles of Wind Blades",
+      "Berserkas",
+      "Kenfu Denki Berserk",
+      "Sword-Wind Chronicle Berserk",
+      "Kenpū Denki Berserk",
+      "Leģendārais Paukotājs"
+    ],
+    "future-diary": [
+      "Mirai Nikki (TV)",
+      "Gelecek Günlüğü",
+      "MN",
+      "Diary of the Future",
+      "Future Diary",
+      "Future Diary (2011)",
+      "Mirai Nikki (2011)",
+      "Mirai Nikki - El diario del futuro",
+      "Mirai Nikki: El Diaro del Futuro",
+      "The Future Diary",
+      "Mirai Nikki: Redial",
+      "Diário do Futuro"
+    ],
+    "evangelion": [
+      "Shinseiki Evangelion",
+      "Neon Genesis Evangelion: Morte & Ressurreição",
+      "Neon Genesis Evangelion: Surm ja taassünd",
+      "EVA",
+      "NGE",
+      "SSE",
+      "EoE",
+      "NGE DR",
+      "Evangelion",
+      "Evangelion (1995)",
+      "Evangelion TV",
+      "Ewangelia nowego stworzenia"
+    ],
+    "death-parade": [],
+    "psycho-pass": [
+      "PP1",
+      "PP2",
+      "Inspektor Tsunemori Akane",
+      "Psycho-Pass Shin Henshuuban",
+      "Psycho-Pass: Extended Edition",
+      "Psycho-Pass: New Edit",
+      "Psychopath",
+      "pp s1",
+      "Psycho-Pass 2",
+      "Psycho-Pass Movie 1",
+      "Psycho-Pass: Sinners of the System",
+      "Psycho-Pass 3"
+    ],
+    "kakegurui": [
+      "Compulsive Gambler",
+      "Gambling School",
+      "Kakegurui - Compulsive Gambler",
+      "Kakegurui: Das Leben ist ein Spiel",
+      "Kakegurui: Spiele ohne Grenzen",
+      "Học viện đỏ đen",
+      "Kakegurui: Szał hazardu",
+      "Gambling School 2nd Season",
+      "Gambling School Saison 2",
+      "Kakegurui (2019)",
+      "Kakegurui - Compulsive Gambler 2",
+      "Kakegurui 2nd Season"
+    ],
+    "classroom-of-the-elite": [
+      "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+      "CotE",
+      "CotE 2",
+      "CotE 3",
+      "CotE 4",
+      "CotE s1",
+      "Welcome to Our Classroom: The Rules of Surviving Real World",
+      "Welcome to the Classroom of the Elite",
+      "Welcome to the Classroom of the Supreme Ability Doctrine",
+      "You Jitsu",
+      "You Zitsu",
+      "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season"
+    ],
+    "madoka-magica": [
+      "Mahou Shoujo Madoka★Magica",
+      "Büyücü Kız Madoka Magica",
+      "MSMM",
+      "PMMM",
+      "Madoka",
+      "Magical Girl Madoka Magica",
+      "Magical Girl Madoka Magika",
+      "Mahou Shoujo Madoka Magika",
+      "Meduka Meguca",
+      "Puella Magi Madoka Magica",
+      "madomagi",
+      "pmagi"
+    ],
+    "monster": [
+      "Canavar",
+      "Monster TV",
+      "Monstras",
+      "Monstre",
+      "Monstro",
+      "Monstrul",
+      "O Monstro",
+      "Naoki Urasawa’s MONSTER",
+      "Potwór"
+    ],
+    "deadman-wonderland": [
+      "dmw",
+      "dw",
+      "dwl",
+      "Deadman Wonderland: Akai Knife Tsukai",
+      "Deadman Wonderland OAD",
+      "Deadman Wonderland OVA",
+      "Deadman Wonderland: Akai Naifu Tsukai",
+      "Deadman Wonderland: Der Besitzer der roten Messer",
+      "Deadman Wonderland: The Red Knife Wielder",
+      "The Red Knife Wielder",
+      "Wielder of the Red Knife",
+      "dw oad"
+    ],
+    "terror-in-resonance": [
+      "Zankyou no Terror",
+      "Terror en Tokio",
+      "Terror in Resonance-L'eco del terrore",
+      "Terror in Tokio",
+      "Terror in Tokyo",
+      "Terror no Eco",
+      "Terror of Resonance",
+      "zante",
+      "Zagadkowi terroryści",
+      "Zankyō no Terror"
+    ],
+    "danganronpa": [
+      "Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei The Animation",
+      "Dangan Ronpa the Animation",
+      "Danganronpa: Academy of Hope and High School Students of Despair THE ANIMATION",
+      "Danganronpa: Sekolah Harapan dan Murid yang Putus Asa",
+      "Murder School",
+      "Danganronpa 3: The End of Kibougamine Gakuen - Mirai-hen",
+      "Danganronpa 3: The End of Kibougamine Gakuen - Zetsubou-hen",
+      "Danganronpa Kibō no Gakuen to Zetsubō no Kōkōsei The Animation",
+      "Danganronpa: koszmar w akademii marzeń",
+      "Dangan Ronpa 3: The End of Kibougamine Gakuen",
+      "Danganronpa 3: Futur",
+      "Danganronpa 3: The End of Hope's Peak Academy - Future Arc"
+    ],
+    "banana-fish": [
+      "MUZ BALIĞI"
+    ],
+    "shield-hero": [
+      "Tate no Yuusha no Nariagari",
+      "Shield",
+      "Tate",
+      "Tate no Yusha no Nariagari",
+      "Tate no Yuusha",
+      "The Rising of The Shield Hero",
+      "The Rising of the Shield Hero Staffel 1",
+      "Tate no Yuusha no Nariagari Season 2",
+      "Tate no Yuusha no Nariagari Season 3",
+      "Tate no Yuusha no Nariagari Season 4",
+      "Tate no Yuusha no Nariagari Season 5",
+      "Shield Hero 2"
+    ],
+    "overlord": [
+      "Overlord1",
+      "Overlord: Oukoku no Kan-tachi - Drama CD-tsuki Tokusou-ban",
+      "Overlord: Ple Ple Pleiades - Nazarick Saidai no Kiki",
+      "Overlord: Ple Ple Pleiades - Nazarick's Greatest Crisis",
+      "Overlord Movie 1: Fushisha no Ou",
+      "Overlord Movie 2: Shikkoku no Eiyuu",
+      "Overlord Movie: Ple Ple Pleiades",
+      "Overlord Movie: Manner Movie",
+      "Overlord II",
+      "Overlord III",
+      "Overlord: Ple Ple Pleiades - Clementine Toubou-hen",
+      "Overlord: Ple Ple Pleiades 2"
+    ],
+    "devil-is-a-part-timer": [
+      "Hataraku Maou-sama!",
+      "McDo",
+      "Demon Lord at Work!",
+      "Raja Iblis Nyambi!",
+      "Satan",
+      "Hataraku Maou-sama!! 2nd Season",
+      "Hataraku Maō-sama!",
+      "Hataraku Maou-sama 2",
+      "Hataraku Maou-sama S2",
+      "Hataraku Maou-sama! Season 2",
+      "Raja Iblis Nyambi! Musim Kedua",
+      "Satan 2"
+    ],
+    "youjo-senki": [
+      "Saga of Tanya the Evil: Operation Wüstenpasta",
+      "Saga da Tanya",
+      "Saga of Tanya the Evil",
+      "Saga of Tanya the Evil (Youjo Senki)",
+      "The Military Chronicles of a Little Girl",
+      "The Saga of Tanya the Evil",
+      "Youjo Senki TV",
+      "a Malvada",
+      "Youjo Senki Movie",
+      "Youjo Senki Movie: Manner Eizou",
+      "Youjo Senki: Sabaku no Pasta Daisakusen",
+      "Youjo Senki II"
+    ],
+    "eminence-in-shadow": [
+      "Kage no Jitsuryokusha ni Naritakute!",
+      "TEIS",
+      "TEIS 2",
+      "Shadow Garden",
+      "To Be a Power in the Shadows!",
+      "kagejitsu",
+      "Kage no Jitsuryokusha ni Naritakute! 2nd Season",
+      "Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen",
+      "The Eminence in Shadow - Un giorno sarò l'eminenza grigia",
+      "Un giorno sarò l'eminenza grigia",
+      "Shadow Garden 2",
+      "Shadow Garden 2nd Season"
+    ],
+    "gate": [
+      "Gate: Jieitai Kanochi nite, Kaku Tatakaeri",
+      "Gate - Thus the JSDF Fought There",
+      "Gate: Jieitai Kanochi nite",
+      "Gate: The SDF Fight Like This in Another Land",
+      "Gate: The Self-Defense Forces Fight Like This in Another Land",
+      "Kaku Tatakaeri",
+      "Gate: Jieitai Kanochi nite, Kaku Tatakaeri Part 2",
+      "Gate Season 2: Jieitai Kanoumi nite, Kaku Tatakaeri",
+      "Brama: Jak rozpętała się wojna międzyświatowa",
+      "Gate : Au-delà de la porte",
+      "Brama: Jak rozpętała się wojna międzyświatowa (2016)",
+      "GATE (2016)"
+    ],
+    "arifureta": [
+      "Arifureta Shokugyou de Sekai Saikyou",
+      "Arifureta: Der Kampf zurück in meine Welt",
+      "Arifureta: Der Kampf zurück in meine Welt 2",
+      "Arifureta: Der Kampf zurück in meine Welt 3",
+      "Arifureta - From Commonplace to World's Strongest",
+      "From Common Job Class to the Strongest in the World",
+      "arifure",
+      "Arifureta Shokugyou de Sekai Saikyou: Prologue",
+      "Arifureta Shokugyou de Sekai Saikyou 2nd Season",
+      "Arifureta Shokugyou de Sekai Saikyou: Maboroshi no Bouken to Kiseki no Kaigou",
+      "Arifureta Shokugyou de Sekai Saikyou Season 3",
+      "Arifureta Shokugyō de Sekai Saikyō"
+    ],
+    "grimgar": [
+      "Hai to Gensou no Grimgar",
+      "Ashes and Illusions",
+      "Grimgal of Ashes and Fantasies",
+      "Grimgal of Ashes and Illusion",
+      "Grimgar : Le monde de cendres et de fantaisie",
+      "Grimgar le Monde des cendres et de fantaisie",
+      "Grimgar of Fantasy and Ash",
+      "Grimgar, Ashes & Illusions",
+      "Grimgar, Ashes and Illusions",
+      "Hai to Gensou no Grimgal",
+      "Hai to Gensou no Grimgar: Furoagari no Kabe ni Kaketa Seishun - One More Centimeter",
+      "Hai to Gensō no Grimgar"
+    ],
+    "cautious-hero": [
+      "Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru",
+      "Cautious Hero : The Hero Is Overpowered but Overly Cautious",
+      "Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru",
+      "Shinchou Yuusha",
+      "Shinchou Yuusha: Kono Yuusha ga Ore Tsueee Kuse ni Shinchou Sugiru",
+      "The Hero Is Overpowered but Overly Cautious",
+      "This Hero Is Invincible but \"Too Cautious\"",
+      "shiyuu",
+      "Kono Yūsha ga Ore TUEEE Kuse ni Shinchō Sugiru",
+      "Shinchō Yūsha - Kono Yūsha ga Ore TUEEE Kuse ni Shinchō Sugiru"
+    ],
+    "wise-mans-grandchild": [
+      "Kenja no Mago",
+      "Kengo",
+      "Magi's Grandson",
+      "Philosopher's Grandson",
+      "The Sage's Grandson",
+      "The Wise Grandson"
+    ],
+    "worlds-finest-assassin": [
+      "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
+      "Ansatsu Kizoku",
+      "Isekai Kizoku ni Tensei suru",
+      "Pembunuh Terhebat di Dunia Reinkarnasi Menjadi Bangsawan Dunia lain",
+      "Sekai Saikou no Ansatsusha",
+      "Sekai Saikou no Assassin",
+      "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+      "The world's best assassin, To reincarnate in a different world aristocrat",
+      "to Reincarnate in a Different World Aristocrat",
+      "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
+      "Sekai Saikō no Ansatsusha, Isekai Kizoku ni Tensei Suru",
+      "The Best Assassin, Incarnated into a Different World’s Aristocrat"
+    ],
+    "isekai-smartphone": [
+      "Isekai wa Smartphone to Tomo ni.",
+      "Em Outro Mundo Com Meu Smartphone",
+      "In a Different World with a Smartphone.",
+      "IseSuma",
+      "Isekai wa Smartphone to Tomo ni. 2",
+      "In Another World With My Smartphone 2",
+      "In Another World With My Smartphone 2nd Season",
+      "In Another World With My Smartphone Season 2",
+      "In Another World with My Smartphone Staffel 2",
+      "In a Different World with a Smartphone. Season 2",
+      "IseSuma 2",
+      "Isekai wa Smartphone to Tomo ni. 2nd Season"
+    ],
+    "drifters": [
+      "DRIFTERS Battle in a Brand-new World War",
+      "Drifters: Special Edition",
+      "Drifters (2017)",
+      "Drifters: The Outlandish Knight",
+      "Drifters 2nd Season",
+      "Drifters OAD",
+      "Drifters OVA",
+      "Drifters Episoden 13, 14 & 15",
+      "Drifters Second Season",
+      "The Outlandish Knight"
+    ],
+    "problem-children": [
+      "Mondaiji-tachi ga Isekai kara Kuru Sou desu yo?",
+      "MDJ",
+      "Anak-anak Bermasalah Datangnya dari Dunia Lain",
+      "Aren't They?",
+      "Kan?",
+      "Mondaiji",
+      "Mondaijitachi",
+      "Problem Children Are Coming From Another World, Aren't They?",
+      "Problem Children Are Coming from Another World",
+      "Mondaiji-tachi ga Isekai kara Kuru Sou desu yo?: Onsen Manyuuki",
+      "Don’t Problem Children Come From an Alternate World?",
+      "Mondaiji-tachi ga Isekai kara Kuru Sō desu yo?"
+    ],
+    "tsukimichi": [
+      "Tsuki ga Michibiku Isekai Douchuu",
+      "En Route on an Alternate World Guided by the Moon",
+      "Moon-led Journey Across Another World",
+      "TSUKIMICHI -Moonlit Fantasy-",
+      "Tsukimichi: Moonlight Fantasy",
+      "Tsuki ga Michibiku Isekai Douchuu 2nd Season",
+      "Tsuki ga Michibiku Isekai Douchuu 3rd Season",
+      "Tsuki ga Michibiku Isekai Dōchū",
+      "TSUKIMICHI -Moonlit Fantasy- Season 2",
+      "Tsuki ga Michibiku Isekai Dai Ni Maku",
+      "Tsuki ga Michibiku Isekai Douchuu 2",
+      "Tsuki ga Michibiku Isekai Douchuu Dai Ni Maku"
+    ],
+    "yuri-on-ice": [
+      "Yuuri!!! on ICE",
+      "Yuuri!!!: Yuri on Ice",
+      "Júri!!! na Ledě"
+    ],
+    "free": [
+      "Free! - Iwatobi Swim Club",
+      "Free! Season 1",
+      "Free! Staffel 1",
+      "High Speed!",
+      "Free! Movie 1: Timeless Medley - Kizuna",
+      "Free! Movie 2: Timeless Medley - Yakusoku",
+      "Free! Movie 1: Timeless Medley - Kizuna - Character Butai Aisatsu",
+      "Free! Movie 2: Timeless Medley - Yakusoku: Character Butai Aisatsu",
+      "Free! Movie 3: Road to the World - Yume",
+      "Free! Movie 4: The Final Stroke - Zenpen",
+      "Free! Movie 5: The Final Stroke - Kouhen",
+      "¡Free! Club de Natación Iwatobi"
+    ],
+    "hajime-no-ippo": [
+      "HnI",
+      "HNI2",
+      "Espiritu de Pelea",
+      "Fighting Spirit",
+      "Fighting Spirit TV",
+      "Hajime no Ippo: A Luta!",
+      "Hajime no Ippo: THE FIGHTING!",
+      "IPPO Le Challenger",
+      "Knock Out",
+      "The First Step",
+      "ippo",
+      "Hajime no Ippo: Mashiba vs. Kimura"
+    ],
+    "sk8-the-infinity": [
+      "SK∞",
+      "SK8",
+      "SK Eight",
+      "Skate",
+      "Skate the Infinity",
+      "SK∞ 2nd Season",
+      "Hội Thanh Niên Lướt Ván SK∞",
+      "Ski Tak Terbatas SK∞",
+      "SK8 (TV)",
+      "SK8 the Infinity (TV)",
+      "SK8 the Infinity 2nd Season",
+      "SK8 the Infinity Season 2"
+    ],
+    "megalo-box": [
+      "Ashita no Joe 50th Anniversary Project"
+    ],
+    "chihayafuru": [
+      "Chihaya Full",
+      "Colorful Chihaya",
+      "Chihayafuru 2",
+      "Chihayafuru 2: Waga Miyo ni Furu Nagame Shima ni",
+      "Chihayafuru 3",
+      "Chihaya Full 2",
+      "Chihayafuru Saison 2",
+      "Chihayafuru Season 2",
+      "Chihayafuru Staffel 2",
+      "Chihayafuru s2",
+      "Chihayafull 2 OVA",
+      "Chihayafull OAD"
+    ],
+    "baki": [
+      "Baki: En Kötü İdam Mahkumları",
+      "BAKI (2018)",
+      "Baki (ONA)",
+      "Baki Season 3",
+      "Baki the Grappler",
+      "baki s3",
+      "Baki: Most Evil Death Row Convicts Special Anime",
+      "Baki: Dai Raitaisai-hen",
+      "Baki - O Campeão",
+      "Baki 25th Anniversary",
+      "Baki OAD",
+      "Baki OVA"
+    ],
+    "ping-pong": [
+      "PPTA",
+      "Ping Pong",
+      "Ping Pong: La serie"
+    ],
+    "blue-box": [
+      "Ao no Hako",
+      "La caja azul",
+      "Plava kutija",
+      "Ao no Hako Season 2",
+      "Mládí na hřišti",
+      "Niebieskie pudełko",
+      "Ao no Hako (2026)",
+      "Ao no Hako 2",
+      "Ao no Hako 2nd Season",
+      "Blue Box (2026)",
+      "Blue Box 2",
+      "Blue Box : Saison 2"
+    ],
+    "welcome-to-the-ballroom": [
+      "Ballroom e Youkoso",
+      "Bem-vindo ao Baile",
+      "Benvenuti al ballo",
+      "Sweep over the Dance Hall",
+      "wttb",
+      "Ballroom e Yōkoso"
+    ],
+    "slam-dunk": [
+      "SD",
+      "SDM1",
+      "SDM2",
+      "SDM3",
+      "SDM4",
+      "Basket",
+      "Slam Dunk TV",
+      "Slam Dunk, La Gran Esmaixada",
+      "Slam Dunk, el Gran Mate",
+      "Slam Dunk (Movie)",
+      "Slam Dunk: Zenkoku Seiha Da! - Sakuragi Hanamichi",
+      "Slam Dunk: Shouhoku Saidai no Kiki! Moero Sakuragi Hanamichi"
+    ],
+    "run-with-the-wind": [
+      "Kaze ga Tsuyoku Fuiteiru",
+      "Feel the Wind",
+      "KazeTsuyo",
+      "kazefu"
+    ],
+    "ao-ashi": [
+      "Ao Ashi - Playmaker",
+      "Ao Ashi Season 2",
+      "Ao Ashi (2026)",
+      "Ao Ashi 2nd Season",
+      "Ao Ashi Dai 2 Ki",
+      "Aoashi Staffel 2"
+    ],
+    "diamond-no-ace": [
+      "Ace of Diamond",
+      "Ace of the Diamond",
+      "Daiya no A",
+      "Daiya no Ace",
+      "Dia no A",
+      "Dia no Ace",
+      "Diamond no Ace: Second Season",
+      "Diamond no Ace: Second Season OVA",
+      "Diamond no Ace: Act II",
+      "Diamond no Ace: Act II Second Season",
+      "Diamond no Ace: Act II Second Season Part 2",
+      "Ace of Diamond Saison 2"
+    ],
+    "yowamushi-pedal": [
+      "En Selle, Sakamichi !",
+      "YowaPeda",
+      "Yowamushi Pedal: Special Ride",
+      "Yowamushi Pedal: Grande Road",
+      "Yowamushi Pedal: Re:Ride",
+      "Yowamushi Pedal Movie",
+      "Yowamushi Pedal: Re:Road",
+      "Yowamushi Pedal: Spare Bike",
+      "Yowamushi Pedal: New Generation",
+      "Yowamushi Pedal: Re:Generation",
+      "Yowamushi Pedal: Glory Line",
+      "Yowamushi Pedal: Limit Break"
+    ],
+    "inazuma-eleven": [
+      "Super Onze O Filme: A Força Final, A Equipe Ogro Ataca",
+      "Inazuma 11",
+      "Inazuma Eleven : Puissance Foot",
+      "Inazuma Eleven: La squadra delle meraviglie",
+      "Los Super Once",
+      "Os Super Onze",
+      "Super Once",
+      "Super Onze",
+      "ie1",
+      "Inazuma Eleven: Saikyou Gundan Ogre Shuurai",
+      "Inazuma Eleven: Saikyō Gundan Ogre Shūrai",
+      "Inazuma Eleven: Chou Jigen Dream Match"
+    ],
+    "horimiya": [
+      "Hori-san and Miyamura-kun",
+      "Horimiya: Piece",
+      "Hori-san to Miyamura-kun: Piece",
+      "Horimiya : The Missing Pieces"
+    ],
+    "oregairu": [
+      "Yahari Ore no Seishun Love Comedy wa Machigatteiru.",
+      "OG",
+      "OG s1",
+      "My Teen Romantic Comedy SNAFU",
+      "My Teenage RomCom SNAFU",
+      "My Youth Romantic Comedy Is Wrong As I Expected.",
+      "Yahari Ore no Seishun Love Come wa Machigatteiru"
+    ],
+    "chuunibyou": [
+      "Chuunibyou demo Koi ga Shitai!",
+      "Chu-2 Byo demo Koi ga Shitai",
+      "Chu-2 Byou demo Koi ga Shitai!",
+      "Chunibyo & Other Delusions",
+      "I Want a Date!",
+      "Love",
+      "Love, Chunibyo & Other Delusions",
+      "Regardless of My Adolescent Delusions of Grandeur",
+      "Regardless of My Adolescent Delusions of Grandeur, I Want a Date!",
+      "chu2koi",
+      "chuu2koi",
+      "chuuni"
+    ],
+    "maid-sama": [
+      "Kaichou wa Maid-sama!",
+      "Şefa clasei e servitoare.",
+      "KwMs",
+      "Class President Is a Maid!",
+      "Kaicho wa Maidsama",
+      "Kaichou wa Meido Sama",
+      "KaichouMaid",
+      "Maid-sama! La doppia vita di Misaki",
+      "Przewodnicząca jest Pokojówką!",
+      "Służąca przewodnicząca"
+    ],
+    "nisekoi": [
+      "Nisekoi: Liebe, Lügen & Yakuza",
+      "Nisekoi: Liebe, Lügen & Yakuza Staffel 2",
+      "False Love",
+      "Nisekoi - False Love",
+      "Nisekoi Amours, mensonges & yakuzas !",
+      "Nisekoi: OVA",
+      "Fałszywa Miłość",
+      "Nisekoi 2",
+      "Nisekoi 2nd Season",
+      "Nisekoi S2",
+      "Nisekoi Second Season",
+      "Nisekoi Staffel 2"
+    ],
+    "ouran-high-school-host-club": [
+      "Ouran Koukou Host Club",
+      "Ouran Lisesi Host Kulübü",
+      "OHSHC",
+      "Host Club - Amore in affitto",
+      "Host Club del Instituto Ouran",
+      "Ohran High School Host Club",
+      "Ohran Koko Host Club",
+      "Ouran",
+      "Ouran Host Club",
+      "Ouran Koukou Host Bu",
+      "Ouran Koukou Hosutobu",
+      "okhc"
+    ],
+    "my-little-monster": [
+      "Tonari no Kaibutsu-kun",
+      "Le Garçon d'à Côté",
+      "Monster-kun",
+      "My Neighbor Monster-kun",
+      "The Monster Next Door",
+      "tonakai",
+      "Tonari no Kaibutsu-kun: Tonari no Gokudou-kun",
+      "Bestia z ławki obok",
+      "My Little Monster OVA",
+      "Sitting Next to Gangster-kun",
+      "The Monster Next Door OAD",
+      "The Monster Next Door OVA"
+    ],
+    "wotakoi": [
+      "Wotaku ni Koi wa Muzukashii",
+      "Otakuysan Gönül İşleri Çok Zahmetli",
+      "Wotakoi: Otaku İçin Zor Aşk",
+      "WOTAKOI: KEINE CHEATS FÜR DIE LIEBE",
+      "It's Difficult to Love an Otaku",
+      "Love Is Hard for an Otaku",
+      "Love is Hard for Nerds",
+      "Love is Hard for Otaku",
+      "Otakoi",
+      "Otaku Otaku",
+      "Otaku ni Koi wa Muzukashii",
+      "Wotakoi: El Amor es Duro para los Otakus"
+    ],
+    "rent-a-girlfriend": [
+      "Kanojo, Okarishimasu",
+      "I'd like to Borrow a Girlfriend",
+      "Kano Kari",
+      "Kanojo",
+      "Novia De Alquiler",
+      "Okarishimasu",
+      "Pacar Sewaan",
+      "Rental Girlfriend",
+      "Kanojo, Okarishimasu: Date Movie",
+      "Kanojo, Okarishimasu 2nd Season",
+      "Kanojo, Okarishimasu 2nd Season: Date Movie",
+      "Kanojo, Okarishimasu 3rd Season"
+    ],
+    "quintessential-quintuplets": [
+      "5-toubun no Hanayome",
+      "Eşsiz Beşizler",
+      "GnH",
+      "QQ",
+      "TQQ",
+      "GnH 2",
+      "QQ 2",
+      "TQQ 2",
+      "Go-Toubun no Hanayome",
+      "Gotoubun",
+      "Las Quintillizas",
+      "The Five Wedded Brides"
+    ],
+    "nozaki-kun": [
+      "Gekkan Shoujo Nozaki-kun",
+      "Gekkan Shojo Nozaki-kun",
+      "Mistrz Romansu Nozaki",
+      "Monthly Girls' Nozaki-kun",
+      "Revista mensual para chicas Nozaki",
+      "Shojo-Mangaka Nozaki-kun",
+      "gsnk",
+      "Mangá Mensal Para Garotas Nozaki-kun"
+    ],
+    "masamune-kuns-revenge": [
+      "Masamune-kun no Revenge",
+      "Masamune",
+      "Masamune-kun",
+      "Masamune-kun no Revenge: Uchi no Mama ni Kagitte/Tsunade Shima, Futatabi./12-Ji wo Sugita Cinderella",
+      "Futatabi./12-Ji wo Sugita Cinderella",
+      "Masamune-kun no Revenge (2018)",
+      "Masamune-kun no Revenge OVA",
+      "Masamune-kun no Revenge: Uchi no Mama ni Kagitte / Tsunadejima, Futatabi. / 12-ji o Sugita Cinderella",
+      "Masamune-kun no Revenge: Uchi no Mama ni Kagitte / Tsunadejima, Futatabi. / 12-ji wo Sugita Cinderella",
+      "Masamune-kun no Revenge: Uchi no Mama ni Kagitte/Tsunade Shima",
+      "Masamune-kun's Revenge Folge OAD",
+      "Masamune-kun's Revenge OAD"
+    ],
+    "yamada-kun": [
+      "Yamada-kun to 7-nin no Majo",
+      "Yamada",
+      "Yamada and the Seven Witches",
+      "Yamada en de Zeven Heksen",
+      "Yamada kun",
+      "Yamada-Kun & the Seven Witches",
+      "Yamada-kun & the 7 Witches",
+      "Yamada-kun and the 7 Witches",
+      "Yamada-kun e as Sete Bruxas",
+      "Yamada-kun e le sette streghe",
+      "Yamada-kun to 7-nin no Majo (2015)",
+      "Yamada-kun to 7-nin no Majo (TV)"
+    ],
+    "tonikawa": [
+      "Tonikaku Kawaii",
+      "Fly Me to the Moon",
+      "Generally Cute",
+      "Generally Cute, Fly Me to the Moon",
+      "TONIKAWA: Over The Moon For You",
+      "Tonikaku Cawaii",
+      "Tonikaku Kawaii: Fly Me to the Moon",
+      "Tonikaku Kawaii: SNS",
+      "Tonikaku Kawaii 2nd Season",
+      "Tonikaku Kawaii: Joshikou-hen",
+      "Fly Me to the Moon (2021)",
+      "Fly me to the Moon: SNS"
+    ],
+    "tsurezure-children": [
+      "TC",
+      "Tozen Children",
+      "Tsure x Dure Children",
+      "Tsure*Dure Children"
+    ],
+    "ore-monogatari": [
+      "Mijn Verhaal!!",
+      "Mon Histoire",
+      "My Love Story!!",
+      "My Love Story!!: Ore Monogatari!!",
+      "My Story!!",
+      "OreMono",
+      "Oregatari",
+      "¡Mi historia de amor!"
+    ],
+    "kamisama-kiss": [
+      "Kamisama Hajimemashita",
+      "Divine Nanami",
+      "Kamihaji",
+      "Soy una Diosa",
+      "The Girl In The World Of Spirit",
+      "Kamisama Hajimemashita (2013)",
+      "Kamisama Hajimemashita: Kako-hen",
+      "Kamisama Hajimemashita: Kamisama, Shiawase ni Naru",
+      "Kamisama Hajimemashita: Kamisama, Kekkon Zenya",
+      "Jak zostałam bóstwem!?",
+      "Soy Una Diosa ¿Y ahora qué?",
+      "Kamisama Hajimemashita OVA"
+    ],
+    "gamers": [
+      "Gamers! Amano Keita to Seishun Continue",
+      "Gamers! Keita Amano and youth continue"
+    ],
+    "86-eighty-six": [
+      "86",
+      "Eighty Six",
+      "86 Part 2",
+      "86: Eighty Six - Semete Ningen Taran to",
+      "86 (2 Cour)",
+      "86 (2021)",
+      "86 2nd Part",
+      "86 : Eighty Six (Saison 2)",
+      "86 EIGHTY-SIX 2nd Cour",
+      "86 EIGHTY-SIX Part 2",
+      "86 Eighty-Six (2021)",
+      "86: Eighty Six (Season 2)"
+    ],
+    "ashita-no-joe": [
+      "N/A",
+      "Champion Joe",
+      "Joe",
+      "La vida de Rocky Joe",
+      "Rocky Joe",
+      "Rocky Joe 1",
+      "Rocky Joe: La vida de Rocky",
+      "Tomorrow's Joe",
+      "anj",
+      "Ashita no Joe 2",
+      "Ashita no Joe (Movie)",
+      "Ashita no Joe 2 (Movie)"
+    ],
+    "bungou-stray-dogs": [
+      "BSD",
+      "BSD 2",
+      "BSD 3",
+      "BSD 4",
+      "BSD 5",
+      "TV)",
+      "Bungo Stray Dogs",
+      "Literary Stray Dogs",
+      "bungosd",
+      "Bungou Stray Dogs 2nd Season",
+      "Bungou Stray Dogs: Hitori Ayumu",
+      "Bungou Stray Dogs: Dead Apple"
+    ],
+    "clannad": [
+      "Clannad (TV)",
+      "Clannad 1",
+      "Kuranado",
+      "Clannad Movie",
+      "Clannad: After Story",
+      "Clannad - Der Film",
+      "Clannad The Motion Picture",
+      "Clannad: The Movie",
+      "Gekijouban Clannad",
+      "Gekijōban Clannad",
+      "Clannad 2",
+      "Clannad 2nd Season"
+    ],
+    "fire-force": [
+      "Enen no Shouboutai",
+      "Enn Enn no Shouboutai",
+      "Fire Brigade of Flames",
+      "enen",
+      "Enen no Shouboutai: Ni no Shou",
+      "Enen no Shouboutai: San no Shou",
+      "Enen no Shouboutai: San no Shou Part 2",
+      "Enn Enn no Shōbōtai",
+      "En’en no Shōbōtai",
+      "Enen no Shouboutai 2",
+      "Enen no Shouboutai 2nd Season",
+      "Enn Enn no Shouboutai Ni no Shou"
+    ],
+    "gachiakuta": [
+      "Gachiakuta 2nd Season",
+      "Gachiakuta 2",
+      "Gachiakuta : Saison 2",
+      "Gachiakuta Season 2",
+      "Gachiakuta: Staffel 2",
+      "Gachiakuta: Stagione 2",
+      "Gachiakuta: Temporada 2"
+    ],
+    "hells-paradise": [
+      "Jigokuraku",
+      "Heavenhell",
+      "Hell's Paradise: Jigokuraku",
+      "Paradition",
+      "Piekielny Raj",
+      "Jigokuraku 2nd Season",
+      "Địa ngục cực lạc:",
+      "Heavenhell 2",
+      "Hell's Paradise SEASON 2",
+      "Hell's Paradise: Jigokuraku Season 2",
+      "Hell’s Paradise 2nd Season",
+      "Hell’s Paradise : Saison 2"
+    ],
+    "kaiju-no-8": [
+      "Kaijuu 8-gou",
+      "8Kaijuu",
+      "KAIJU No. EIGHT",
+      "Kaiju #8",
+      "Kaijuu Hachi-gou",
+      "Monster #8",
+      "Kaijuu 8-gou 2nd Season",
+      "Kaijuu 8-gou Movie",
+      "Kaijuu 8-gou: Narumi no Heijitsu",
+      "Kaiju N°8",
+      "Kaijuu № 8",
+      "Kaijū 8 Gō"
+    ],
+    "kingdom": [
+      "Kingdom (2012)",
+      "Kingdom 2nd Season",
+      "Kingdom 3rd Season",
+      "Kingdom 4th Season",
+      "Kingdom 5th Season",
+      "Kingdom 6th Season",
+      "Kingdom (TV)",
+      "Kingdom: Zoku-hen",
+      "Kingdom (2013)",
+      "Kingdom 2",
+      "Kingdom Hisho Hen",
+      "Kingdom Saison 2"
+    ],
+    "land-of-the-lustrous": [
+      "Houseki no Kuni",
+      "Country of Jewels",
+      "Das Land der Juwelen",
+      "Houseki no Kuni (2017)",
+      "Houseki no Kuni (TV)",
+      "Kingdom of Gems",
+      "Land of the Lustrous (TV)",
+      "hokuni",
+      "Bảo Thạch Chi Quốc",
+      "Hōseki no Kuni",
+      "Hōseki no Kuni (2017)",
+      "L'Ère des Cristaux"
+    ],
+    "mashle": [
+      "Mashle: Magic and Muscles - Die Gottesseherauswahlprüfung",
+      "Harry Spotter",
+      "Harry Squatter",
+      "MASHLE: MAGIC AND MUSCLES",
+      "Magic Muscles",
+      "Muscle Mage",
+      "Saitama goes to Hogwart",
+      "Mashle: Shinkakusha Kouho Senbatsu Shiken-hen",
+      "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+      "MASHLE: MAGIA E MÚSCULOS",
+      "MASHLE 2nd Season",
+      "MASHLE Kami Shinkakusha Kouho Senbatsu Shiken-hen"
+    ],
+    "moriarty-the-patriot": [
+      "Yuukoku no Moriarty",
+      "Moriarty",
+      "Moriarty's Patriotism",
+      "Yuukoku no Moriarty Part 2",
+      "Yūkoku no Moriarty",
+      "Moriarty the Patriot (2021)",
+      "Moriarty the Patriot 2",
+      "Moriarty the Patriot 2nd Season",
+      "Moriarty the Patriot Cour 2",
+      "Moriarty the Patriot Part 2",
+      "Moriarty the Patriot Saison 2",
+      "Moriarty the Patriot Staffel 2"
+    ],
+    "odd-taxi": [
+      "Odd Taxi Movie: In the Woods",
+      "Eiga Odd Taxi: In the Woods",
+      "ODDTAXI In The Woods",
+      "ODDTAXI Movie"
+    ],
+    "orb-on-the-movements-of-the-earth": [
+      "Chi. Chikyuu no Undou ni Tsuite",
+      "Chi: A Föld mozgása",
+      "Ketzer - Tödliches Wissen über die Bewegung der Erde",
+      "About the Movement of the Earth",
+      "Blood. About the Movement of the Earth",
+      "Chi: About the Movement of the Earth",
+      "Chi: O kretanju Zemlje",
+      "Chi: On the Movements of the Earth",
+      "Du Mouvement de la Terre",
+      "Il movimento della Terra",
+      "O ruchach Ziemi",
+      "Orb"
+    ],
+    "pluto": [
+      "Pluto: Urasawa x Tezuka",
+      "Pluto: Urasawa × Tezuka"
+    ],
+    "ranking-of-kings": [
+      "Ousama Ranking",
+      "RoK",
+      "King Ranking",
+      "Ousama Ranking: Yuuki no Takarabako",
+      "Ousama Ranking Movie",
+      "Ōsama Ranking",
+      "Ousama Ranking: Treasure Chest of Courage",
+      "Ranking of Kings - Le Trésor du Courage",
+      "Ranking of Kings: The Treasure Chest of Courage",
+      "Ranking of Kings: Treasure Chest of Courage",
+      "rok special",
+      "Ōsama Ranking: Yūki no Takarabako"
+    ],
+    "sakamoto-days": [
+      "SAKAMOTOVI DANI",
+      "Sakamoto napjai",
+      "Sakamoto Days Part 2",
+      "Sakamoto Days 2nd Season",
+      "Sát thủ về vườn",
+      "SAKAMOTO DAYS (2025)",
+      "SAKAMOTO DAYS Cour 2",
+      "Sakamoto Days: Part II",
+      "Sakamoto Days: Parte 2",
+      "Sakamoto Days: Partie 2",
+      "Sakamoto Days: Teil 2",
+      "SAKAMOTO DAYS (2027)"
+    ],
+    "sentenced-to-be-a-hero": [
+      "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
+      "Hero Punishment",
+      "Punishment for Brave Hero-9004 Corps Prison Record",
+      "Punishment for Brave Hero: 9004 Corps Prison Record, Sentenced to Hero Punishment: The Service Records of the 9004th Penitent Hero Corps",
+      "Sentenced to Be a Hero: The Prison Records of Penal Hero Unit 9004",
+      "Sentenced to Brave Punishment",
+      "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004 Tai Keimu Kiroku 2",
+      "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku 2nd Season",
+      "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku Dai 2 Ki",
+      "Yūsha-kei ni Shosu: Chōbatsu Yūsha 9004-tai Keimu Kiroku",
+      "Sentenced to Be a Hero 2",
+      "Sentenced to Be a Hero Staffel 2"
+    ],
+    "shangri-la-frontier": [
+      "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",
+      "SLF",
+      "Kamige ni Idoman to su",
+      "ShanFro",
+      "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game",
+      "Shangri-La Frontier: Kusoge Hunter",
+      "Shangri-La Frontier: Kusogee Hunter, Kamige ni Idoman to Su",
+      "Shangri-La Frontier: Kusogee Hunter, Kamigee ni Idoman to Su",
+      "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su Mini Anime",
+      "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 2nd Season",
+      "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+      "Fronteira Xangrilá"
+    ],
+    "the-dangers-in-my-heart": [
+      "Boku no Kokoro no Yabai Yatsu",
+      "Os Perigos no Meu Coração",
+      "Os Perigos no Meu Coração (2024)",
+      "BokuYaba",
+      "Czarne chmury w moim sercu",
+      "The Bad Part of My Heart",
+      "Boku no Kokoro no Yabai Yatsu: Twi-Yaba",
+      "Boku no Kokoro no Yabai Yatsu 2nd Season",
+      "Boku no Kokoro no Yabai Yatsu Movie",
+      "Boku no Kokoro no Yabai Yatsu (2027)",
+      "Boku no Kokoro no Yabai Yatsu 3rd Season",
+      "Peligros en Mi Corazón"
+    ],
+    "wistoria": [
+      "Tsue to Tsurugi no Wistoria",
+      "Tongkat Sihir dan Pedang Wistoria",
+      "Wisteria of the Wand and Sword",
+      "Wistoria : Wand and Sword",
+      "Wistoria of Wand & Sword",
+      "Wistoria of Wand and Sword",
+      "Wistoria's Wand and Sword",
+      "Wistoria: Varinhas e Espadas",
+      "Wistoria: Zauberstab & Schwert",
+      "Tsue to Tsurugi no Wistoria Season 2",
+      "Tsue to Tsurugi no Wistoria Season 3",
+      "Tongkat Sihir dan Pedang Wistoria Season 2"
+    ],
+    "witch-hat-atelier": [
+      "Tongari Boushi no Atelier",
+      "Cadı Şapkası Atölyesi",
+      "Atelier of Witch Hat",
+      "Atelier of Witch Hat: Das Geheimnis der Hexen",
+      "Atelier spiczastych kapeluszy",
+      "Atelier szpiczastych kapeluszy",
+      "L'Atelier des Sorciers",
+      "Pointy Hat Atelier",
+      "Pointy Hats Workshop",
+      "Tongari Boushi no Atorie",
+      "Witch Hat Atelier: Das Geheimnis der Hexen",
+      "Tongari Boushi no Atelier 2"
+    ],
+    "world-trigger": [
+      "World Trigger: Isekai Kara no Toubousha",
+      "wortri",
+      "World Trigger 2nd Season",
+      "World Trigger 3rd Season",
+      "World Trigger: Tōbōsha Hen",
+      "World Trigger 2",
+      "World Trigger : Saison 2",
+      "World Trigger S2",
+      "World Trigger Season 2",
+      "World Trigger Second Season",
+      "World Trigger Staffel 2",
+      "World Trigger Temporada 2"
+    ]
+  },
+  "retired": []
+}
